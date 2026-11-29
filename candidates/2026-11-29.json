@@ -1,10 +1,92 @@
 {
   "date": "2026-11-29",
-  "generatedAt": "2026-11-29T03:30:35.015Z",
+  "generatedAt": "2026-11-29T07:52:19.100Z",
   "pillars": {
     "ai": {
       "name": "Artificial Intelligence",
       "candidates": [
+        {
+          "title": "Blackwell Chips Discovered in Chinese Data Center",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU1ZNaHBTRmh5V0FOaFpsN0luOXNJRTVkY2xrakszbndza3VZYkZrYlNlbUY2Sk1JY1hnZFVUbWZISjVLWldubE9oR2R5QUtoYkFHUjVWaGlxWko0YUxISVE5V0p2Q2UxaF96eEVfNlFqM0tXNFVXbjA3dUtJNl9lY2ZJX2RTbnBV?oc=5",
+          "date": "Sun, 29 Nov 2026 07:18:45 GMT",
+          "summary": "Blackwell Chips Discovered in Chinese Data Center 조선일보",
+          "publisher": "chosun.com",
+          "_via": "news.google.com",
+          "source": "chosun.com",
+          "_hash": "737f2950cdd674f8",
+          "_ageHours": 1,
+          "_inWindow": true,
+          "_score": 77.44031583333333,
+          "_corrob": 6,
+          "_cluster": [
+            {
+              "source": "bloomberg.com",
+              "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
+              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5"
+            },
+            {
+              "source": "aa.com.tr",
+              "title": "Nvidia Blackwell chips found at China data center linked to Alice Huang: Report",
+              "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMmVkVl84VVVGX3duR1dTZmV0S3pMM0V5Q2twWjBuUElINFlKc0ZvOUVRcy1zYXpBN1BiX0NmSnZxVjlwZnc1d2FnQVJ2NVhPejZwNHluUDJRQmd0Y01vM3o4YmVKMDV6U0dWWXBYQ2txendTMThzeENOeFRPZWUtWTQ1YWNmTEp3VU4zUGlPVlpROEtoQTJCYlR5aklOSmFlUnV6Yjd6QzhWM2dyalpGemwyS0picTlLQk9SLTFFbzVNMUZWdHNBdGVR?oc=5"
+            },
+            {
+              "source": "qz.com",
+              "title": "Nvidia Blackwell chips found at Shanghai site tied to Alice Huang",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV1A3amZDblhrbWhqMUo0cHR3bjN1SDg4aXBvU0ZSc1o5eXhQaFlSMGVZZ0h6U3R6djJGOWpHLVI2MzVGWGJVYjg4bUxubmduRUt5OVlqaGRXUVRZSTVJSzNBamJBUFBrRFZELWZUam9KTl9ZWUl6WFZQejZ3VnRrQmdvOA?oc=5"
+            },
+            {
+              "source": "gizmodo.com",
+              "title": "Nvidia’s Advanced AI Chips Are Being Used at Chinese Data Center Tied to Alice Huang",
+              "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV2NzQXdmVXpOU1FuSE1ZTTJBWEV6OHJJLVJGRFZqTTB2VWdzTENXY1NfNFdSYXN1SzJYUU1FbWIxWGN2WVoxcUlHUFBicDB5am9WOGItR3RjYXdPTjdwYU5ZcUlZbUJfNjBlQ2NjbHhhcG16TDdoaE82Tzg0WjJrRTdTTjdyX3JycWQ0R3FZWkNpNElEYVZ1eGtNbkVxUWt6ZWpaYzR0VmZ6d0J1RnNJ?oc=5"
+            },
+            {
+              "source": "cnbc.com",
+              "title": "Two Chinese firms linked to Alice Huang installed Nvidia Blackwell chips: Report",
+              "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOekVEdHo2YjM3d3hkOEpLSWpIT2xTQTZHMVBHcUN0dlBUazhkelhhaW4tUlppT0ZvazlFVXdNWUFTTm5YNzZPZmhacWtfc3hRdUFLb3M3anYyZ0c0Q1BMZ1pWNDIzUnFnenVJZnlCVkJ0Z2FhUWdwZFJSeHN1X0JPOW5FUlg1ZWhyajZJeThCN1NnRWI4VDQ3YUk1b2M2d2dFaEYtaDJHSlotLTkxdFRlM1NyVlZFNm8tT2RRTXR4TQ?oc=5"
+            },
+            {
+              "source": "finance.yahoo.com",
+              "title": "Nvidia Blackwell chips found in Shanghai data center tied to Alice Huang",
+              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMnpESnNmc1FTdTFGOWc5OXBaYTJvQ056OFhqOVhBV0x6T25aZVhobUF4bDRHZzJTRE5GdHRyVmNlSmRoaDQtQkRZbENtbHZfSjRST1gxWXBONkNYVmE0aThieERKRXZGZ3JiajNySExTUjJkMDhNZW1SZGRfdngzUFJ1OVhaYXZLLWVNSmVpRk14T3RRQUg0bnBUdkJmNkZwMGpv?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang — US Congress Hearing and Trump Fallout",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BTTRERThCblRYNWQ2cDhRZ0RaVnl1Q1l1OVRhblpzZ256VTlvRkY2U3NiQjFoNHVwTmJHTE53b1NLLUswaW84RDlEUDNENU9qN2hOTUhLUFBLQi1VTXdJTDg3ZExZR19qQV8tWEdsblF4bzRkRFpXUDln?oc=5",
+          "date": "Sun, 29 Nov 2026 04:39:15 GMT",
+          "summary": "Nvidia CEO Jensen Huang — US Congress Hearing and Trump Fallout The Korea Daily",
+          "publisher": "en.koreadaily.com",
+          "_via": "news.google.com",
+          "source": "en.koreadaily.com",
+          "_hash": "641b2ad095c8a716",
+          "_ageHours": 3,
+          "_inWindow": true,
+          "_score": 64.7819825,
+          "_corrob": 4,
+          "_cluster": [
+            {
+              "source": "investors.com",
+              "title": "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill",
+              "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORUw2UENCSElIblk0WmtuRDBlTTg4UE5OWWlHcmpWanQ4TFpyX0tRRWxSRnNyNHA4ZkhBOWlVWkFOeVFsNWRqOE5mUG1icVVEeF9YQ0RWN1FEMUtjYjBiSmJrSHQtUWpqNGFqdUhtd1l6eGpaZzU1YnNQY0VWcTNlelBCNlhrSFYzajloem02ODd2YXpmZFZWVmNtLXhoWFVQMnJnSF9FY2xKNzYwRWhxS1cwVHJPdFF5LVJxVjJIQ1VLMjlmclpXVERoQzY1VFI1NWNZ?oc=5"
+            },
+            {
+              "source": "newsnationnow.com",
+              "title": "‘Stench of Treason’: The Growing Controversy Surrounding Nvidia’s Jensen Huang | Backscroll",
+              "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVU9qdVVQaEw3bDZ1dHJuRVAzUHpoeHoxcGpGWnVDQXBDMTc1M1ZxUlNtZi1xamgxc25qSVcwRDNVakVIWjV1UzQ0VklmYkxLWFR0Z3ltc0lMSzdjVXFVRW5QLVhLODQyZ2lwSGVJeGs4RGg1dFFDN3pYSVVfcUZVZ1ZYXzE2bU1EOHFRQWFrd1FKcDlicTYxOEVUbmt4WjUxcERidy0tOUZmUHhyeWlnbG5vWGIxZExUYW9VYjdxeDJxaTZYYklVc0pIOGxkRHlLZlhSTnpPS3rSAd4BQVVfeXFMTjhwaTBXY2FHWXlUSXQ4XzBOUFY1Y1JtanlNSm14cF9Ea1NBSlh1clppVTRMQmtMRHA2RFJxajh6bE5PaWlIcXR5TzVxcWdONy1BUE1Ud0tBVXk3dW43NDkxOWZWd0pkT0tiN1RTTXd1Vk9KcHpzRlBqdEdtMDVydndIOU9WUWs2SHJTakVkSmR2ZE9DSTBtVi1Edm1zY2c5MGVfLU9fbXd2NjJVWFAzSk5JMFZweUhNVjFWT2x5UkFYVWxmTHp2b2RneGhXMHpqRmt3aUZjbGxmV2dMYm1R?oc=5"
+            },
+            {
+              "source": "spectrumlocalnews.com",
+              "title": "Nvidia CEO Jensen Huang to testify before Congress over affair with alleged Chinese spy",
+              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZEE1a2dsMmNrQW1vS3FaLXhWY2tVVFFQMF9IcThDLXVZM1JSTVR3WkVjeGtUb1djWS15eUZTUE5RU3VBR2l0dEVPMjExZ01YYVVobmJWM2JYbFotN2tjSUtkbTlkdlZzRnpnYk9IdEkwdm8tNWY0X2lEXzhSc3NqN3FQVVUxQzBGRF9LYzNSYkpOVTJuczJnQnp1YVowNlM2VDB1OA?oc=5"
+            },
+            {
+              "source": "nypost.com",
+              "title": "Nvidia CEO Jensen Huang faces Capitol Hill grilling over affairs, China chip sales after reinstatement",
+              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlZtX1Z0VXp4M0NDNjN5QU5PdUh6OXVGMUQxWF9xN2l4OFp0NzNnSkI3bHk3eE44VkNLM2I4N3VBMkcwU2tfSTJoUXZaQUNuSVBReWVzM1pxNFNrNnZ3OXZnNjg3eFNzcFQ0SXpmWURzLWk1RnV2LVAzZVozcFFEUEdCLUV1NEFYcGpteVRtWHo4MGc2YlpvZXRBZ29SMmZKWFBtY2xEeDNDMkU0ajNRTjQ0akpKVnNOc2hmdw?oc=5"
+            }
+          ]
+        },
         {
           "title": "Restricted NVIDIA Blackwell GB300 NVL72 rack at Shanghai data center listed as collateral for $14 million loan",
           "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcEZPMVBxRWRCYzc1Z2wtN25WbTZSX1h3MDk0S0RLcEY3U20tX1VjLVNyaDhHUm5iQkxlZTZJcFBfZjEwbW1zQ2w3V21wa3l5eWY4N09RY3FDRF8tX1VJdzFOUExXM0YxaEo2YklzcWRBZjFoVWluZ1NLWEVraFNtT1dFNUdqXzZXN1l3ZUkwMy10bGFBbTZfT3hZNVh4WjFlYm56X2ZLSnlGMHd6WHhmdlBJWnUtQk9xUm1iLXpQZ0MyTG92RFRadWpUM0NaWW9ZSF9KLTgtZl9kUVlUU0hDam1LSE1Cb3Jzb1FmY2U2UkZCUEpERWxsVg?oc=5",
@@ -14,10 +96,10 @@
           "_via": "news.google.com",
           "source": "tweaktown.com",
           "_hash": "cf3dc0e0306b810e",
-          "_ageHours": 2,
+          "_ageHours": 6,
           "_inWindow": true,
-          "_score": 71.49311916666667,
-          "_corrob": 5,
+          "_score": 62.130871666666664,
+          "_corrob": 4,
           "_cluster": [
             {
               "source": "casrai.org",
@@ -38,109 +120,233 @@
               "source": "cryptobriefing.com",
               "title": "Shanghai data center holding Nvidia’s top chips linked to Alice Huang",
               "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jZ1IzZ2VTNk5seXhqTnlDUXBHd2QyenJMUVEyTFB6SkxXLWtXRTN4ckJwQS1WM0pmVXNKVjhZX1dGbGRUamtuVDcxMzJDYVpybXEtdFMtdW4tcW56SEpxSFM3UnAzNmJMWVZNMDRYYTMteU9SY0NRQXk2R0Zrdw?oc=5"
-            },
-            {
-              "source": "finance.yahoo.com",
-              "title": "Nvidia Blackwell chips found in Shanghai data center tied to Alice Huang",
-              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMnpESnNmc1FTdTFGOWc5OXBaYTJvQ056OFhqOVhBV0x6T25aZVhobUF4bDRHZzJTRE5GdHRyVmNlSmRoaDQtQkRZbENtbHZfSjRST1gxWXBONkNYVmE0aThieERKRXZGZ3JiajNySExTUjJkMDhNZW1SZGRfdngzUFJ1OVhaYXZLLWVNSmVpRk14T3RRQUg0bnBUdkJmNkZwMGpv?oc=5"
             }
           ]
         },
         {
-          "title": "‘Stench of Treason’: The Growing Controversy Surrounding Nvidia’s Jensen Huang | Backscroll",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVU9qdVVQaEw3bDZ1dHJuRVAzUHpoeHoxcGpGWnVDQXBDMTc1M1ZxUlNtZi1xamgxc25qSVcwRDNVakVIWjV1UzQ0VklmYkxLWFR0Z3ltc0lMSzdjVXFVRW5QLVhLODQyZ2lwSGVJeGs4RGg1dFFDN3pYSVVfcUZVZ1ZYXzE2bU1EOHFRQWFrd1FKcDlicTYxOEVUbmt4WjUxcERidy0tOUZmUHhyeWlnbG5vWGIxZExUYW9VYjdxeDJxaTZYYklVc0pIOGxkRHlLZlhSTnpPS3rSAd4BQVVfeXFMTjhwaTBXY2FHWXlUSXQ4XzBOUFY1Y1JtanlNSm14cF9Ea1NBSlh1clppVTRMQmtMRHA2RFJxajh6bE5PaWlIcXR5TzVxcWdONy1BUE1Ud0tBVXk3dW43NDkxOWZWd0pkT0tiN1RTTXd1Vk9KcHpzRlBqdEdtMDVydndIOU9WUWs2SHJTakVkSmR2ZE9DSTBtVi1Edm1zY2c5MGVfLU9fbXd2NjJVWFAzSk5JMFZweUhNVjFWT2x5UkFYVWxmTHp2b2RneGhXMHpqRmt3aUZjbGxmV2dMYm1R?oc=5",
-          "date": "Sun, 29 Nov 2026 01:40:19 GMT",
-          "summary": "‘Stench of Treason’: The Growing Controversy Surrounding Nvidia’s Jensen Huang | Backscroll NewsNation",
-          "publisher": "newsnationnow.com",
+          "title": "OpenAI Files Countersuit against Apple over Trade Secret Theft",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM2JXdlk5Wm1kTUJFeERselVTR056QlBobXBrMk1sWWxoemhHcGFsUm1sdVpIQ25ISnJsbVJ5LTFfOThGbERzeTVyMDh4aWx1UXF2WHpOVFl3bFRtTnBRSmhsM25SS19iejQ1NE9pS0xaQmlUN24yclR2VXd2QkwwYlJOZEFUc3NXYmNraWV1ZE9pa1AzOXpOZFRSQURhSjJfUWN1N0FGMkk?oc=5",
+          "date": "Sun, 29 Nov 2026 06:46:16 GMT",
+          "summary": "OpenAI Files Countersuit against Apple over Trade Secret Theft اسلام تايمز",
+          "publisher": "islamtimes.com",
           "_via": "news.google.com",
-          "source": "newsnationnow.com",
-          "_hash": "9edc70aedc1e2184",
-          "_ageHours": 2,
+          "source": "islamtimes.com",
+          "_hash": "d65010680a942677",
+          "_ageHours": 1,
           "_inWindow": true,
-          "_score": 66.16200833333333,
-          "_corrob": 4,
-          "_cluster": [
-            {
-              "source": "investors.com",
-              "title": "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill",
-              "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORUw2UENCSElIblk0WmtuRDBlTTg4UE5OWWlHcmpWanQ4TFpyX0tRRWxSRnNyNHA4ZkhBOWlVWkFOeVFsNWRqOE5mUG1icVVEeF9YQ0RWN1FEMUtjYjBiSmJrSHQtUWpqNGFqdUhtd1l6eGpaZzU1YnNQY0VWcTNlelBCNlhrSFYzajloem02ODd2YXpmZFZWVmNtLXhoWFVQMnJnSF9FY2xKNzYwRWhxS1cwVHJPdFF5LVJxVjJIQ1VLMjlmclpXVERoQzY1VFI1NWNZ?oc=5"
-            },
-            {
-              "source": "spectrumlocalnews.com",
-              "title": "Nvidia CEO Jensen Huang to testify before Congress over affair with alleged Chinese spy",
-              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZEE1a2dsMmNrQW1vS3FaLXhWY2tVVFFQMF9IcThDLXVZM1JSTVR3WkVjeGtUb1djWS15eUZTUE5RU3VBR2l0dEVPMjExZ01YYVVobmJWM2JYbFotN2tjSUtkbTlkdlZzRnpnYk9IdEkwdm8tNWY0X2lEXzhSc3NqN3FQVVUxQzBGRF9LYzNSYkpOVTJuczJnQnp1YVowNlM2VDB1OA?oc=5"
-            },
-            {
-              "source": "chosun.com",
-              "title": "NVIDIA CEO Jensen Huang Returns in Dior Jacket Amid Humility Push",
-              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0VYUzVxdzRYWElkMk92RC1qamctM19uU0NnMFpxdWxpTVFyZEQ4UWRCRUhOOWY3UGUzY19FV0tEbHhhTW9ienRWZG5Zc2NfMVVFc2JDQVU5dkZkdHAwSVptMjllTzhwRXE1cUhVdGZsZmRPOEY4Q1F1aHFSQmQ3LUVkT2Vtc0VWa1J2Vw?oc=5"
-            },
-            {
-              "source": "nypost.com",
-              "title": "Nvidia CEO Jensen Huang faces Capitol Hill grilling over affairs, China chip sales after reinstatement",
-              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlZtX1Z0VXp4M0NDNjN5QU5PdUh6OXVGMUQxWF9xN2l4OFp0NzNnSkI3bHk3eE44VkNLM2I4N3VBMkcwU2tfSTJoUXZaQUNuSVBReWVzM1pxNFNrNnZ3OXZnNjg3eFNzcFQ0SXpmWURzLWk1RnV2LVAzZVozcFFEUEdCLUV1NEFYcGpteVRtWHo4MGc2YlpvZXRBZ29SMmZKWFBtY2xEeDNDMkU0ajNRTjQ0akpKVnNOc2hmdw?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "OpenAI Countersues Apple, Accusing It of Stealing AI Hardware Secrets and Squeezing Suppliers",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOWFJZldVS3pwY0Z3ZS05NDF4WFNjVk12b3pJU29DdDljQkxSM3NWalNxdUYwRVZMTE51V1V1UmZyRkw0cVBDdlhseUpQVTNKS3RHM3htNTZGOUVLWUlMaWNZNkp2U3hRY2VfdTBtelhCeGZLVHlqX25JZGszc3lvdnI3YTk?oc=5",
-          "date": "Sun, 29 Nov 2026 03:21:29 GMT",
-          "summary": "OpenAI Countersues Apple, Accusing It of Stealing AI Hardware Secrets and Squeezing Suppliers Latin Times",
-          "publisher": "latintimes.com",
-          "_via": "news.google.com",
-          "source": "latintimes.com",
-          "_hash": "03984cc9e9342110",
-          "_ageHours": 0,
-          "_inWindow": true,
-          "_score": 62.84811916666666,
+          "_score": 61.89892694444445,
           "_corrob": 3,
           "_cluster": [
+            {
+              "source": "benzinga.com",
+              "title": "OpenAI Sues Apple Over Trade Secrets, Employee Poaching and Hardware Competition - Apple (NASDAQ:AAPL)",
+              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaEtTQkowQkpvVkpyUElkaGpyOWVXMjlUcE9qcDBqQTNxemJFX0dHVERIa3M4aGt4bW5hdG5YMDh2SlVBSmlXR0E5OTlKdlI5RVpFVU1taUJ3cEx4NFBYNVc3S1VqczRlOTFjMld0SHA5QnhWZUpLVGJwX2pZVFhBak5ZT3kwY2NXT3hqY01VUEFxaUphck1SVFhPRzlwSWowcVpLOA?oc=5"
+            },
+            {
+              "source": "macobserver.com",
+              "title": "OpenAI Countersues Apple Over Alleged Trade Secret Theft and Suppliers",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX0J5WERXem1ibWNMVGZkU2NtcUZwR0l4Z3ZkamVqU3I4aEJDaWFUN2VzVkZPTVpkenl6NmZoVThTajJBaXRqSDRMTzhQWXhIQUNYMU11bXMyS2tpdm4zRGd6dER3ZTBzelZNTlJPT253c1hoVUhmbzBfbGZrLVpWRnZFaFpycUF2Znl6MWZrYksyY2pZVmVhLXhsY3Z3MTJFN3FwQUJsbw?oc=5"
+            },
             {
               "source": "barrons.com",
               "title": "OpenAI Countersues Apple in Trade Secret Dispute",
               "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Xa1djQThQanFGdjZOcDZmbW9YTzRsNjlQRU5hMjlBWUJwWWxqTURNWm91bXlUcWhoMHV6STZhWUhaOERGN2tWLWE0dV8zc05TcGhXcHFiZnZrODNUQ0ZrMjFUZ0YySzVwT0tjMHpUbw?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUnFERDhKcWx0X0RoakN6VEFlUEN4VTZTbDBWZGswS1NBQWFsZW9BYVl3ZzRYUmszcmtTbnppY0FPMU05RG9wV3VxU01aNUFOTkFjQlpCOFN1aG1nSW1xREVMUk5UYWNwcTM3RWFCZFdIU3VjdldIaVNTZVNXcldFZnh3MWUzdXJyUnlNbkpEbw?oc=5",
+          "date": "Sun, 29 Nov 2026 06:42:07 GMT",
+          "summary": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress CNA",
+          "publisher": "channelnewsasia.com",
+          "_via": "news.google.com",
+          "source": "channelnewsasia.com",
+          "_hash": "589f3a6632d894e4",
+          "_ageHours": 1,
+          "_inWindow": true,
+          "_score": 61.82976055555555,
+          "_corrob": 3,
+          "_cluster": [
+            {
+              "source": "abs-cbn.com",
+              "title": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress - ABS-CBN",
+              "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3dxVGxvX3dibzNrVTZaWkdfVXRtZGlpRUhSZUJzV1NEUG9TQ2ZnRW1Ib3lncTluLXBiYzJxVDhKQ2ktUlpzanQzT2JfODNlMGtURk9zQkV5TVFPekVJaWJHbE9lZUQzTXV5LWRjellVOW10UzZrb05iWmQxakJFUGhiOHI2SlV6ejRZT0x3Qk1pejNxNTQxNHp1RFZWRFM3aTd4RTFtaXQxMC12aU5TLXIzSDhaWWtKc21ZbUY5T24?oc=5"
             },
             {
-              "source": "finance.yahoo.com",
-              "title": "OpenAI Countersues Apple, Accusing It of “Coercing and Threatening” Suppliers",
-              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMG1mT1lPYzVxQVFRVVdmNWRtQnlqUVZxc3BoU3hDeDB6TkFrcE1LUFVaTVBSSFVvcERsSlBNdFNDdHJzVTZrQmdoVTFUU0drVjNoLUxBNTM0RFkzd1lPZGswMWRjaGVpWmNRZWdyZFA3ZklBdnNULV9Od2F4M19RekpGNE1hckRUWDZqMWNFWG80ZVVMdkJtbWxra2UzbXpmaWFSSk9xMnpBN3M?oc=5"
+              "source": "koreatimes.co.kr",
+              "title": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
+              "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZWc1bTdETjhNV18tLXRKV0tGRjgwRHVKX0NKeVlYSTdrWEpEUkdxYktGY0RTZ2hWNm16MFJFa2VwRHRZLUwyXy1FZ0NNTWs2a2ppUUFDNHRPUUd2VWFEMzFOYm1YdkZ1RFdxVUFBRjVsMGhsVE1Sa3FjTnhxTDNDeWpCejBmVFRCQmVTOGw1MnoxZGxCMkl3UURQTlRLbzJGRWJoeFpHdlotSlJGMjNtZdIBtgFBVV95cUxON21qdzRqa3hWaF9Ya0ZXRmUxX0l5REFQXy1adWxIN0MwWExLVk13SGp0UXMyeHBTbnJwVk9YbFNCRXp0UzFhaWpEZUJlZjZ6eVdMSEJDMTZTRnFJY29fMXZqcGJQSFF1d3BTUi1NVV9Pel84MTFDV3BtWUpnWmdaanRySDI0aU9saExqcEJVMVRkWWJUTU5Ob1MtUnkzOGtZb2R0aGdCQ3BIci03Mmc3TWd4WThLUQ?oc=5"
+            },
+            {
+              "source": "japantoday.com",
+              "title": "Women express frustration, concern over Nvidia boss Jensen Huang's return",
+              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbF9EUWFEVHhYR182N2xTOFBaM2JHRTlFT1dKVVhEQ19JRjJ4YmZNallPYnBZbDdqSUpmNTc2d3VINUdsU2oyZUhTU293d1dpcldxOGlaa2RqNG0yOG1uUHljeDJpWVRBcldOLXNCclVOQnR6RVhZLUFKUC1obFBJTWhNbEJvQTFCVXBtZ3JMcnN4QmJfdUlBb1FSbXZhUlE1TGNPNU5XbTZwcGpVdnlEdDFNQQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI sues Apple over alleged use of former employees for trade secrets",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEVmUmJlSkN5dTdLYkR2NkxUODg3bnB6aUhOT0NWVGE1Y2E0akphdUxFaC1JZFc3X0NiUDlETE1BZWw5MUtBOEVxeWNnOFhiZUJvSGFFa0xTU1lfSm1WRXd4eEZvemZFRmtNS0FQTmh4SzFxdXpGVWV4MUdicVRac0hDR2YzdWZFak0yczd1WDBvOHlxZmktNEVKcVN6VlJwaGc?oc=5",
+          "date": "Sun, 29 Nov 2026 06:21:37 GMT",
+          "summary": "OpenAI sues Apple over alleged use of former employees for trade secrets Crypto Briefing",
+          "publisher": "cryptobriefing.com",
+          "_via": "news.google.com",
+          "source": "cryptobriefing.com",
+          "_hash": "ea48364a2ff43e14",
+          "_ageHours": 2,
+          "_inWindow": true,
+          "_score": 61.48809388888889,
+          "_corrob": 3,
+          "_cluster": [
+            {
+              "source": "chosun.com",
+              "title": "Apple, OpenAI Countersue Over Trade Secrets and Supplier Interference",
+              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT2tjd3VvdlNiRTc1XzVGTWx3QzI4Z3c5ZkNuamJlYmJEZnZmUUk4Q2RtTS03ZVJEWEh1clRNVzNvSFJWUS1kUlVfX3RnQXVaZy0tSURiY2ZGLXptR2hTUUZCenAzQnFrc0ZPUXZHQVVTckVMalFjVWplajNSaDROYVdJa0RUamxl?oc=5"
             },
             {
               "source": "cnn.com",
               "title": "OpenAI countersues Apple in ongoing trade secrets fight",
               "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XTW11Wi1QV2lsNzVvRlYyVklERHdsUkxKLXdRbjRjbDk2eC1UYmM1LXNZN2FPdEdhRC1lci1SYU56M3ZSOWMxM3p6OXB0c2h0dTFVVjBHSWNVSEZJSnNuSnBJMU5HZGd6STY3Sg?oc=5"
+            },
+            {
+              "source": "reuters.com",
+              "title": "OpenAI countersues Apple for stealing trade secrets",
+              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0FibW0xZFFBUlJ2MGJkd0NEcWZtRzkzUkdWcFl1VnlRN2dRMkpjWHpKVXlIekttSno1b1RMeWxJN2dtU0ZlS085Y1ZqTkpfM2Jaci13RUdMNFVPOWtqRldaazVrX25mMExUSkU0SmJRcHJsdnZxMWJXU05MNXFzc211YzlXNzMwRTVUM1k1MW5RQTdHbnRpU1p6Y2hQMFE0UnVBSk45eHg?oc=5"
             }
           ]
         },
         {
-          "title": "Nvidia Blackwell tech used at China site tied to Alice Huang",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQem1QU0RGTHluaXlmOHY0ZkIyamxlOTlUM3BfNmtKcjFGaDBkckV2RmM4ZlA5blJMNmo2NVlTUlFnUUlhNEtLU050QUxOdEoySHRxXzhXalh3RUpJZG1yelV6VnVZb3Q0V0ZaLWNrSlZPT3lUaG1ibkJKSzJJOTFuWjFzUTVXQW1yQjBoM0ViaWs0LUdCREU5cVd3?oc=5",
-          "date": "Sun, 29 Nov 2026 00:56:00 GMT",
-          "summary": "Nvidia Blackwell tech used at China site tied to Alice Huang The Japan Times",
-          "publisher": "japantimes.co.jp",
+          "title": "AI Data Centers: 25 Projects Canceled, 7 Firms Sign Pledge",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbm5uR0Mxb2NSa0o2UzFVYVpoZ3pweVFna3o2OWFXQWhQOWZMcjhSS3ZEU2JjMUUtUlFWb3BheEl4c3V1Vm9TdnFMWWZrZEJuS1hnTVlnVER0ZjhJSGxHbmVzMWtLX0NJb3ZvcmNua0RyQ3JWQVpNaEw2RkFWWFZrcWZwRWlKN2c2UkV4akJ2VVdJRmV2SEM3bkpuSDBvTzA?oc=5",
+          "date": "Sun, 29 Nov 2026 04:10:09 GMT",
+          "summary": "AI Data Centers: 25 Projects Canceled, 7 Firms Sign Pledge shattered.io",
+          "publisher": "shattered.io",
           "_via": "news.google.com",
-          "source": "japantimes.co.jp",
-          "_hash": "9c98d66eab49d4ed",
-          "_ageHours": 3,
+          "source": "shattered.io",
+          "_hash": "9d6dc35a20f34358",
+          "_ageHours": 4,
           "_inWindow": true,
-          "_score": 60.42339722222222,
+          "_score": 59.2969825,
           "_corrob": 3,
           "_cluster": [
             {
+              "source": "businessinsider.com",
+              "title": "The US Army is looking to turn its military bases into sites for AI data centers",
+              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMHlpanNpb3N4NEtzcldkMl9IbDNkTTctUjZtMkZySEhnSHQ3SWVGNTAzTTFLOUt1ZGVzX1dRWTZYYWMwV3lmeXd6WW5oWXFwVy1BaFk4dHNwMENCelVYeWJrRmVSSGNsd1lzcHVSaWtzNVFjUkFKaW1yQlBTN3UwamdrQlVTUFVub0tuSWotODdEbjQ?oc=5"
+            },
+            {
+              "source": "futurism.com",
+              "title": "US Army Declares Plan to Build Private AI Data Centers on Military Bases",
+              "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWXlWbDM1V2p1VUllRVY2Z2ZEdDFSQ3Q4WndVb1pKd3VaXzM3ZnpIWUVyY3k5MnR2QTVrU3pZcjQ0aFV2VHRXWFB5dkxyMTZReWFoMTBQTFJNNS1oSENoY0w0c0tJYVVXSVRZbE16M0xDdjl6dkNsbUpzYzJfbXlYZDdpQVJIVk9OekE?oc=5"
+            },
+            {
+              "source": "felloai.com",
+              "title": "What Are AI Data Centers? Uses, Count and Downsides",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VbkdZOWdKbmtfX3doaHp2Rl8tR2JsSTlrVE1BYS1UU1h0YVlQWkpZejJEYmNxbWJFQjg3MEI4Mmt6Yy1VS01PRjJkRWhWekZEY2tMdm13N04?oc=5"
+            },
+            {
+              "source": "shattered.io",
+              "title": "AI Data Centers: 120 Projects, $198B Blocked or Delayed",
+              "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWnc2SzVLakJScjR3bi1FLWRqaTM1QTh1c19mLXJ1eFhid0lucTI2TzVjTEZUNUdGb1pRVXpfSUZrRmpGSzA3RE9qV0NKVTNZRXo1aklPci13VzJEV1BObXlubXo3YkhEcWJQUFBtQ0dMM3k5aTdVeDVrZkRtQjh5VHE5WDFEMGlDTFdnTDFnVTI3S0o1SWhhMzM3dkM?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "AMD Versus NVDA Stock: AMD Is Coming For Nvidia’s AI Crown In 2027, Says Beth Kindig — Analyst Sees Two Chipmakers Heading For A Showdown",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGZNSU9GU1pCRTU4cDBnNDJ0M3R4V3BodlFUbnlEbUhyamlURXp3dVFrZVVWUlhDZTdsYnRHZHlsZXdKSHoxTEpIWEd2MjExVVV1WlBBaENrbkZ0TUVEMTFleEpMLVJReU9uX3YzcDdSZm1UQmxEZFhKR21OZEVlVXJTWWdfUTlCZ1A4U2hOU29BdlVt?oc=5",
+          "date": "Sun, 29 Nov 2026 07:33:00 GMT",
+          "summary": "AMD Versus NVDA Stock: AMD Is Coming For Nvidia’s AI Crown In 2027, Says Beth Kindig — Analyst Sees Two Chipmakers Heading For A Showdown Yahoo Finance",
+          "publisher": "finance.yahoo.com",
+          "_via": "news.google.com",
+          "source": "finance.yahoo.com",
+          "_hash": "20debac5747158d4",
+          "_ageHours": 0,
+          "_inWindow": true,
+          "_score": 57.677816388888886,
+          "_corrob": 2,
+          "_cluster": [
+            {
+              "source": "finance.yahoo.com",
+              "title": "Finally, Some Good News for Oklo Investors. And It's Coming From Nvidia.",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQlBwRXpUdHp0c2dabzJYZWthODFCSWpTdWVXcVJWSTRvVGRZYmdOLXFtOUU5YnRkVzVjbUI4cFFISUNNci1QdXRXQUtXUFNPVWhEVUhwRmRJQ2tkRHd2S2VtVkRWWW9nWDBKeGFiblZ1MHZTeUZBcGVOUW1yTW42LTB3a1lrejFPb0ZqWmhLTC03VW5Hd3d5U1B3NzZFZw?oc=5"
+            },
+            {
+              "source": "fool.com",
+              "title": "Finally, Some Good News for Oklo Investors. And It's Coming From Nvidia.",
+              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLTZkVVVST000SXVUTDdkT1RLSTZqTlpNUWFoMVRDbUkwajVKQXEySTFYdEJQc1lJd0VtcXJ3R2tUV20xTUdvTTdaUkFTZWdCQURqUi1ZQmJQSHFiN0U5YXVKUTB2dFo0eWRId0llZzVEa3I1NzBwaG1YLWpNRGRaczZLaEJGak5pYVNGQ1RnVWp5VUhqVDY3Tm9ld3RvUEpvbEl0Zm9QbW45aVJ5bkF2bHJB?oc=5"
+            },
+            {
+              "source": "barchart.com",
+              "title": "Jensen Huang Is Back as Nvidia CEO. His $500 Billion AI Financing Plan Still Hasn’t Deployed a Single Dollar. What It Means for NVDA Stock.",
+              "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPVjhFV25qTkx1YnVKRXoxY0lKZkNWZWhtd3JUZ3VnRUlsZkNiNkpIOThmVFVqbnBjczgxVnY3TnQ2Z0FRcWMtRUQ2LTE2X0hnaXZVcHBVMm9mU0lyZEhMMV9KaDRCNnhYSEtVWkxQQ21vaGVtYVVHbFAyQTB5YklzbnA0eTJ4eWotSUJnaFZYTnVDN1lQUDVleWVSRjFnMjRfbnZjVHFmckZ5LUpIU25LUmFPQUhxOF9SbFN3cVdRMnAwbTNWUUI1RFlpZjVCQkFwWXRlTlZWUW1GS04wMGJNR2h4MVBuTWg0NzFKYkRCcXN3UTZMYmRWUUpFYmpWRDdLVlFIazQyaVdjUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "AI data center developer Lian picks London for a $500 million IPO",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTGc3N25iN0JtTUNtTzlCYi1SX2Y5QzhBazZWNF91dEJEZy0wZ0NpV191YTB1UlgtY1d1dUJHWS1ldGt4ZWdoeEYtNUd0UlUwOWg5OGkxVU9CSDhwZW5uSVV5ajRDZlplQVJzbmNoUTRUY05OWUlmb05NYXhMRUVxOVRzNmZwcnlZU3lJMTl3?oc=5",
+          "date": "Sun, 29 Nov 2026 07:21:23 GMT",
+          "summary": "AI data center developer Lian picks London for a $500 million IPO MLQ.ai",
+          "publisher": "mlq.ai",
+          "_via": "news.google.com",
+          "source": "mlq.ai",
+          "_hash": "8489ba5bb70c2ffa",
+          "_ageHours": 1,
+          "_inWindow": true,
+          "_score": 57.484204444444444,
+          "_corrob": 2,
+          "_cluster": [
+            {
+              "source": "datacenterdynamics.com",
+              "title": "AI data center developer Lian plans $500m IPO in London, UK",
+              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYjdoTHhpMmdSaG5SbUNURnNWSTRhYUxIQlBSSV9GbV9WMTlMODFqb1BXYjc5QS00NFNWTDFTUEdtbmtweVBjSWFWLXU4NFVCX1lXemNQUTYyWkN2VVZqcjlEQzljOTQzMnVfZHJxWmJ3NlJrRzVRNExqd2V4TlFxakR3cWpsUGhoUUYxbjNrV2YxWm9Gd2NydjFwQnBHYjRMaTVj?oc=5"
+            },
+            {
               "source": "bloomberg.com",
-              "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
-              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5"
+              "title": "AI Data-Center Developer LIAN Picks London for $500 Million IPO",
+              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLXBRTGlkT1ByU1RmQXNuWFFvcUlzLW5Yclczdm9pQWM0SXZUZWhrT014Q1E4T2xtSkxlMlVqVXgtSlpJXzFwNTFRQ2ZUekZ0WmQ2cThac3VldzFKT2phcWl3Vk5CMUNBRHU0aVB6NUlYdHNEeDdpSUUtSXBSbVlXc3gwZllMRWJqQ3NfNGdmRUFjWDFRQ0RCR2E5WXRSZEZ3QWNOYUNZM2c1dWhEUjc2b0ZGUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Yi He posts support for Jensen Huang amid Nvidia stock slide",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzUTVEU0ZENXNWRGF4TDJmR2NGbkVieW5iMW9QQ3Y2b3V4UU9Kc2R1R0luV0VNNDlpTmdWd19BMFhMNjBObGRMZWdhRzZmOGVJc1M0WVVhNGZVWmJiQ25VYzk5d1BPVWt5ekl6a1g0SlVlUQ?oc=5",
+          "date": "Sun, 29 Nov 2026 04:04:45 GMT",
+          "summary": "Yi He posts support for Jensen Huang amid Nvidia stock slide Crypto Briefing",
+          "publisher": "cryptobriefing.com",
+          "_via": "news.google.com",
+          "source": "cryptobriefing.com",
+          "_hash": "007efddb27a019fc",
+          "_ageHours": 4,
+          "_inWindow": true,
+          "_score": 54.206982777777775,
+          "_corrob": 2,
+          "_cluster": [
+            {
+              "source": "finance.yahoo.com",
+              "title": "Nvidia Stock Has Swung 5% or More in a Single Day 5 Times in November. Here's How Big a Position I Think Makes Sense.",
+              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWlc1UEpNSWl5YUNZenJEYjNMX3gyLUdJZkU3aEVrMGxSWFdsTndFTUpPYXQtdzkyb3Y0SkI1LVNVT1FNTll4TnR0VHlVeUVqb1ZmSi1YOENhak4xdTF3eV9WN3ZTQ0hXcVlGb0NHNWx1YXVTT2NYRHBXMjBxaTMwODNmSVdOQkhGb01yVHNBUlFyNmts?oc=5"
             },
             {
-              "source": "qz.com",
-              "title": "Nvidia Blackwell chips found at Shanghai site tied to Alice Huang",
-              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV1A3amZDblhrbWhqMUo0cHR3bjN1SDg4aXBvU0ZSc1o5eXhQaFlSMGVZZ0h6U3R6djJGOWpHLVI2MzVGWGJVYjg4bUxubmduRUt5OVlqaGRXUVRZSTVJSzNBamJBUFBrRFZELWZUam9KTl9ZWUl6WFZQejZ3VnRrQmdvOA?oc=5"
+              "source": "finance.yahoo.com",
+              "title": "Nvidia Stock Is Still Down 38% From Its Peak Despite Jensen Huang's Return. History Suggests a $10,000 Investment Today Will Be Worth This Much by Year-End 2027.",
+              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNnEzWGU3QU5uZ0ZucElnUVlLU20xX1FjRVFQV3FNaHJ4MnYxVmZnbGc0dWx5MjFaOVNrVmplTTJqUHhjU0Z1OWRGcEItRzJaRW5HcTUtRmI0ZTVUM0s4WUNFRFRwakdOSjdkY19YM210N3pPVTZHdnNNV3k0TEUtNExMRlE4enF2am5FTjZjMXM3OTVuRHc?oc=5"
             },
             {
-              "source": "gizmodo.com",
-              "title": "Nvidia’s Advanced AI Chips Are Being Used at Chinese Data Center Tied to Alice Huang",
-              "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV2NzQXdmVXpOU1FuSE1ZTTJBWEV6OHJJLVJGRFZqTTB2VWdzTENXY1NfNFdSYXN1SzJYUU1FbWIxWGN2WVoxcUlHUFBicDB5am9WOGItR3RjYXdPTjdwYU5ZcUlZbUJfNjBlQ2NjbHhhcG16TDdoaE82Tzg0WjJrRTdTTjdyX3JycWQ0R3FZWkNpNElEYVZ1eGtNbkVxUWt6ZWpaYzR0VmZ6d0J1RnNJ?oc=5"
+              "source": "fool.com",
+              "title": "Nvidia Stock Is Still Down 38% From Its Peak Despite Jensen Huang's Return. History Suggests a $10,000 Investment Today Will Be Worth This Much by Year-End 2027.",
+              "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNc3psZ3dCd3hiSU9ZOEU2MlF1N1YzYjdKcTZYdmNaUVJ4TFZWUVFzRnVMTEtibmwwQU1zSkE4bjE5dUFBWnB5ZzJJY1hsdlpuZjF6NFdLYWR5c2Vpd2s5OUF0bmJqbmxEdjJBZ0hFSEJmc2Z1cy02M2dJOERTbVUzMDhWeGhmY2pDY1o2Q2wxWGdZNXZmUjlZalVmZXBpTVlOamEzOTdYQjZxcFM5eHVaWFNfMWEzUkZaMWNCYkU2alJiWkJFY3VQdEs1Rjh1bV9ZQ0JFcGVhWGdIUU1LVVRjb2RKejlwU19rZTR1UzdsMUxnWXlwNVRvYlVsU0U5TkNNbHFKMllTNjVSekIzakRMZWZobWtWZ2ZrbUJyemNFTkp0dS1taTUwVmhBMA?oc=5"
+            },
+            {
+              "source": "finance.yahoo.com",
+              "title": "Should You Buy Nvidia Stock Before CEO Jensen Huang Testifies in Front of Congress on Dec. 1 and Dec. 3?",
+              "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaXhCU0JSVk9nU0hfMTFwNEVXd3V0ZDRNREo5VlM1ZUdCQWZlZ0tEVFlMY1J5MkhPczdmVjdXWElpdHpScTVsMFhrOWV5Qk0tVnBFSzZKb3gzX00wNVBRVHlQajFaYy00YjItYVpFSG1ZX1Z4aTB3UmtRM0lGMHoyS25nSlQzYUxCSGx1aWJsVTM2bHBJMjBz?oc=5"
+            },
+            {
+              "source": "finance.yahoo.com",
+              "title": "Nvidia stock is still paying the price for the Jensen Huang CEO drama",
+              "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTEw1bXM4LW9fQ280Q256NWtHYXowN2YzeGFmb29VZzVZcXZacTNwODZubi1TR2lzSXYtZFUzWVpMS2RPdkdYeVZmd29HMkZNaFZOdXlQRl9vN3czUDNoUFZENUtvQ0ltWUdGUHR4OXNTdFNzMkRLNHJMTUUwYkJobmNTd1R4aExmRjhFTExpaFJhdTJ5MlJOWnZEelltN0QwMzZGbTlmRHYwTnl4amQ0M1VwYkVCcl9zdVVHaVY0UGI4Y3J4WThVOTZlSWxOUQ?oc=5"
             }
           ]
         },
@@ -153,9 +359,9 @@
           "_via": "news.google.com",
           "source": "thestar.com.my",
           "_hash": "1bc3c8c0f981bf08",
-          "_ageHours": 1,
+          "_ageHours": 6,
           "_inWindow": true,
-          "_score": 57.57339666666667,
+          "_score": 53.21114861111111,
           "_corrob": 1,
           "_cluster": [
             {
@@ -166,189 +372,23 @@
           ]
         },
         {
-          "title": "Google Pauses Belgian AI Data Center Build After Wallonia Flags Lack of Permit",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81ZFkyOV9RaUI0Rk45S2YwdjMwcHNiZ0JFS2poa09wSHpSdDQxc1loOEQxcXE5bDl5U25Ua0xHQ2t2Z1BrVmNSdXVhVVVhanJkUno1dWgzbHFYQXRwbDdMNzgwLWs4emo0Mi1GV0UzbUNpNS1TMUE?oc=5",
-          "date": "Sun, 29 Nov 2026 02:55:00 GMT",
-          "summary": "Google Pauses Belgian AI Data Center Build After Wallonia Flags Lack of Permit BigGo Finance",
-          "publisher": "finance.biggo.com",
+          "title": "Anthropic says Claude is not sabotaging your AI-related project, but its users believe otherwise",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZlRQMWtKLUFlSEVuR1pBc1huYzllLWxOVGJqS0NIZWVVMWhxc3ZKaXlXb1U0Mmlla2FBVVVHUWdOaEwwU1l1UzQ2ZWZfQkZhVkowWWN1eDVVR3ZDQWY5MEJxUWxpSDRVQ1J2cVZXX1d4QkJENWZ2UFFqdUd1LUVNVU5WRGdva29SMlhEV0xVTy0?oc=5",
+          "date": "Sun, 29 Nov 2026 07:35:23 GMT",
+          "summary": "Anthropic says Claude is not sabotaging your AI-related project, but its users believe otherwise XDA",
+          "publisher": "xda-developers.com",
           "_via": "news.google.com",
-          "source": "finance.biggo.com",
-          "_hash": "9d86d3246c6e72eb",
-          "_ageHours": 1,
-          "_inWindow": true,
-          "_score": 57.406730277777775,
-          "_corrob": 2,
-          "_cluster": [
-            {
-              "source": "bbc.com",
-              "title": "Google halts 'illegal construction' of Belgian AI data centre",
-              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85MHd6N29qRWxGV1dFMzJBVUlvQkxuWThCazdzcXl6dHM1Vk1WMDRTcXFmZ3NVWktKekFsd3ZuTnVTbjhtblJSY2NTZUo1cmZiLXdsNXpidE9iMVE?oc=5"
-            },
-            {
-              "source": "unite.ai",
-              "title": "Greenpeace Reports Construction Halt at Google’s Belgian Data Center",
-              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOME5TZDJMSGN3UjJxWjhiUlc4bWRkS3pZRkdrZl92b2ZtZlpUUWpST3pwbGNiZ2lhaTZKb2tzSDMydTNDamU2MTk4RmpKQTJ0bzg5c1pOaHFUcVRwR0FUX2tHOHdCaE1rWWN2OFloaUc1azgzWnhFREFOM21ZX1RBZUdlZjVrOV8wWGVXcE5rUklNV2M?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Analysis: What Jensen Huang’s Nvidia Scandal Means for AI and its Governance",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51MXdpSGJsTHdEUDVaSEt3T3dOVjF6NWVkQ0FFNmZ5MU1JR3hUX09kajRtajlzMjJLbFNiXzBtSnlRUXc5V3puQVlsZTZHWVBmZzJZWGEtMDhrWDhWRHJKY3dQQzJwdw?oc=5",
-          "date": "Sat, 28 Nov 2026 21:50:45 GMT",
-          "summary": "Analysis: What Jensen Huang’s Nvidia Scandal Means for AI and its Governance ColombiaOne.com",
-          "publisher": "colombiaone.com",
-          "_via": "news.google.com",
-          "source": "colombiaone.com",
-          "_hash": "0cf2691efb71a017",
-          "_ageHours": 6,
-          "_inWindow": true,
-          "_score": 57.33589694444444,
-          "_corrob": 3,
-          "_cluster": [
-            {
-              "source": "rollingstone.com",
-              "title": "The Nvidia Scandal Has Been Brewing for Years. Here’s a Timeline",
-              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNnZJbDBCMnl5QmlIM014ZlBOU0tmeXNqZFR2WmEyQ1ZvV1FlYnRNbE53bWZXeEZpbWh4dy1IZjlVeWROaF8yRWtvV0ZqZjFLc1FmVUl5TlZ6eFlfX1FLSzVnb1RWX2d0VGplc2ZURi1LOHBFVUdTQ2E0aXlqU1htV3g5Nm1wZEZFSlU1Q2xwV0lKNmFDRzNNVzVfcWRDSlF1V1Y1V0NEdw?oc=5"
-            },
-            {
-              "source": "finance.yahoo.com",
-              "title": "Nvidia chips on sale for $3M in China — as Jensen Huang scandal and US crackdown chokes supply",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaFNHTjdIUlp0OUVGTWdNZnJtcTdWeGpSSE5UbE9WSmhYVFRYUGhPOHRBd2VIa2tuVU9PZUJOS2wxTjZUWWdUXzFmdG14QzlueFZLYXVqZDJIeEFQTkYxbjVlekw3WGZBNmVsdGtBbTZPZ2tSQkQwQjM0d25PRDlrZkM4T2tHc2lFY1pTOExyNmRHZXEyRW1TMlE5VWFZQQ?oc=5"
-            },
-            {
-              "source": "nypost.com",
-              "title": "Exclusive | Nvidia chips on sale for $3M in China — as Jensen Huang scandal and US crackdown chokes supply",
-              "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQS0puVFFobWNIaE5UVjBQR2ctd0VEWVBYRXFXU2VzLXVBWnZ4MnlTSmN2VC1JMnM2X0Z6SDFYZXF2SW5kOFN5UGlZSGFVaFo2ZGNJS29BQmhzbVFGeDBuaEZHSDVnZjBEaW51N1BGWUVKR0JCTjRKZGhONVpIXzI2RkdIUFlOTFhIdjRVdGo3c2dtZnZQTmdmdXE0dEFEejhtV3o0cmtnU21lWjgzS3AwN3VReVdZb1o5eDloMXpRbUI2eTdIVjM0bFJZbHlfQ2FQWWZKQw?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Trump says SEC plans to mandate use of ‘Super Intelligence’ term",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYk83UU0ybDZtTjFzT2xXOHRRWVZKYnNjX0dXQkRhalE0Q0VjOHY2dE00RlNxcjVXR3o0RnB4UExMSlUzbTNkWFdyNEJpclh3ay1Kd2VsQVpGbk9xdkF1aWg1SWd1RGFFajRzQTJIS1doamJ0SHBtbTFQQ055bG4zeWE4T1ZIRzVKYmZDay1zZm0wQlFqNlNrYXNSOWlKNGFZSUN1MndSUllrUUN5cDN4aGduc1FjTExUR0pUYU5EMzFDdG9ZWG5XZGJIaVBQdUVucVdv?oc=5",
-          "date": "Sun, 29 Nov 2026 02:38:20 GMT",
-          "summary": "Trump says SEC plans to mandate use of ‘Super Intelligence’ term Moneycontrol.com",
-          "publisher": "moneycontrol.com",
-          "_via": "news.google.com",
-          "source": "moneycontrol.com",
-          "_hash": "bf812a01dbd88917",
-          "_ageHours": 1,
-          "_inWindow": true,
-          "_score": 57.128951944444445,
-          "_corrob": 2,
-          "_cluster": [
-            {
-              "source": "washingtonexaminer.com",
-              "title": "Trump says SEC chairman will soon make ‘Super Intelligence’ vocabulary mandatory",
-              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaG1zdWpUTnhXQzh0OWl5XzhCNGZBajc3QjdId2lqenJ0WXlHNW9lNTk2X0M2LXY4LUVEeFNua0RHSkRqRk9sZnJmeVpCd1A4MFFObkJ5QVpBeW1ZS29MUW1mdElSQ0pZOGU4c1ZQaWQwZnVKS0xkbjVVX3pTeVU3dVhNZGVGWldaclhJMXhidnVEZFY0Y2o4SFZBdVBsLWVfMVpGdjNob2x0S0tWUy1Kd0pPQWMwcllJZWVKNg?oc=5"
-            },
-            {
-              "source": "bloomberg.com",
-              "title": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term",
-              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMTJ4bkdSRVFtRVdlWTA2WU5zYWJNeFZXZERTeFdNNGtPWW84RFRoQll4T3lCa2JOUEVfbWRueXp6QUQ5VV9qS2I1anlhRk83UXZYZkNiamEtRU55LUdoUlVFemtfYWI1a2xlekxLT0Nkdl9uc25sRXNlNzl0dmxVdG9jLWlIc3kyNllEUkVIeFhnNS12NXl0enlmaUdTN3ZGZEF0ZVpsQWctbVFjZTMxR1dycw?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Nvidia Is Headed for Its Worst Month Since April 2022. History Says What the Stock Usually Did Next.",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOWHFGSEF4bk1vbGhsSFVJR2pPTEVkZzN0VHZYcTNpQlQ4bmxpSlhNU3lFdFdXVGxyOFNxeVBrTlhRZDlSZV9BQW9wR2lQVW02NGstOEVqd2U3V3dFOGtUVWlXb05RSGNwZ0Z3aldTY0hvUGUyeFJwSWUwT1BFajVSdU8zekZ1ZUxoODVUczVUWTJQenZQN291cEg4Umc2djZ6V0dXWHlCVk1ZYlM1Qzd2a05saTQwRHVVZ01lOVJFcHN3YjZpdXc2b25FVFByaDJmcUJldzMzVHc2YlBnQmRXUVh5Zk5JMjFkNzhxNTNkMWp4aHhZVVFOenNMV180VU1jY0lSV2VzVG44U2dKSlhiTQ?oc=5",
-          "date": "Sun, 29 Nov 2026 00:26:41 GMT",
-          "summary": "Nvidia Is Headed for Its Worst Month Since April 2022. History Says What the Stock Usually Did Next. The Globe and Mail",
-          "publisher": "theglobeandmail.com",
-          "_via": "news.google.com",
-          "source": "theglobeandmail.com",
-          "_hash": "2bca45032082a641",
-          "_ageHours": 3,
-          "_inWindow": true,
-          "_score": 54.934785833333336,
-          "_corrob": 2,
-          "_cluster": [
-            {
-              "source": "cryptobriefing.com",
-              "title": "Nvidia stock drops 26% in November, worst month since April 2022",
-              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSnFDZUtQSk9XSF9qaVNwVklDUElNLUdwTjY0T3NGZXRHNnJkWk9iMkktUGdxYmttTTdhb1BRZFNkZm9lM3pvLXFNTENFbzBNcEFkTER2bTVWa1pZSWtLSWozY1FDb3VMS2JpQWxBNkgyMEMzWndaWDQyb1JzQ0hOSDZPcUIxVlBIT0dENHJmREVndzhj?oc=5"
-            },
-            {
-              "source": "fool.com",
-              "title": "Nvidia Is Headed for Its Worst Month Since April 2022. History Says What the Stock Usually Did Next.",
-              "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOWtsVUVYRmUzTHNzb0IyUlJTYzVSbnhPTlVJOFdZRkhBdkoxLTdheGM4S2pFRW1jR3Nyd2FtZjJnOVZVN2NaeDdrMnNaREVrR0I2ZHJfaWtzVndMSGpLalFLakpUQ1NKdW04M0VwVkoxZHFLRzUxeWI0bWlnWjZWdGl6N1RJRnJ1dWpZRjVLRUVobk90ZmdQTVRNN211ekFhWUpaVlNsTzVSQ2N1OG9ISVNIb0poQWVZUElUYVdkOHRJdE5XUGNhYk1HeUVBaURZTkpLSHFWODg?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "The US Army is looking to turn its military bases into sites for AI data centers",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMHlpanNpb3N4NEtzcldkMl9IbDNkTTctUjZtMkZySEhnSHQ3SWVGNTAzTTFLOUt1ZGVzX1dRWTZYYWMwV3lmeXd6WW5oWXFwVy1BaFk4dHNwMENCelVYeWJrRmVSSGNsd1lzcHVSaWtzNVFjUkFKaW1yQlBTN3UwamdrQlVTUFVub0tuSWotODdEbjQ?oc=5",
-          "date": "Sat, 28 Nov 2026 19:23:00 GMT",
-          "summary": "The US Army is looking to turn its military bases into sites for AI data centers Business Insider",
-          "publisher": "businessinsider.com",
-          "_via": "news.google.com",
-          "source": "businessinsider.com",
-          "_hash": "3b0b92130e3a28e9",
-          "_ageHours": 8,
-          "_inWindow": true,
-          "_score": 54.873396944444444,
-          "_corrob": 3,
-          "_cluster": [
-            {
-              "source": "futurism.com",
-              "title": "US Army Declares Plan to Build Private AI Data Centers on Military Bases",
-              "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWXlWbDM1V2p1VUllRVY2Z2ZEdDFSQ3Q4WndVb1pKd3VaXzM3ZnpIWUVyY3k5MnR2QTVrU3pZcjQ0aFV2VHRXWFB5dkxyMTZReWFoMTBQTFJNNS1oSENoY0w0c0tJYVVXSVRZbE16M0xDdjl6dkNsbUpzYzJfbXlYZDdpQVJIVk9OekE?oc=5"
-            },
-            {
-              "source": "felloai.com",
-              "title": "What Are AI Data Centers? Uses, Count and Downsides",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VbkdZOWdKbmtfX3doaHp2Rl8tR2JsSTlrVE1BYS1UU1h0YVlQWkpZejJEYmNxbWJFQjg3MEI4Mmt6Yy1VS01PRjJkRWhWekZEY2tMdm13N04?oc=5"
-            },
-            {
-              "source": "economy.ac",
-              "title": "\"Regulation, Local Opposition and Funding Pressures\": Will AI Data Centers Facing a Triple Squeeze Compete for Survival Through Operational Efficiency?",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sc2V0N1NsanFkVXhpeU1hbTh3R1FWQ1ZxcjdMS2RDd0VEd2xRcFpzWl9VZ3E3UTdMYUVZWWlOQi1uZTBoR3BPMXpTd2U0eVJ3ZDlpWGdRRQ?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1HRm04QlIzejJZRnk0ck5TaEpqTlU2MkFVOVlXbHRQRi1BalpuR2FzOHZwTGdURlRHZXNlNkktOHljSjN4RFlUTg?oc=5",
-          "date": "Sat, 28 Nov 2026 23:28:36 GMT",
-          "summary": "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas Stocktwits",
-          "publisher": "stocktwits.com",
-          "_via": "news.google.com",
-          "source": "stocktwits.com",
-          "_hash": "4729f0808556568b",
-          "_ageHours": 4,
-          "_inWindow": true,
-          "_score": 53.96673055555556,
-          "_corrob": 2,
-          "_cluster": [
-            {
-              "source": "finance.yahoo.com",
-              "title": "Prediction: This Will Be Anthropic Stock's Price in 1 Year",
-              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTm5iaGEzcFZVb2hNZnJjOXJ3OVJ4SDAyRXFsZnJjejJWTU5saWNEczNXM2syUUdidkNCZ0dnTkI3VUJjTDVreDUwbk9yT21nVDRfTFNjSTZ6NXdTYjF0VVlwczVRRjNsRUVSTU5XQjd6YUpVWkVVNFp6MWhQTG5mWUNzMXNtYXllbW92MUtQcko2cC0yUEZDc2R2dFk3OGduN3c?oc=5"
-            },
-            {
-              "source": "fool.com",
-              "title": "Prediction: This Will Be Anthropic Stock's Price in 1 Year",
-              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNXctcVJEc1o0QlZ0WklScUdqdlczckw0X2hnUkFoMDhEWm5HbWxWN0tRbjNDSFVVYTM3YWZUOEdpdXpZeW42bENfUk92eEoySnVNb3RPTFlPWlQ3cC1aZEtnVGIxUGFOUGJRU3J0OEQ5azlfc1c1NU9RTGRBNTBWTjc3Tzg3NGpIYnRxNTdxOUx4TmRUSzJDLThIRExUTURmWnc?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Intel's four-year-old Gaudi2 beats NVIDIA's H100 in one AI inference test after software optimizations",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOEJDbm5lQ09WaWNVVjRubXd4WGYyYVRtZ3ptUXozbHRvSEZiQnVPMmE0Wm5yUndyRXQ2X3M4NmFwZHEzcGpuWnRoWWgtVGJtWW9YcnJWNjFPd2lPMkFFdWpIdW95QzlFVGlVY2N5bEdMdkdWX0k3dXdocUs4SE9makNZbHR3V2VCYmtBR0lkaC1idTNlTU93TGVNYzBNcXotLXFOekt0dXg5UVhfczVVM1RLN1BwR3ZGMWtGb3lWYkVXWk9Wd05zX1RiaEMwcmExbHU0azBPLUlxT1R2YmRyd29ZOA?oc=5",
-          "date": "Sun, 29 Nov 2026 03:03:15 GMT",
-          "summary": "Intel's four-year-old Gaudi2 beats NVIDIA's H100 in one AI inference test after software optimizations TweakTown",
-          "publisher": "tweaktown.com",
-          "_via": "news.google.com",
-          "source": "tweaktown.com",
-          "_hash": "e37aedbf761c1380",
+          "source": "xda-developers.com",
+          "_hash": "7523a4d610c86257",
           "_ageHours": 0,
           "_inWindow": true,
-          "_score": 52.54423027777778,
+          "_score": 52.71753833333333,
           "_corrob": 1,
           "_cluster": [
             {
-              "source": "wccftech.com",
-              "title": "Intel’s Four-Year-Old Gaudi Chips Deliver 60% Higher Decode Throughput Than NVIDIA’s H100 in Qwen3.5-27B, As AI Software Optimizations Unlock Full Potential",
-              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbHNLLUs2Q29kWmlnYW91akl6TjBsb3JwZzFZZ2pEa2xZUmliR2NPRDhMdFYydDQ0M0t6QWMxYnNGUzNySWJrUHVXcGRDb3c1c0NrMktsN2dKaldjRlMwZzBFNndNNFEwb3B4WE4teWlnR1NqWVFRT0Y1ZzFTTHBaMW1OLXZUQdIBiwFBVV95cUxQTWpJbXEwZHdIU0pTalpscnc3aWxRRjVBa1k3SC04dl9SdDBlQjRCSFJSZTBPZGtRT2RZN0dfak82ekxLY2E2S0IzRVdVYlVzVVN6R1NFYkZWelNuR0ZfdGRQTWZsUDNDbjd0VzJEdFBZZFF3Y2g5NTlZWVB2dXJkNzYwMVd4elFOQWxR?oc=5"
+              "source": "nacionale.com",
+              "title": "Is Claude sabotaging people's work? Anthropic says no, and blames 'overcaution'",
+              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGphRWI2SThkZGxKN2ZnM0pVc245Y0dxdG1NdWxyOThnc25WbUZpZXlJQkxsMGpUMmFPQ1lYVHRhVzhkcUNJN2hUNFFEZUFGWmIzcFc1SVdHVldwVzZrUDdQbVM4a0k1UmpZT2RTUno1djBGZnZMbVRjQmtpbWVCYmEtNkY3ak9IX3ZzdEJRMkd3TDRLNVlfODBYQkxxeWxzZUFKRjVvcFM5czVLTnJyM1dB?oc=5"
             }
           ]
         }
@@ -358,42 +398,6 @@
       "name": "Space",
       "candidates": [
         {
-          "title": "Space Exploration Technologies (SPCX) Plans Annual Share Grants For Every American Child",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnd5cUkwWlNkWGhONmRIbWo5eC0zNlpXaVFuNkhaNU5Fems3T2NZVUdteldrd2x5dU53MDlIQ05uVXg1YkQ3TGk3R2hLeG1yVGpCeUtPZDhJLXVMU1ZScEMtWmR5YkRVM0R4SkVDV1M3QjVLY0lEaEJZWDh1LVVWWlNnWDVvR2xjLVN2N3NFemd0bjhDS3RyZ1ZhSzk1d2VIcWs0aGFDUHJEQQ?oc=5",
-          "date": "Sat, 28 Nov 2026 22:06:56 GMT",
-          "summary": "Space Exploration Technologies (SPCX) Plans Annual Share Grants For Every American Child Yahoo Finance",
-          "publisher": "finance.yahoo.com",
-          "_via": "news.google.com",
-          "source": "finance.yahoo.com",
-          "_hash": "565357f031d9281e",
-          "_ageHours": 5,
-          "_inWindow": true,
-          "_score": 57.60547722222222,
-          "_corrob": 3,
-          "_cluster": [
-            {
-              "source": "simplywall.st",
-              "title": "SpaceX (SPCX) Will Grant Two Shares A Year To Every American Child",
-              "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYURfS0ozMnk5X3VuRnE5MTRKUWRzRWZaQzZyY2NZbTctalBtWEItY1ozNmVnRXFsemhKSFZMMXY3S2x2Rl9GdUNfcXo2ME9aYVM2R0F2SkFGSGE4ZEo0UHRYVWw0dWpQSE90UU5VczEwSGdJczRHWDlTWkdpajNvYzk0Z1NpcGV2ZncxaWFVMFphc3ZGTjlhZUptUUw3bmVndmxfNDJCaXhiLTQza0lRU2VOV0JYa1FTei1RSGlIbjBpV1JMM1hBamJEQXBjNWJpSGx4VlpQalJqMF9BTG1mLWN30gHnAUFVX3lxTFBjdE90OG1rQ0hndjdzQ0I2LXBGMWdwSWxUQ2JDaHV1Y2pudkw3NHRKc1JyaDVZTGhJcGtLc1I2SE10Z1Y3eHp2c2ZVT21VSmNzdzJkWHFtTDVIa2QtX3VYNVdzNTg5R2N0b2d4VFlNNlAyV21tSENiZ2p3MkpFZTFIbDhiSG9Eal9VUmFfZFA2ZGhib2pJNkprZ1VvRnc0ZE91aklPXzJjS0xvRnpvSTY1ZEZxLWgwaElXaFU4Y0o3RC00c0xZT1I2TC1lS2dhNHpSclJfcEUwX1dwU2lRcElFMWxqZUNlbw?oc=5"
-            },
-            {
-              "source": "simplywall.st",
-              "title": "Space Exploration Technologies (SPCX) Won FCC Approval, Is It Still 38% Below Fair Value?",
-              "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZXI2TU1zWWVxRGUxMy03czctS3phZ0VYSGtsRk4yeW1sMk1nY1gyYmZENzJQWjdlclk3SWU2VGd3VmNwbW9ta091NklDMHRzUXlhaFZEUk43bmFBTmY1LTB4WGtkX2Q4UW5UaWNkWjhyWkNTbFVURTFzR205NEZjMmhXUzhpZ2NuVlg2cDByWFFSRU1tWmxqOWxnSUpmeWcyMW4tbVMyTUF5bEhsRmdTRmZkTjRpZ1pNbV96dmNJUTVEbWl1bjVneFBmZHFPd0hHOFk4dkFuX05OejQzY1NYQ2F30gHnAUFVX3lxTE1CaXE3T29ZTW1yZ1B2akJyZkQwQVdITnZyeXpwV3pWd0lZdkpFVllfVWxPTUVlMk44V1VLeEdiZkdiSnhUcGlJRGxMRlEwa0lFdnZOMmlaSzI1eDhCNU81c1hFMk1ya1lmQVgwWndfcUtaMjBGU190d0ktZGR4MDVjaURLTU5pYzZ5b1pYdVJOZDJMeXpIcFV3ZzQ1MFQ4WlVKdElIV3BXTWpPeVJYLUo1QkpPV2k2LVNrNnd6Z01ZeWlCV2twYUtJdGprVUliWU52Y3dpMWlKcThCUUdQTXpmU0lOSjNvOA?oc=5"
-            },
-            {
-              "source": "theborneopost.com",
-              "title": "Xi says joint space exploration by Chinese, Pakistani astronauts vivid embodiment of deep-rooted friendship",
-              "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSktQNlBrNnNtY05wZXdvVkNrZFZGaE51NlNtOXUxaDg0dW5HNFdidDY0OXBPSU1BRHFheU9wUVQwQ05UM2FPLUhBZ0pfVVBWb01rdjZidFNtMVpiT3RQMFJZbnVXNXU2cU9nanIyRDJSTWJ1bjlMVTFSM182SkU0dUZvSVpOZUM3ZV9vXy0xbExXMGJ0SHQxc0xXcThHNjZFVnc5eWRyMGVkOXp3SjE5elBqelFwcDZNbTJqeVJZLVBKYWFTYTdxRjVORThMV0VCb2JKTTdqNTBvcEVGOS1LR3V3?oc=5"
-            },
-            {
-              "source": "wired.me",
-              "title": "Who Will Run the Next Era of Space Exploration?",
-              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sdkhLVkRPMWVuMHJCN0ZiRUMtLVR5NzRCeFY4UjB4LVAxdzhmcG1kdG1ySjBJM29KWU42X2t2NEpPeURmR24zelNucW5Pb2FuWkJCVUtnTHZhTnVxZHFBVGFLOU1aYjEwaEk2YU9oekV3RWZSZGtOTTF3MHFPdw?oc=5"
-            }
-          ]
-        },
-        {
           "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
           "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
           "date": "Sat, 28 Nov 2026 19:17:04 +0000",
@@ -402,9 +406,9 @@
           "_via": "spaceflightnow.com",
           "source": "spaceflightnow.com",
           "_hash": "7d0f11a0dc128f22",
-          "_ageHours": 8,
+          "_ageHours": 13,
           "_inWindow": true,
-          "_score": 55.774366111111114,
+          "_score": 51.41213305555556,
           "_corrob": 2,
           "_cluster": [
             {
@@ -425,6 +429,74 @@
           ]
         },
         {
+          "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+          "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+          "date": "Sun, 29 Nov 2026 05:05:00 +0000",
+          "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark [&#8230;]",
+          "publisher": "",
+          "_via": "nasa.gov",
+          "source": "nasa.gov",
+          "_hash": "08e28a5778ec0e88",
+          "_ageHours": 3,
+          "_inWindow": true,
+          "_score": 45.21102194444445,
+          "_corrob": 0,
+          "_cluster": [
+            {
+              "source": "nasa.gov",
+              "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
+              "link": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/"
+            }
+          ]
+        },
+        {
+          "title": "Space Exploration Technologies (SPCX) Plans Annual Share Grants For Every American Child",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnd5cUkwWlNkWGhONmRIbWo5eC0zNlpXaVFuNkhaNU5Fems3T2NZVUdteldrd2x5dU53MDlIQ05uVXg1YkQ3TGk3R2hLeG1yVGpCeUtPZDhJLXVMU1ZScEMtWmR5YkRVM0R4SkVDV1M3QjVLY0lEaEJZWDh1LVVWWlNnWDVvR2xjLVN2N3NFemd0bjhDS3RyZ1ZhSzk1d2VIcWs0aGFDUHJEQQ?oc=5",
+          "date": "Sat, 28 Nov 2026 22:06:56 GMT",
+          "summary": "Space Exploration Technologies (SPCX) Plans Annual Share Grants For Every American Child Yahoo Finance",
+          "publisher": "finance.yahoo.com",
+          "_via": "news.google.com",
+          "source": "finance.yahoo.com",
+          "_hash": "565357f031d9281e",
+          "_ageHours": 10,
+          "_inWindow": true,
+          "_score": 43.24324361111111,
+          "_corrob": 1,
+          "_cluster": [
+            {
+              "source": "simplywall.st",
+              "title": "SpaceX (SPCX) Will Grant Two Shares A Year To Every American Child",
+              "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYURfS0ozMnk5X3VuRnE5MTRKUWRzRWZaQzZyY2NZbTctalBtWEItY1ozNmVnRXFsemhKSFZMMXY3S2x2Rl9GdUNfcXo2ME9aYVM2R0F2SkFGSGE4ZEo0UHRYVWw0dWpQSE90UU5VczEwSGdJczRHWDlTWkdpajNvYzk0Z1NpcGV2ZncxaWFVMFphc3ZGTjlhZUptUUw3bmVndmxfNDJCaXhiLTQza0lRU2VOV0JYa1FTei1RSGlIbjBpV1JMM1hBamJEQXBjNWJpSGx4VlpQalJqMF9BTG1mLWN30gHnAUFVX3lxTFBjdE90OG1rQ0hndjdzQ0I2LXBGMWdwSWxUQ2JDaHV1Y2pudkw3NHRKc1JyaDVZTGhJcGtLc1I2SE10Z1Y3eHp2c2ZVT21VSmNzdzJkWHFtTDVIa2QtX3VYNVdzNTg5R2N0b2d4VFlNNlAyV21tSENiZ2p3MkpFZTFIbDhiSG9Eal9VUmFfZFA2ZGhib2pJNkprZ1VvRnc0ZE91aklPXzJjS0xvRnpvSTY1ZEZxLWgwaElXaFU4Y0o3RC00c0xZT1I2TC1lS2dhNHpSclJfcEUwX1dwU2lRcElFMWxqZUNlbw?oc=5"
+            },
+            {
+              "source": "simplywall.st",
+              "title": "Space Exploration Technologies (SPCX) Won FCC Approval, Is It Still 38% Below Fair Value?",
+              "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZXI2TU1zWWVxRGUxMy03czctS3phZ0VYSGtsRk4yeW1sMk1nY1gyYmZENzJQWjdlclk3SWU2VGd3VmNwbW9ta091NklDMHRzUXlhaFZEUk43bmFBTmY1LTB4WGtkX2Q4UW5UaWNkWjhyWkNTbFVURTFzR205NEZjMmhXUzhpZ2NuVlg2cDByWFFSRU1tWmxqOWxnSUpmeWcyMW4tbVMyTUF5bEhsRmdTRmZkTjRpZ1pNbV96dmNJUTVEbWl1bjVneFBmZHFPd0hHOFk4dkFuX05OejQzY1NYQ2F30gHnAUFVX3lxTE1CaXE3T29ZTW1yZ1B2akJyZkQwQVdITnZyeXpwV3pWd0lZdkpFVllfVWxPTUVlMk44V1VLeEdiZkdiSnhUcGlJRGxMRlEwa0lFdnZOMmlaSzI1eDhCNU81c1hFMk1ya1lmQVgwWndfcUtaMjBGU190d0ktZGR4MDVjaURLTU5pYzZ5b1pYdVJOZDJMeXpIcFV3ZzQ1MFQ4WlVKdElIV3BXTWpPeVJYLUo1QkpPV2k2LVNrNnd6Z01ZeWlCV2twYUtJdGprVUliWU52Y3dpMWlKcThCUUdQTXpmU0lOSjNvOA?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Fantastic News for SpaceX Stock Investors!",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYVZzZUxwcnd0NnJhTFo4bXkxSHJBYWxObTlkT1E1V2hPcnI1ZVc4eFZNQU1rRGJ4UUkyWm9Wc2xZNVRmQUZpMzMwQmFzRUcwYkxWSnNYcUo2Wk5UdGh6NFU5N2JkUzRaRjJqRjhFOWpKX0VReXBNWm5Sck1SVzFnTXRwYnVYSWpaUXNoNzF1R2wxWEJXMXItSUV4M20xeHI4VjBqbldlSzdEdjdrZHF4aFFSamdkdUhBOFpTWkFscjhmNllL?oc=5",
+          "date": "Sat, 28 Nov 2026 16:31:34 GMT",
+          "summary": "Fantastic News for SpaceX Stock Investors! The Globe and Mail",
+          "publisher": "theglobeandmail.com",
+          "_via": "news.google.com",
+          "source": "theglobeandmail.com",
+          "_hash": "02872f64f0872b09",
+          "_ageHours": 15,
+          "_inWindow": true,
+          "_score": 37.653799166666666,
+          "_corrob": 1,
+          "_cluster": [
+            {
+              "source": "benzinga.com",
+              "title": "SpaceX Stock Rises: What's Going On?",
+              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLXJNOGFya3B1ZV9Ucmw3MDlGTTF5SmltZm1XZjRUOUZYOUh5WDlXT2h3VmI5b0Z0bnRDR0ZUS2VBazhJWURwazltVExoRGhkek52WDVMZnYySDlhNVhWbzY3ZS1mUU9BSXZvWXRQcXBSRlQ1c1hyTjhSejVEWFljZlpEeVc4al8xd0xYRDE3aGs2dTB4V0lmSFFR?oc=5"
+            }
+          ]
+        },
+        {
           "title": "ISRO invites Indian industry to develop human spaceflight analog simulation facility",
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS28tWDJ6eXJDN1FNRUdDOGZBRHlFMjNvZDdkcGVZemhKRlZGc0V3VXBtTzczM0F3YWNydkJuYVhSd0ZNUjFQZjA3dGMzNy1TaXF6QmNMZjg4RjhtZ0tCOXY4ZTJJVFctYjJvU1VUdnNiVnNaR3JnanNscThobzVGeWstSE9RdzhaN0xTX3lpTlZzeWhVaFdBSHNYREt3RXhqZjF1dDF6RjNPNGdNckxlMC1NRjNhVHJVWGNmbFNzQTN1dTNQU1pTeDdWbWo4OTg2dkNETXZELXlFTEV5LXVVRNIB5wFBVV95cUxOQmQzX01jQmg1UUdGQ0xBNzVqelJ5dmtuYW0zNzJnaWRzdFdWZzRaQW5GOUhqNVFkd1JlVXdqQkM1dUJpZVA2Zk91SFlGUjZucEc3NFRLR1N0cmc5M00zcnJhRE1OWWw3SmNlbDVUc1JrcGw5bzllVk5WNXlhUmlvN0ZqdEdTd1hSdEhRVVNNNmgtYTAwZ2VJcFhqcnEyZ3B6NzdZUThZMkdpc3VOVUhNRjBacFdMeFlCeWVNbVh0QmxhM2pwcmxPVkFpYjBjNG5sZ1BEZm1zYkh0Z3l1bm50M3ZfTmVvZFk?oc=5",
           "date": "Sat, 28 Nov 2026 07:37:22 GMT",
@@ -433,9 +505,9 @@
           "_via": "news.google.com",
           "source": "thehindu.com",
           "_hash": "c5c15bfde7c3ea35",
-          "_ageHours": 20,
+          "_ageHours": 24,
           "_inWindow": true,
-          "_score": 33.112699166666665,
+          "_score": 28.750465555555557,
           "_corrob": 1,
           "_cluster": [
             {
@@ -454,36 +526,15 @@
           "_via": "space.com",
           "source": "space.com",
           "_hash": "a8985165830d4739",
-          "_ageHours": 33,
+          "_ageHours": 37,
           "_inWindow": true,
-          "_score": 31.989921666666667,
+          "_score": 27.62768833333333,
           "_corrob": 1,
           "_cluster": [
             {
               "source": "globaltimes.cn",
               "title": "ITU adopts first-ever resolution on spectrum use for lunar exploration; move to ease spectrum conflicts, boost intl co-op: expert",
               "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FVFpuMXI1dUdRUzQ0Q1BIZ2prY2MySm5sM2tGbzhldmQyMG5NZHpQTHVDQ1NNcUFmUlZpa0w5Z201RWdycl9DbGt2TkV6QU45eDQ1Z3V6NTA3VUd4RE1MVHBR?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
-          "link": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
-          "date": "Sat, 28 Nov 2026 05:05:00 +0000",
-          "summary": "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Apollo 17 VIP [&#8230;]",
-          "publisher": "",
-          "_via": "nasa.gov",
-          "source": "nasa.gov",
-          "_hash": "dfb9dd4b41c1aa57",
-          "_ageHours": 22,
-          "_inWindow": true,
-          "_score": 25.573255,
-          "_corrob": 0,
-          "_cluster": [
-            {
-              "source": "nasa.gov",
-              "title": "APOD: 2026 November 27 – The Moon Watchers",
-              "link": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/"
             }
           ]
         },
@@ -496,9 +547,9 @@
           "_via": "nasa.gov",
           "source": "nasa.gov",
           "_hash": "9234fdad850df920",
-          "_ageHours": 37,
+          "_ageHours": 42,
           "_inWindow": true,
-          "_score": 22.856588333333335,
+          "_score": 18.494355277777778,
           "_corrob": 0,
           "_cluster": []
         },
@@ -511,24 +562,9 @@
           "_via": "nasa.gov",
           "source": "nasa.gov",
           "_hash": "5895d49a505eef3c",
-          "_ageHours": 36,
+          "_ageHours": 41,
           "_inWindow": true,
-          "_score": 17.506588333333333,
-          "_corrob": 0,
-          "_cluster": []
-        },
-        {
-          "title": "Shivelyuch Socked In",
-          "link": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
-          "date": "Fri, 27 Nov 2026 05:01:00 +0000",
-          "summary": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.",
-          "publisher": "",
-          "_via": "nasa.gov",
-          "source": "nasa.gov",
-          "_hash": "86bc6e0d6fe57eb3",
-          "_ageHours": 46,
-          "_inWindow": true,
-          "_score": 1.5065883333333332,
+          "_score": 13.144355277777777,
           "_corrob": 0,
           "_cluster": []
         }
@@ -538,32 +574,6 @@
       "name": "Bitcoin / Crypto",
       "candidates": [
         {
-          "title": "Bitcoin, Ethereum End Volatile Week Lower As ETF Outflows, Weak Demand Weigh",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa0h6LXVuZGw5RGJOdmpIOWRHRWRqRExlNElfYUM1SVlGSWZOTDBPRDNoc2ZqMXdnR3haVnhvc0VHbGRJR1hEUVItSDFZZENZTnJvUTV2eHYtQ1BhQ2lUTS1FVWZRX1FodVpQZVN5bV8tanBXWXE2QlBGQ1czdnhZRkJCSVhFZlJUYUgtZWVnR1MyZTE1RXR0SG5jUEZ4Y3dhVjdiOGxGcy1VdXh2VDZPY1ZDV1VDamJGUDd3?oc=5",
-          "date": "Sun, 29 Nov 2026 02:24:59 GMT",
-          "summary": "Bitcoin, Ethereum End Volatile Week Lower As ETF Outflows, Weak Demand Weigh BusinessToday Malaysia",
-          "publisher": "businesstoday.com.my",
-          "_via": "news.google.com",
-          "source": "businesstoday.com.my",
-          "_hash": "220bad88a361be53",
-          "_ageHours": 1,
-          "_inWindow": true,
-          "_score": 62.9062,
-          "_corrob": 2,
-          "_cluster": [
-            {
-              "source": "finance.biggo.com",
-              "title": "Peter Schiff: \"Plenty of Reasons to Sell Bitcoin and Ethereum\"... 8-9 Straight Days of ETF Outflows",
-              "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91ZkVQazJUc08wWWlLdHFyVUwtTHN4UjJpUnhpelNjRjdpOUg2NUc5NE1LUWh1d2xGQ045bVNXN09RMGszTmtvZldSeDBKRERYeWxSREVXS1pYeGdKckNnZVZjRmxTVUszOUpPOUN1aXhYRW1jMkE?oc=5"
-            },
-            {
-              "source": "finance.yahoo.com",
-              "title": "Bitcoin pares losses near $59,500 after volatile week as ETF outflows persist",
-              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNzZCV0ZWdEJib00yM054QzE2YlFfaWFPRVd2VGJ3MjR4bVNTSnB5amxISEZzM3g3a1BMYzQ1bHY1MmprRGoxbWhoOTZwalY0UDhzbGt5c2dDRjdEdVFqMDBjYXBxUUFYZFR0dE9sNDdUNkJDSGhXNXVfNmZPQV9EZ1EwbVhxV0tHV1JzSGdxMEltd041bWpZYg?oc=5"
-            }
-          ]
-        },
-        {
           "title": "Bitcoin Slips Under $60,000 as ETF Outflows Hit $5.8 Billion and Whales Split on Direction",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44UjlLa0FOLXVGTDBoWk45N00wd2tRS2hCVXo3QjQyNVI4UFFOYXBBVWpSSjNPOXNCZjFlVkJJWTI1MkNwQ3JBMTRjeWJ4UG15Um1ST3gxNjZiT3pFbk01ai1DWFZZTzVrc19vUGRBX1hreWxWSWc?oc=5",
           "date": "Sat, 28 Nov 2026 23:55:00 GMT",
@@ -572,9 +582,9 @@
           "_via": "news.google.com",
           "source": "finance.biggo.com",
           "_hash": "687d140c5a0b6664",
-          "_ageHours": 4,
+          "_ageHours": 8,
           "_inWindow": true,
-          "_score": 60.40647805555555,
+          "_score": 56.04425583333333,
           "_corrob": 2,
           "_cluster": [
             {
@@ -583,118 +593,51 @@
               "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb2pLeG4xa2dSbEdFM1NwRDdrN0V6QlVFazRxVVJyeHYwOVdkNTNBaENMMEVDbTZzOTVGc0MzVExaY3Q0WlprRm1oNDFmSHlsdmdNZkw2aThlOFhQQ1lVNGVHQ0VfeTk2WGg5TDE0d004cWwtS3J5RmZyUTJVRUVQVkRWRE5XZE91anN1YVh5ZVlmRS1vRnhCTlV6VS1MQ2F0SDNEdzhRTU5CLWNsZ0hPZ1BmMFdsTWxxWHpWLVFUby1udjZkUDhLWklHVml4NlRPZkE?oc=5"
             },
             {
-              "source": "coindesk.com",
-              "title": "Live updates: Bitcoin slips below $60,000 as Nvidia falls more than 2%",
-              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVEI1YnZKdjVpSU8wWG56eTNTeTdTR0prNXMzdmtLT1J3SzJkTk51dDJqREMwdVVfUklWSUJCVjZra1JBV2F2Y0o5MW95VC1JSmRXVzJfNE1iVGk0cnRGYUdiUTZUQm1YUHRna2Z0UzRab183SDZ2bnhadWlrajRyQ29fbTNnZnZJZXhrb040M0s3SlRHdVlCTy1Qblo3SFBYMmVPWXBENG9OTU4wd21ZanQwamJYVm9u?oc=5"
+              "source": "cryptonews.net",
+              "title": "Bitcoin Slips Below $59K as WLFI Plunges to Record Low",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5neHJaVW9DUUtoTm92aTUtWUx2blVfcUh1Qzd1elJ3d25Yc3V6YlRiSDFGalN0eEU3YU0yNm80X25Eb1VCdFBRUV9qbWxQUkFadm9VSGpOdDh3WWc?oc=5"
             }
           ]
         },
         {
-          "title": "AI Math Breakthroughs Put Bitcoin's Crypto Defenses in the Crosshairs, and Banks Are Watching Too",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wcFdZS1h0N0xVWTdyU01haVROOTBEeDdaeDE1ZUhBWkxjUEpKdTljNDFGQVY2TGs3VUw4SG9aSnQ0U0JVV2lCUzg2ZTlKUEFNRFgxdl83b0c3UlhjcEQ5YnR5YjE2MTFwaWJKdWlnTzg2WG1Ba2c?oc=5",
-          "date": "Sat, 28 Nov 2026 20:05:00 GMT",
-          "summary": "AI Math Breakthroughs Put Bitcoin's Crypto Defenses in the Crosshairs, and Banks Are Watching Too BigGo Finance",
-          "publisher": "finance.biggo.com",
+          "title": "Crypto.com Bitcoin Withdrawal Delay Puts Reserve Disclosure Under Scrutiny",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5acER5cFlCNkw4bnBaLVdwbmI4ZUN3TnhtdDhicUZncEZpY3dNVWdTY0s5aC1kRU5OeG1zZXc2UTItNWZIZ1JzUTlhR2JLUWs4VEN2cw?oc=5",
+          "date": "Sun, 29 Nov 2026 06:16:09 GMT",
+          "summary": "Crypto.com Bitcoin Withdrawal Delay Puts Reserve Disclosure Under Scrutiny bloomingbit",
+          "publisher": "en.bloomingbit.io",
           "_via": "news.google.com",
-          "source": "finance.biggo.com",
-          "_hash": "bc0c1638185f9236",
-          "_ageHours": 7,
+          "source": "en.bloomingbit.io",
+          "_hash": "7b4adfe7f9d2781f",
+          "_ageHours": 2,
           "_inWindow": true,
-          "_score": 56.573144722222224,
-          "_corrob": 2,
+          "_score": 51.39675583333333,
+          "_corrob": 1,
           "_cluster": [
             {
-              "source": "tradersunion.com",
-              "title": "Trump has damaged bitcoin and crypto reputation, Dennis Porter says",
-              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMElScld4YTY1M3pGMnNDSVQ4dFFGRFJ4NDJaaXZDTDNaWEtCaVVzaUZuWDc4R1pMb0ZfVVpRV3I1bWhUMjVoc1htVVJkaDV5MFl1bXEwajJJVUkteHlpYW15b25IVzVpQ3kwSzNCWDlTLWlHTkJvdVdIaFk4WWlhT2dDSloyRVhvMnBCMzJR?oc=5"
-            },
-            {
-              "source": "forbes.com",
-              "title": "‘No Reason To Panic... Yet’—Fears Of Secret AI ‘Bombshells’ Trigger ‘Urgent’ Bitcoin And Crypto Price Warnings",
-              "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeGhwa0ZmeXpyNDhQZzQ1SWJ4U3R3RkJJeHdHSG42QnlBQkxOOFVVYVdnZWw3SGt0dThpN2pLdzhkeFhGREtTWGs3OVh0dGd5RzdQc3U1SGFIeTZvdGlXTDB2QldpYXV5X1FsMTRoWWliNEM5R0Y4MGtSSXppbDFpN2ZMajNWMGxnWU5JUXJpY3RPRVhWbU44bDZkMVdTZkJQX000VFBWZzhqWXhuTk5PRTVwTFZLaWhubTNQLVluX2NZdGx6c3FmanU0Wm1abDFhbFh1aTRJWEtNY01aSHI2R0E0M1I3YS12Y2ZLZzBB?oc=5"
+              "source": "247wallst.com",
+              "title": "Best Crypto to Buy With $1,000 After Bitcoin’s Worst Month Since 2022",
+              "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU1M2c1NSWDNNblVQRjJSTWlLLTQ0eHVoYmZDM1hjblJVeE9GNkd3RWRxM09hSFZnOGJxbF8yLXVtdDFLYUs2YzlCN3dyQjVUSFlleXlfdmtoVlNwUHpGS19oZERmT2NhM0FVZEtjRGtrMDlFMklIZzlQc3oyMFdNRzl0VTE5ei1GdWZpdGlFNlZXODBDTGFmb0NXNlN2Z25jeHBDNU9nYUJJNVFOeXpqTU8yeW51ZVIyRTNDb0xrUmlVdDA?oc=5"
             }
           ]
         },
         {
-          "title": "Bitcoin Spot ETFs Bleed Record $5.78 Billion in November as IBIT Drives 83% of Outflows",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56ZDhzRkh4OWFpQS0tQnY2U3l6elQ3SWZVaG4yVGtGNVJGaG1zRDU2VFVzMHRBU2dWclFjYXhfWjJhQXhDb0ZmYTlVSEQwS29ZY2phTHZSQ2dzbGdnalBPbWdmWXdPWE80UEJXd3ctYWVyaWp6M1E?oc=5",
-          "date": "Sat, 28 Nov 2026 18:25:00 GMT",
-          "summary": "Bitcoin Spot ETFs Bleed Record $5.78 Billion in November as IBIT Drives 83% of Outflows BigGo Finance",
-          "publisher": "finance.biggo.com",
+          "title": "Jordi Visser Sees 3 Years Of Deflation Ahead As AI Superintelligence Reshapes Markets, Calls It A Bitcoin ‘Opportunity’",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZGFMWUhqazZLV181eGtlUUwxZ0ZpdkFsMmVjaUlBeEV6RVBwNGVhWmVBTE11SkRzZnlBcElCVF9ldUZkUHhhc2JEVS01dG9XSkNMeG00MGhzMTFzZ0F6ZTRCd1dER1V3TDUySkI2ZUpRTC1nV0E0a09PYmYtWFZfUDQ4UG5HQ3FaSXNvVVFHV3NyME1j?oc=5",
+          "date": "Sun, 29 Nov 2026 05:47:00 GMT",
+          "summary": "Jordi Visser Sees 3 Years Of Deflation Ahead As AI Superintelligence Reshapes Markets, Calls It A Bitcoin ‘Opportunity’ Yahoo Finance",
+          "publisher": "finance.yahoo.com",
           "_via": "news.google.com",
-          "source": "finance.biggo.com",
-          "_hash": "523de716021b2c21",
-          "_ageHours": 9,
+          "source": "finance.yahoo.com",
+          "_hash": "00c9991ca5baac8c",
+          "_ageHours": 2,
           "_inWindow": true,
-          "_score": 55.90647805555555,
+          "_score": 50.9109225,
           "_corrob": 1,
           "_cluster": [
             {
               "source": "tradingview.com",
-              "title": "BlackRock leads $389M Bitcoin ETF exodus as November outflows hit a record",
-              "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQnIwSUNlY0hzOXpGbnFJendwZUxWZjRBV2tPc1V0VkZRemZxYmxPZ01Kek5DUnlSMDdsMjlIRFpOUDNQX2hSR3haaGVUOFExNmtJcWJWX0c4NlYzUUNWMV9kMHJFTloybjZESFpKb25DQ25OZUt0V0FLdDU4RUdEbVB4UEpDUy1jV0pfcTZwWmg5bDRTc2lnY0h4OE1VQzcxZXJLQjdZRTRkaVB5YVkwQ0xsd28xQ2xOZHV0WGRGRWx0eW9Sd29qTFdlU0xxUVpjLXVtbw?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Trump Media Counts Bitcoin at 53 Cents on the Dollar Under Debt Agreement",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMnNYekhXcHFtdVotUDJuUlc3UDd5Ql9vU2JaeG1qS05VU01kSWRLNDFfZXpVeFUzQTlkWFI0M3d2UWM1S1JNZEZ5YkVGWjlPZjcyZmF4YXdXQW96RVlCaWs5M1QxakdzU2JsVVZMNUJhcHNBbmU2LWRoX1pDM0VIX3lQRUZ2czc4LUJRSllIUTdrcUp3MHNFNnpnU2xGbWVFMnk0RFRtTDhiSmc?oc=5",
-          "date": "Sun, 29 Nov 2026 00:51:37 GMT",
-          "summary": "Trump Media Counts Bitcoin at 53 Cents on the Dollar Under Debt Agreement KuCoin",
-          "publisher": "kucoin.com",
-          "_via": "news.google.com",
-          "source": "kucoin.com",
-          "_hash": "43e66acb1a7fab89",
-          "_ageHours": 3,
-          "_inWindow": true,
-          "_score": 55.35008916666666,
-          "_corrob": 2,
-          "_cluster": [
-            {
-              "source": "pluang.com",
-              "title": "Trump Media's Bitcoin collateral covers only 52...",
-              "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVEJpaWpkUk5NNGtZUDd1OEZZc1FKdXpmTDBlejZNdVBVM2xwLWR3Vkk4dHZlalN0NWpObVRmdlhpWjdCR1NQQURHQkxmVzl2T1U4X2JYUE4xUGZ5blRTYk1CLWVSUFktSjl0V1pPNXFjSjZObHBEdTJjb2I1X1JXME1SNnpUT19RWUE?oc=5"
-            },
-            {
-              "source": "cryptoslate.com",
-              "title": "Trump Media’s Bitcoin counts for just 53 cents on the dollar under its debt agreement",
-              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UenNDMXhoejRqM3MtT1dfU2NXTGhISUZObHB5RkdScGVZQlljampRMU9XVnFFdHdxSDR5MHJENHRLYWY4ZmRCVzV2c1BFbkVWZ08xUzdzN1ZucHJNcHFWUVphNkduVUhSMzdGZXhvQ3NadFhxel80aEl3?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "If OpenAI & Anthropic Can Break Bitcoin, What Happens to the Global Banking System?",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcGtpNlAwcUhFcXJ4enIxSTVSV0JHQjkxSHk3cmJWS3BhZ280dllWempsTFZFTkx2Y3NfNFRZYVF4RDVSYkdYUHJQQV9wUDBma3FGNUtuWTJnaGJVcEswV3UyaXhPZjdEdk1xTzVGRFh5LWxGMWNZb3dYbmxMT25WeVU1ZUNTdjNlMDFHdml2WEdNUkRGZFBrbDlRNmdkQndBZmVMbk9YUlpxUlJIQ2pUTW5B?oc=5",
-          "date": "Sat, 28 Nov 2026 19:36:28 GMT",
-          "summary": "If OpenAI & Anthropic Can Break Bitcoin, What Happens to the Global Banking System? Coinpaper",
-          "publisher": "coinpaper.com",
-          "_via": "news.google.com",
-          "source": "coinpaper.com",
-          "_hash": "e5db467079be0b4b",
-          "_ageHours": 8,
-          "_inWindow": true,
-          "_score": 55.097588888888886,
-          "_corrob": 3,
-          "_cluster": [
-            {
-              "source": "finance.yahoo.com",
-              "title": "Claude AI Responds to Chamath Palihapitiya’s Claim That AI Could Break Bitcoin",
-              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeWVQZ2JxOGVVblBJWmx4NFNQMWZwZzROX0Zyb0VFdzhaZmxTR29Dd0tESlJXNm4yT0lhTnFPLXlmbGphdjlnM2ItcUc2bWY4cDd3a0RwQ1VrZUtTdlZBMzdPTGE0VDAyZ09KWkVMMng0cTBralFXUXMtc0xYT1FYWWxuWkFlbzFmWVM1TEZIS2NiR3FfWG5EMlFiSGNMYUttVXg3ZXVVMA?oc=5"
-            },
-            {
-              "source": "247wallst.com",
-              "title": "Claude AI Responds to Chamath Palihapitiya’s Claim That AI Could Break Bitcoin",
-              "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRUVVWUVfb3Qzblpod3VTcE1TVFlGRms1TkVTQ0FNblM3a1A3YXNmTHI1MXdaVjdCdmlsNXR6Rmh4SklHcENvOE0yTXF3RV9uajJ6TWJtVEltcGNVaGVSZ0x6SV9uM1BQNU1TZnZ0R2dJYk12dVcwVXd3cTlLNjh2Qmt2M3FzU0ZvbFJac25aV1NRWmVFVjY1TE5NdVREQ2JwN0JmX2w5S3MyRHd1cXFEbHAxaHBQODlqX3p2NEw0RThwdGZ4S1VwUHJvbVRYOXNBRWc?oc=5"
-            },
-            {
-              "source": "finance.yahoo.com",
-              "title": "Chamath Palihapitiya Warns AI’s ‘Alien Mathematics’ Could Break Bitcoin As AI Tackles 167-Year-Old Riemann Hypothesis",
-              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVkyYnB3WC1ZSmJDRDlWc3RkY3pGQWRiREtsN1Q5blZCU0xrMlpzYnVHSnpFUEJqYmRLRXlqWUhPQnhKaUVZMlNqZXlNNVVRU0h1OFFSV3hDZktOSUg1aU5ub1RROWRhQjlxSng2MEU1WFdCaXJ0SC1DQl9hOGw0MHBvb0R1S2JhampsZURHVlF6UmVULWF4UnpWQjRwSWh6emc?oc=5"
-            },
-            {
-              "source": "decrypt.co",
-              "title": "Could AI Break Bitcoin? Not Yet, Research Firm K33 Says",
-              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPai1NbHg0ZlptLVRkMloyUGZUSldzTVZYQ1NfYTc0N3k3YVJIRFpFNWFRUDFkM2duLWlOdVlMTzU0V3ZuQWlNbVlzRjZGbGg0THB3Ymp0Wldicm9ySmVHYjk1d1lvaVVqMmczazdSZlRZM1FSaG5YTzQwWndMaUgwdXZXd3Y4dw?oc=5"
+              "title": "Jordi Visser Sees 3 Years Of Deflation Ahead As AI Superintelligence Reshapes Markets, Calls It A Bitcoin ‘Opportunity’",
+              "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOaTVSalE1Z0tuTFJXMnF4ejh2WGZneW1kQUdxYmM5c3hINE8xQUhCb285TWo1djZycFRRRERJRUhoc19vb0lEalVNeFlwdzgwRDFubTA0VnZCOERQTHpCb0NQVm8waUZYQnlicXNRSndPUEM3dFktWTFmaXNvdmJ6OGJOLTZhU0w0RXdVU21TblFrMFdaR0FMTVRIRmtEb2ItWnVKNk15akFISnk2bGhyTFlwU2JuaXh5ck9VQUZ2X2lReEszTjdIdUp1Nm5Mb180WnoyRXVoSHQxYUNHZ1lFdnNVM1BhbWlJckpyVUhEaXl5b1A4OWN4NHBQdWxQeEhTdk1IWmdkOUw?oc=5"
             }
           ]
         },
@@ -707,51 +650,30 @@
           "_via": "coindesk.com",
           "source": "coindesk.com",
           "_hash": "9899db8e9f0ce725",
-          "_ageHours": 8,
+          "_ageHours": 13,
           "_inWindow": true,
-          "_score": 54.592867222222225,
+          "_score": 50.230645,
           "_corrob": 3,
           "_cluster": [
-            {
-              "source": "tradersunion.com",
-              "title": "Latvia central bank rejects bitcoin reserve plans, tempers 2027 tokenized bond outlook",
-              "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbW9wTkdjMV80ckI2eXlQQ2ExdG1rRHk1QU0wdVBzMkJZQkVQbGp6cl82cW1SS1lPVG5UaHhPdGp5Z3BRZDRicFF6NF9iMFI2aXZOSkM1dHE5TTlqVkJUWkloaDQ1NFdENGdESUlScllrWExFVHZxbTdxNEFNVmtFNjhOY2I4UVV0YzJHVzM3WHJRUmRVSGpBS1JhTEdVOVBIUnV4QXhXcWd3WUlvemdn?oc=5"
-            },
             {
               "source": "coindesk.com",
               "title": "Latvia's central bank cools talk of national bitcoin reserve, 2027 tokenized bonds",
               "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOEdRbmNKVkU0Mm1WQTR5SEVYaDBfTUR1NDJVd0Vha25tQ1JNY3RyWXlJYnN4M1NsMFhLelliTG9zQURfNmxtejV0b21Dd2d6X09naE4yUk13Q2VVTzdIUTFBOGVXTzF4dUZzVUs0QUtTZkxfMHlsVDl0M3RZYTRxTjJTTGJLX3B2U1cyMzducWVWSHRNc3VPTGt3UjZRYmpjV0hGNTRCNHhaeDVDMHdrbHh4azlzS05MLUxxWHBIQ3prV2JtV18xN0xMbDhMeWM3cUxBZEJR?oc=5"
             },
             {
-              "source": "bitcoinmagazine.com",
-              "title": "Russia&#8217;s VTB Opens Bitcoin Trading as Central Bank Finalizes Crypto Test",
-              "link": "https://bitcoinmagazine.com/news/russia-vtb-bitcoin-trading-crypto-test"
+              "source": "fool.com",
+              "title": "New Credit Cards Offering 4% Cash Back in Bitcoin Are Coming Soon. Do They Deserve a Place In Your Wallet?",
+              "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa0NBTFNVU19laWVGNXJBMXJZUHNTRlIwRnI0SWU1dm9DU08zblRaVGNqaXUwVUVGbmN3M2hFdkg1amItVzlpaW9UVFAtcXJaenhJY05JekN2RWpybllMeXpHMVNzeERpMTBjMW52OWY5QnpPc002aDhVcGctbnZFX241UXN1WExoY2c4SFIxb0N2dTVsU1dqLUJkRnJWV0pqY21zc1h6X3lvZ1k3TEZrNWhMcjR0YW9GeEs5SklFSWthejNrQ3EzRy0xQ0k2VnlyS2EyV0xoaVIwUWhCTE9F?oc=5"
             },
             {
               "source": "finance.yahoo.com",
-              "title": "Bitcoin Reserve bill advances; ETF outflows top $5.3B",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZHhMQlhyVHNFTGFRRHNBQUtSRENFeDJDdDBfaGFOd0k3WmI4ZEtZc2VwRmNEcHFqT2pLMzc5RW1NYUdPbUo4WnRJM1hyMVdpVXZMMzBKUTJ3WDk2azhLMkdKSHQ4ZWlIMDgzVVY5a1pNbEZ4VDItazhpS3hPSEdTRmxZVUVUVE1tYzgyVnZJWHRXWTA1UFVwSmF3LVBiQQ?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "CleanSpark's $987 Million Loss Highlights Growing Challenges Facing Bitcoin Mining Companies",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVzBJcTU3aFlza2F6ZFFIMXZnN3kzbUx3TmxTOGJZWEtwTk1uX243cWZCanlUUTVlZjlQR0g3ZTVKeGNkNHhyb3o4b3IyOHJ3Vzd2VEZFRlZSMzdLZ1pPNlNDWVZKSGZObzdhUEdrYnlrNk1VRzB6ck5IZlh2M0JnZHRGaWplNzdRbnRQUEgyX1FfcEJENHZPZ2NpeDZfVzZIYzZSdFZic1YwUzg0dXUyaklXTWF5U25DM2RJ?oc=5",
-          "date": "Sun, 29 Nov 2026 03:20:24 GMT",
-          "summary": "CleanSpark's $987 Million Loss Highlights Growing Challenges Facing Bitcoin Mining Companies KuCoin",
-          "publisher": "kucoin.com",
-          "_via": "news.google.com",
-          "source": "kucoin.com",
-          "_hash": "3e60d52e34304d90",
-          "_ageHours": 0,
-          "_inWindow": true,
-          "_score": 52.82981111111111,
-          "_corrob": 1,
-          "_cluster": [
+              "title": "Coinbase CEO Brian Armstrong Scales Back Bitcoin Prediction, Still Sees Nearly 7x Upside By 2030",
+              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQU13U0lZV0VSRDV3QmhVLUxrZk5leHdWVUpBOWFYSks4ZXo5aVBlVXUyd3k2YWd3SHpqSWp4MU9Pd3ItLWlTRm9tdFp4OVZRNTlTd0QwZS1tcjRNdVo4MHQtTDlzUnF3V2M1Zk9mOFp5bWYzRktwQy10b0VINXF6ZzdLZmtJRnZqNlRXS0ozTmhQaHd5YW4zWnRkSDZYaHVVZEE?oc=5"
+            },
             {
-              "source": "cryptonews.net",
-              "title": "CryptoStar Exits Bitcoin Mining to Pursue AI and High-Performance Computing",
-              "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVR2tSbzJwMGhQWUxmdTJiT0pPNFFBQVhrUkM2UHM0blhPaDFYd3NiQURSNkF6Q1EzU2o2MjdRUjllc3dsMlRJNVQ0d2FrS1hlM1RZcU4zTQ?oc=5"
+              "source": "bitcoinmagazine.com",
+              "title": "Russia&#8217;s VTB Opens Bitcoin Trading as Central Bank Finalizes Crypto Test",
+              "link": "https://bitcoinmagazine.com/news/russia-vtb-bitcoin-trading-crypto-test"
             }
           ]
         },
@@ -764,93 +686,172 @@
           "_via": "theblock.co",
           "source": "theblock.co",
           "_hash": "0b38dbdf3dc3df75",
-          "_ageHours": 7,
+          "_ageHours": 11,
           "_inWindow": true,
-          "_score": 52.052866944444446,
+          "_score": 47.690645,
           "_corrob": 1,
           "_cluster": [
             {
               "source": "coindesk.com",
               "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
               "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"
+            },
+            {
+              "source": "coindesk.com",
+              "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDJXelFqU09tbFZlLXlaNXJZSDJ0NjY1NHRCVm04WjBROVJDaFdoRjlXdkl2WWc5UW9DQ3JRVGFHeGVFbG93VTFqMUpnZHl4aWxJRmlXRGNFbTZlYVdEeGRINVRpQk5fQllkRlB4cGRsTEFYX19xaUU0NzZfTF9fd1dFOElmTmVGZzR5OUxaamV0aml0?oc=5"
             }
           ]
         },
         {
-          "title": "Peter Schiff Says There Are Plenty of Reasons to Sell Bitcoin and Ether",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Ya0Z3WXVfc1hkclZDamFWVHZZelA1WlctNW5mYzVTZ25vTmJkUzlTSWV0N0NJaVBLZFFVUmJ3MnprT3MzcXZYN1lWLW1mcmdmeTRGRA?oc=5",
-          "date": "Sun, 29 Nov 2026 01:51:46 GMT",
-          "summary": "Peter Schiff Says There Are Plenty of Reasons to Sell Bitcoin and Ether bloomingbit",
-          "publisher": "en.bloomingbit.io",
+          "title": "Bitcoin Price Prediction: BTC Risks Dropping to $50K as Whales Capitulate",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUGEwVk45eUpkQjdVeGNMOFpjV2JyRkxaQjg1d2ZtX0tWMUxRMnRENmRNR1ZPejlmUU9oWlhqclN5NXFHSWx5Q3Q4dEIzNXFmd3ZHUW43X1RIYXg3VVhUYkx6cmUxc0JQQzlzSnlNcjJiZFNVLUNfby16d3hIWHZwUWtNaEtsNjJtUG1uV1d1bml6M2l2WW9MbmZSczhkNmtXNXlILXgxR3ZYcTY5bDlseEFzTjVxeEtna2oyQlFnNndyWTY5NVVrV1pPYjRCQQ?oc=5",
+          "date": "Sun, 29 Nov 2026 02:09:00 GMT",
+          "summary": "Bitcoin Price Prediction: BTC Risks Dropping to $50K as Whales Capitulate FXEmpire",
+          "publisher": "fxempire.com",
           "_via": "news.google.com",
-          "source": "en.bloomingbit.io",
-          "_hash": "9c12d697aa243c1d",
-          "_ageHours": 2,
+          "source": "fxempire.com",
+          "_hash": "02289d74679903dc",
+          "_ageHours": 6,
           "_inWindow": true,
-          "_score": 51.35258916666667,
+          "_score": 47.277589166666665,
           "_corrob": 1,
           "_cluster": [
             {
-              "source": "pluang.com",
-              "title": "Bitcoin and Ether face further declines amid ri...",
-              "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRWt5cEQzUl9USDBvWlRIMHZ0NHhLOFhjVmxMa0t1RjR2Z2oybWVheUdsSDNrOU1Qbmp4bWJvZ29QV2ZucVBKUXhRODBVZnNEam1VRElUbjUyb1pVblgtbmxGN1lvWWl0amlzX0JTdmJVNFdJd2w3cmNTbnZyVG5pR0JVbS1XZEFIa2xwc1JybFZkOVZmSE9KdmJPZHIxMFU?oc=5"
+              "source": "finance.yahoo.com",
+              "title": "Bitcoin Price Prediction: BTC Risks Dropping to $50K as Whales Capitulate",
+              "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWxTN0RtVENGMzZGcnFaa1RIZnNKV3ZRd3k1SGUzUm1fSjBpem03WFR6UzhGX1JEVjZrV2FLalIzSnBrXzA0aFhOQk1hVEFfQmNUdXpya280TjZqeldDZ0JzNDNIMnRyNDdNSHBCWVU1MmZYNDhPeG1CTWk1QV9lY0VjYXlYenhLN1gyWkpKX05oRkdyd0hyeVV6TC1JbHNL?oc=5"
             }
           ]
         },
         {
-          "title": "About 50 million Americans own Bitcoin, surpassing ETF holders by more than double, per Bloomberg analyst.",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNHg0MVYxSUZkeWljV3hsNVF6NTNJQjE2VkdORzRiaDVmTjR5Y0hsR3BfY3JlSE1NbjgxVmlqeXM5RnhXUDNYeUltUGFsb3lHV3Q1UmtCT0pESTBRLWFOTTFfZXR5M2ZNSHM0TmNldkY4Z0Q1Y1Fvc09HMVIyaFVIcWlRMTZGcXJKNzBGcjN4RjVZODZyUTFPVFlwWkhjYjV6QTNoQTg5N0hFQQ?oc=5",
-          "date": "Sat, 28 Nov 2026 18:45:52 GMT",
-          "summary": "About 50 million Americans own Bitcoin, surpassing ETF holders by more than double, per Bloomberg analyst. Pluang",
-          "publisher": "pluang.com",
+          "title": "Claude AI Responds to Chamath Palihapitiya’s Claim That AI Could Break Bitcoin",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeWVQZ2JxOGVVblBJWmx4NFNQMWZwZzROX0Zyb0VFdzhaZmxTR29Dd0tESlJXNm4yT0lhTnFPLXlmbGphdjlnM2ItcUc2bWY4cDd3a0RwQ1VrZUtTdlZBMzdPTGE0VDAyZ09KWkVMMng0cTBralFXUXMtc0xYT1FYWWxuWkFlbzFmWVM1TEZIS2NiR3FfWG5EMlFiSGNMYUttVXg3ZXVVMA?oc=5",
+          "date": "Sat, 28 Nov 2026 15:47:43 GMT",
+          "summary": "Claude AI Responds to Chamath Palihapitiya’s Claim That AI Could Break Bitcoin Yahoo Finance",
+          "publisher": "finance.yahoo.com",
           "_via": "news.google.com",
-          "source": "pluang.com",
-          "_hash": "d1bc94c52026608e",
-          "_ageHours": 9,
+          "source": "finance.yahoo.com",
+          "_hash": "466efe5930bdc82d",
+          "_ageHours": 16,
           "_inWindow": true,
-          "_score": 50.25425555555556,
+          "_score": 36.92286694444444,
+          "_corrob": 1,
+          "_cluster": [
+            {
+              "source": "247wallst.com",
+              "title": "Claude AI Responds to Chamath Palihapitiya’s Claim That AI Could Break Bitcoin",
+              "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRUVVWUVfb3Qzblpod3VTcE1TVFlGRms1TkVTQ0FNblM3a1A3YXNmTHI1MXdaVjdCdmlsNXR6Rmh4SklHcENvOE0yTXF3RV9uajJ6TWJtVEltcGNVaGVSZ0x6SV9uM1BQNU1TZnZ0R2dJYk12dVcwVXd3cTlLNjh2Qmt2M3FzU0ZvbFJac25aV1NRWmVFVjY1TE5NdVREQ2JwN0JmX2w5S3MyRHd1cXFEbHAxaHBQODlqX3p2NEw0RThwdGZ4S1VwUHJvbVRYOXNBRWc?oc=5"
+            },
+            {
+              "source": "finance.yahoo.com",
+              "title": "Chamath Palihapitiya Warns AI’s ‘Alien Mathematics’ Could Break Bitcoin As AI Tackles 167-Year-Old Riemann Hypothesis",
+              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVkyYnB3WC1ZSmJDRDlWc3RkY3pGQWRiREtsN1Q5blZCU0xrMlpzYnVHSnpFUEJqYmRLRXlqWUhPQnhKaUVZMlNqZXlNNVVRU0h1OFFSV3hDZktOSUg1aU5ub1RROWRhQjlxSng2MEU1WFdCaXJ0SC1DQl9hOGw0MHBvb0R1S2JhampsZURHVlF6UmVULWF4UnpWQjRwSWh6emc?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+          "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+          "date": "Sat, 28 Nov 2026 14:00:00 +0000",
+          "summary": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
+          "publisher": "",
+          "_via": "coindesk.com",
+          "source": "coindesk.com",
+          "_hash": "c0310b2dc03d2649",
+          "_ageHours": 18,
+          "_inWindow": true,
+          "_score": 35.127589444444446,
+          "_corrob": 1,
+          "_cluster": [
+            {
+              "source": "bitcoinmagazine.com",
+              "title": "Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack",
+              "link": "https://bitcoinmagazine.com/news/binance-lifts-withdrawal-suspension-hack"
+            }
+          ]
+        },
+        {
+          "title": "Peter Brandt Says BTC's Four-Year Cycle Is 'Out The Window,' Warns A Slide To The Low $30,000s Would Be 'The Doom Of Bitcoin'",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQmh0N0xreDI0SWNjMkJrTTBUdUEweW9EdF9jbnVjZnJuWGhOYlpqbl9tNGd2eE8yenFrZFVadDhWMHRxRnNuZzVaYzdydUh1VEE2dmVuZ25lWHJNQkhaRHpfbDlBaTlZd3lSbElXVkkyY21GcnVETVV3Y0o1MHdJMnRadmU0akFzY1RfTUxPaTA2bzh2b1JB?oc=5",
+          "date": "Sat, 28 Nov 2026 12:20:33 GMT",
+          "summary": "Peter Brandt Says BTC's Four-Year Cycle Is 'Out The Window,' Warns A Slide To The Low $30,000s Would Be 'The Doom Of Bitcoin' Yahoo Finance",
+          "publisher": "finance.yahoo.com",
+          "_via": "news.google.com",
+          "source": "finance.yahoo.com",
+          "_hash": "1589a765cc3fa108",
+          "_ageHours": 20,
+          "_inWindow": true,
+          "_score": 33.47008916666667,
           "_corrob": 1,
           "_cluster": [
             {
               "source": "tradingview.com",
-              "title": "More Americans own Bitcoin than ETFs, says Bloomberg's Eric Balchunas",
-              "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPME1TVU4wOC1mT3J4SmUxMnllQk1FQVdrdXJmZTJkRUVDcTI0REwySXdNQklLZTlvZHVBSUtQZlNXTjJBMXF5VXA4bVhQd0F3WTgtYnljdGt0UGF2RWtBeTJmMVRoQjFKNDRVc1N4WjlmdVRlSjUxMWhETWtwNEFwc1N0SEJ4T3RaSGNhdkNFd2c4ZTlFa2dIS0FGU19kS2dWS1U5Yi1CbXFnQ29oMmFLajlyMU90d2NmUEhPSVJTNFdMWVRENFZHczFZVGlYZw?oc=5"
+              "title": "Peter Brandt Says BTC's Four-Year Cycle Is 'Out The Window,' Warns A Slide To The Low $30,000s Would Be 'The Doom Of Bitcoin'",
+              "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPWEUwQXhiRmlNbE53N0ZrbjhjZUFLd0hUZHBvUlJfY3JTeW56TUNMOWhiajFfUF9DTE9HZXZzdDFGUm10dWhjZHZucHN0MllNbVA0azlCQ3VYa2U3N3FRTEd3TUtHQTJscUhBM0gyTlNJZGJCVVpjS3REZl9lclp5NUdFS3RsTl81TEt2STk3dG1wNE1hSXRVd1JIbGxTUERKd0JoT1lFMG5YVzlRNEN5d2NGcnhtS2xweUxsamIwNFRLYkwyTmVQWUwwTHZHVWV1alhCWmRIUTM2dUt6UmZLYTRsY2Y4T0h5dUZGOXBQMF80S0N1UXA5Z3hqQkRuaGh0MHJXd1IxVjZDb2dS?oc=5"
             }
           ]
         },
         {
-          "title": "XMR Moves +5.82% Against Bitcoin's Daily Direction in CMC Data",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAycGlPZks1S0pzc2tSdzhfYVM5S21XWFdleEZqNnNKV0xORTBGUDdfUVhta1AtQWtVNnJ2ZFdVa1JocE9rU09fWDFqN0QwaGhVVFVtMm1waGtBZGx6dXlFaF84Q0ZacWtLNFRnT1BtWjU?oc=5",
-          "date": "Sun, 29 Nov 2026 00:33:00 GMT",
-          "summary": "XMR Moves +5.82% Against Bitcoin's Daily Direction in CMC Data CoinMarketCap",
-          "publisher": "coinmarketcap.com",
-          "_via": "news.google.com",
-          "source": "coinmarketcap.com",
-          "_hash": "cf989aa693cb5dbc",
-          "_ageHours": 3,
+          "title": "Brazil’s stock exchange pushes stablecoin launch back to 2027",
+          "link": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "date": "Fri, 27 Nov 2026 12:39:54 +0000",
+          "summary": "Brazil’s stock exchange is working with six major financial institutions on a real-backed stablecoin that could launch as early as the first quarter of 2027.",
+          "publisher": "",
+          "_via": "cointelegraph.com",
+          "source": "cointelegraph.com",
+          "_hash": "be72410d21fbb8ce",
+          "_ageHours": 43,
           "_inWindow": true,
-          "_score": 50.039811388888886,
+          "_score": 21.792589444444445,
           "_corrob": 1,
           "_cluster": [
             {
-              "source": "kriptofoni.com",
-              "title": "Joe Consorti Pushes Back Against Bitcoin Collapse Claims: The Threat Extends Beyond BTC",
-              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uYThZX3NDREw0UGFpX2xNNjhjT2ItRG5RTkRIOFIwM09uN1J5aTdIMVhrYkh6UFluNjZKbmdjMHlyZjQ4RmdJdTRZQjlLQ1o5VkV1b3QtOHZ5Y2tnM0RsdnZKN0NuY0Y5b0w2eWhDQ3JsZ0dBWGJfZw?oc=5"
-            },
+              "source": "coindesk.com",
+              "title": "Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin",
+              "link": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin"
+            }
+          ]
+        },
+        {
+          "title": "Tether buys $10 million of Bitdeer shares as stock hovers near all-time low",
+          "link": "https://www.theblock.co/news/business/2026-11-27-tether-buys-10-million-of-bitdeer-shares-as-stock-hovers-near-all-time-low-447554",
+          "date": "Fri, 27 Nov 2026 15:00:21 +0000",
+          "summary": "USDT issuer Tether spent about $10 million earlier this week to acquire 3.72 million Bitdeer Class A ordinary shares.",
+          "publisher": "",
+          "_via": "theblock.co",
+          "source": "theblock.co",
+          "_hash": "8489bd419f943290",
+          "_ageHours": 41,
+          "_inWindow": true,
+          "_score": 18.1334225,
+          "_corrob": 1,
+          "_cluster": [
             {
-              "source": "coinmarketcap.com",
-              "title": "MNT Moves +6.03% Against Bitcoin's Daily Direction in CMC Data",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OUEJneFB2N3I2aXNUQU9sOHlYcjJpVUcxWUJTcEhmTVNRRnlkV1RqMWM3Q0t3eVRVR3dqZ2dGQ3haVEo2VzJWN1pMWHBMVVhRdERUWTI5WEZRZkxDRkF2YVB2ZUQ1WWtHNFJ2R3NTdmo?oc=5"
-            },
+              "source": "investing.com",
+              "title": "Bitcoin price hovers near $59k as investor losses fuel bottom debate By Investing.com",
+              "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQWRrb29QNzhYWmlERWZTTzhfN180X09iU0FHX2tnUV9yYm9KcWh4OEhMUkdET0RoNF9QQkdzYWFiNG9udEVrVWNqbW5VMlBVZDVFc0gwXy01Y084a2RQSzE5QUFlZzMzVy1NdEN6eGhteVJyb294SVJQTklOdnNHMHdQbDA2YzVza0M2eU4yajBBd3F1VFdWb0VtcUtZcFNZaWtPSm4wNXBtYlpIRXZyRkJBSEo5NXdqUjFtTVpQX2JhWmVR?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Peter St. Onge: “Massively Bullish” for Bitcoin if Fed Abandons 2% Inflation Target",
+          "link": "https://bitcoinmagazine.com/videos/peter-st-onge-massively-bullish-for-bitcoin-if-fed-abandons-2-inflation-target",
+          "date": "Fri, 27 Nov 2026 14:45:09 +0000",
+          "summary": "&#9654; Bitcoin Magazine Peter St. Onge: “Massively Bullish” for Bitcoin if Fed Abandons 2% Inflation Target Inflation is back near 4%, the Fed is hiking, and Peter St. This post Peter St. Onge: “Massively Bullish” for Bitcoin if Fed Abandons 2% Inflation Target first appeared on Bitcoin Magazine and is written by Patrick Green .",
+          "publisher": "",
+          "_via": "bitcoinmagazine.com",
+          "source": "bitcoinmagazine.com",
+          "_hash": "d5c1d6a414d6e621",
+          "_ageHours": 41,
+          "_inWindow": true,
+          "_score": 17.880089444444444,
+          "_corrob": 1,
+          "_cluster": [
             {
-              "source": "coinmarketcap.com",
-              "title": "SKY Moves +10.61% Against Bitcoin's Daily Direction in CMC Data",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzUzdiTEcwamVpVVpJQk85Uzd1dEdyQU9JbFNreHJsbFhOZXlEbEtOejUzVXpzNlBQa1JVUVhlQ0ZibXl4NnJHd19rX1k3dHNKRmJ4T0xEYWdYY2MtU25lWk5HMEZfZEg2RkU4MndnYUU?oc=5"
-            },
-            {
-              "source": "coinmarketcap.com",
-              "title": "JST Moves +3.61% Against Bitcoin's Daily Direction in CMC Data",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yaTM2aXJ0T3lMT2lMQnUyaTNDakZld3NqbGZacWUtdGxvZVZYRjBzN05aVkVLMWZVWkxnQURqcllJQWNOSU5MSG5hcFFvOW91YWY1am1UVnJzSWZ0bThfc3RxcEdmZUhvTUxKcUNJMGU?oc=5"
+              "source": "finance.yahoo.com",
+              "title": "Coinbase CEO issues bullish Bitcoin prediction as inflation fears grow",
+              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRHJRZkViY1RVc0JfRkRyYVJfWThmZnB1UU0zZ2ptQUtuaThqUll1ci12NENEWXpmV3JVS0pOZi13NGVlYmRobmMwSGlkSW5LY0xtdDYybTNQX2t3U1I3STJ1enF6dXRONzVEZ3N6X3hlTDB4UjFqNjltNnltVUhfNHRLWVFxelllZmdpWndKbEgwMkg3NnBVY2dza0NpMUdZdnc?oc=5"
             }
           ]
         }
@@ -860,54 +861,80 @@
       "name": "Biotech & Longevity",
       "candidates": [
         {
-          "title": "From Obesity Drugs to Cancer Treatments, Chinese Biotech Expands Its Role in AI-Driven Drug Discovery",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wbmdvajF5LUpkM3puR05xUzBoUU5UazMtMm81ZUZ1LWpkS2JWZ1RLVEw0WlY5UGdLVWktbVlrMzFJdGhrMXlyQmVMc2J5ZjQ4M2VQYlJoQjJqdw?oc=5",
-          "date": "Sun, 29 Nov 2026 01:48:40 GMT",
-          "summary": "From Obesity Drugs to Cancer Treatments, Chinese Biotech Expands Its Role in AI-Driven Drug Discovery https://economy.ac/",
-          "publisher": "economy.ac",
+          "title": "David Sinclair on ER-100's first human data, a longevity pill and why escape velocity may already be here",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUWtucklHVG1WbTJITm1hSlZDb1FIWVJqUjBXcjhMR2tJejB2REhyc0VPUng3SFRkSkNrNVZwYTVrTGNheUcwd05jci1NTVJmWURRc05VLU5YaFI4U3lnc2phUWN1NWQ2MHRrazJjbnRmNDhWNzZhbjBMaGQyenp4YS1WRDRUaTZpVWZtMjEtR3VPTnF6X05zVTkwcGZtM2Y2a1pHbU9Pa3hXUVRMV1VMcC1EcWJfbE1TZ29Pa0cwN2h3MU43cjAtSjk0ejd2Nnlvc2FDYg?oc=5",
+          "date": "Sun, 29 Nov 2026 07:22:36 GMT",
+          "summary": "David Sinclair on ER-100's first human data, a longevity pill and why escape velocity may already be here Dealroom",
+          "publisher": "app.dealroom.co",
           "_via": "news.google.com",
-          "source": "economy.ac",
-          "_hash": "1528cfd862a1e3cf",
-          "_ageHours": 2,
+          "source": "app.dealroom.co",
+          "_hash": "73dd5ba108246ed1",
+          "_ageHours": 0,
           "_inWindow": true,
-          "_score": 67.30078083333333,
-          "_corrob": 3,
-          "_cluster": [
-            {
-              "source": "scmp.com",
-              "title": "China’s Tencent makes AI drug discovery breakthrough with Nature paper",
-              "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUJVQW80Vk1pX0tzaEdkTmxIUmZITDZweW5JUEgzdHg5d0R2czE2R1dOWDlGYXZPNTBfNnJJcnJTLVY1NjJJZ2VGeU5vVmhKLVBCMkFUODk4Y2F3ZmJWS25IcnJOZUNYcWF3eTgxdmQ3N0xacUlES2hOSDhqblRCaVNDWFBycXdsMFF6S3AxaU0wazVCQUdRZ0IzWHluT3FCdjJHbzg0TWQtSjJCZFNqV3cxbkxQcmM4MFHSAboBQVVfeXFMUFVsU2Z2V2xQbmhtZTllaFdra0QwV3dhdGxRX1ZTQS1uY1dCUHp4RVdqcjN5eElKY1JvSnFPVU1YclFhNWlqTG1WYjhtTWdiVlhZV2p2Y1VFYmVNWDFGbENwOGNxMHJkLVZ5SFp0NzJ3LXhfMEZQRnZrLXpwYklqMC1hWmJrTTREVnFWS05rZy1lQTZrcVB1UHNSSmstYXExS0M5aXVDUEQzQk9tOFhhTVpsMUNTdzlIMXhB?oc=5"
-            },
-            {
-              "source": "oncodaily.com",
-              "title": "Samsung Bioepis Backs Chinese Biotech to Develop New Treatments for Hard-to-Treat Cancers",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zRnlxbDZIUzJKZkVuVXVFdTF2RXdBQjdFZHB2MV9Ha2dqZEgtTHlSbm5PRTV4ZVhjd19xZXNlTkNOTnVUQWVNckNVb1BOSEtBdXpXa0VxLUtaS1oyVlFDNGpHMng3X0pya29yS2xR?oc=5"
-            },
-            {
-              "source": "koreabiomed.com",
-              "title": "Samsung Bioepis taps Chinese biotech for next-generation protein degradation technology",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qV0NOTTF3TWJpZlRMZWhWQjZvT1VXWEFTT0JkRGZLUFlGYldFUHFQUk9jZXlfMWFDOVU1eTFaVGRvekZCbjNxNi1TdGNhZHl6UjlGbG1MOWJDMkpRZG1vNnp3cWRkaEwtVFlWbFpB0gFyQVVfeXFMT3ZiVmh5SDhTZC0tRUJxZC1Hc0lFdDVqTzhVTEVpZlhsalRBa3VhTFhUdmpfOWVfWDdBOW90SUJOV1dDbnczdExlVy1VVVV6c1N5YVlDdS1ubWdoY1gwSzFhNTY0UWt6QVMwUzVUOWc3bXFB?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Longevity Update: Age Reversal Timelines, First Human Trials, and Reaching LEV | David Sinclair #317",
-          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE10R0NCRUJERXFtZGp4dGlFY2ZMY0tLYUx4cDNMY0Z5TVh4X1NPRUJ1Rmtoel9kbks1NEk4?oc=5",
-          "date": "Sat, 28 Nov 2026 16:00:04 GMT",
-          "summary": "Longevity Update: Age Reversal Timelines, First Human Trials, and Reaching LEV | David Sinclair #317 Howl.Link",
-          "publisher": "t.co",
-          "_via": "news.google.com",
-          "source": "t.co",
-          "_hash": "0a0fdf2eaa155dca",
-          "_ageHours": 12,
-          "_inWindow": true,
-          "_score": 59.49078083333333,
+          "_score": 64.50414,
           "_corrob": 1,
           "_cluster": [
             {
               "source": "finance.biggo.com",
+              "title": "David Sinclair’s Longevity Update: Aging Reversed in Humans, Cancer Cure, and AI Drug Discovery #317",
+              "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TXRiNUVxd3hiUThsQTJsSWJLZ1N0NFZSbEdyUUNoN21reFZTb0EtUUlBcWkyVDJJZUNqTF81OWhCVkhzSjFuYXd6emNFQy1Sb1VnX2IyMUNIMjVUZlhz?oc=5"
+            },
+            {
+              "source": "finance.biggo.com",
               "title": "David Sinclair says a longevity pill could reach humans next year — and it may cost hundreds, not six figures",
               "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92ZkFneGVCWjNPV09sQ0RjZzVLYmdRSHN1S1FyT2JJeXFISUZkbmlCdlk0X29ldklYcmIxVWViYWZLdWdpaG56R1VGYWh2elV2X1M2cl9fTjJzTHM?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Bide Pharmatech Board Secretary Zhou Yu: AI Drug Discovery Outsourcing Orders Pick Up, Gross Margin Rises Five to Six Percentage Points",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tVktfVGZRb09HbU41OXVOWVN1UldxV2sybEQ2U2FGZnFwMVRzOVh1dWxjR21vV3VWNDZSeDdBaWkzNmktcl90T1RPNVBzR29zUVI3c180TmZjZENZalRCSnUyZ2hleklpd0s4ZkFxX0wzaXRkYVE?oc=5",
+          "date": "Sun, 29 Nov 2026 03:35:00 GMT",
+          "summary": "Bide Pharmatech Board Secretary Zhou Yu: AI Drug Discovery Outsourcing Orders Pick Up, Gross Margin Rises Five to Six Percentage Points BigGo Finance",
+          "publisher": "finance.biggo.com",
+          "_via": "news.google.com",
+          "source": "finance.biggo.com",
+          "_hash": "c6e7ee96dcd8ba21",
+          "_ageHours": 4,
+          "_inWindow": true,
+          "_score": 59.71080666666667,
+          "_corrob": 2,
+          "_cluster": [
+            {
+              "source": "economy.ac",
+              "title": "From Obesity Drugs to Cancer Treatments, Chinese Biotech Expands Its Role in AI-Driven Drug Discovery",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wbmdvajF5LUpkM3puR05xUzBoUU5UazMtMm81ZUZ1LWpkS2JWZ1RLVEw0WlY5UGdLVWktbVlrMzFJdGhrMXlyQmVMc2J5ZjQ4M2VQYlJoQjJqdw?oc=5"
+            },
+            {
+              "source": "scmp.com",
+              "title": "China’s Tencent makes AI drug discovery breakthrough with Nature paper",
+              "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUJVQW80Vk1pX0tzaEdkTmxIUmZITDZweW5JUEgzdHg5d0R2czE2R1dOWDlGYXZPNTBfNnJJcnJTLVY1NjJJZ2VGeU5vVmhKLVBCMkFUODk4Y2F3ZmJWS25IcnJOZUNYcWF3eTgxdmQ3N0xacUlES2hOSDhqblRCaVNDWFBycXdsMFF6S3AxaU0wazVCQUdRZ0IzWHluT3FCdjJHbzg0TWQtSjJCZFNqV3cxbkxQcmM4MFHSAboBQVVfeXFMUFVsU2Z2V2xQbmhtZTllaFdra0QwV3dhdGxRX1ZTQS1uY1dCUHp4RVdqcjN5eElKY1JvSnFPVU1YclFhNWlqTG1WYjhtTWdiVlhZV2p2Y1VFYmVNWDFGbENwOGNxMHJkLVZ5SFp0NzJ3LXhfMEZQRnZrLXpwYklqMC1hWmJrTTREVnFWS05rZy1lQTZrcVB1UHNSSmstYXExS0M5aXVDUEQzQk9tOFhhTVpsMUNTdzlIMXhB?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "CRISPR Therapeutics advances gene-editing drugs with blockbuster potential but faces uncertain long-term growth.",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZnUta1BLVzlrdjJMbm1qb0hHOG1xRHFfU1ExckRiU0t1TVFSTHNGSmxtQ2Vtb3gwSEtQZGVSRUN2MzRlSzhSa2ppWjBCcF91MVh1R0RiOUlFTUlla09BdXRxdG1IN1A0S0ZHTEFhZkVZdjI5TTd6di1BbGQzQ2dyNVZBUVhCWXViNGFGWkdJclJIVEE?oc=5",
+          "date": "Sun, 29 Nov 2026 06:01:58 GMT",
+          "summary": "CRISPR Therapeutics advances gene-editing drugs with blockbuster potential but faces uncertain long-term growth. Pluang",
+          "publisher": "pluang.com",
+          "_via": "news.google.com",
+          "source": "pluang.com",
+          "_hash": "4359f47912de09b5",
+          "_ageHours": 2,
+          "_inWindow": true,
+          "_score": 56.160250833333336,
+          "_corrob": 2,
+          "_cluster": [
+            {
+              "source": "theglobeandmail.com",
+              "title": "Could CRISPR Therapeutics Turn $10,000 Into $100,000?",
+              "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1RLcjZpUEFMMzM5VFR1SkxMbi1YRU9PeUx4S2Vnd1dJTlZEejlub3dKMTlEWnAydjdHUUQ3T1ZFT0FEcmZSbzdkNGxHNzVGTmgwekk3dkJ1d0kwcktWQjRjM29vQU1GSi1QU3h6OU54OG51dVljZm1YVm54QkZ1clljQXBtNThWUDg5Mm9aYzNPQ2hLc3g1Q2JGZHF5aFAzS0djMjJhOHZlckJzbS1pWlg5OUx2NjNpT1d0Q2p1czg2dzl3d1FnU1BHX0laQWdKVTZj?oc=5"
+            },
+            {
+              "source": "fool.com",
+              "title": "Could CRISPR Therapeutics Turn $10,000 Into $100,000?",
+              "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNG90R3YwT0VxV2p2TmYtNEhTZnprUGtSUVV2eHpGd1VkQTEzOExIUEdodi1TeE5mQWlsZ1NybFZrWnVuQThMNG5jNHRBak5jUjR0aUtwNmFHMHFwOEcxU2Q4OUR3cFNOMVdkMU1RWlgzbGRGZ1B0THA4SG9tN0x1REJoSTZ0R3dhT2JkcmwwM0REMDlMYVVNT2QzX3NKX0RX?oc=5"
             }
           ]
         },
@@ -920,9 +947,9 @@
           "_via": "news.google.com",
           "source": "finance.biggo.com",
           "_hash": "99836f69584d7d9d",
-          "_ageHours": 5,
+          "_ageHours": 10,
           "_inWindow": true,
-          "_score": 47.57300305555555,
+          "_score": 43.21080666666667,
           "_corrob": 1,
           "_cluster": [
             {
@@ -933,6 +960,36 @@
           ]
         },
         {
+          "title": "Metabolomics-inspired LC-HRMS strategy reveals the diversity of nucleobase-diketopiperazine adducts synthesised by a highly promiscuous cytochrome P450, SfxB",
+          "link": "https://www.nature.com/articles/s41598-026-80531-z",
+          "date": "Sun, 29 Nov 2026 00:00:00 +0000",
+          "summary": "",
+          "publisher": "",
+          "_via": "nature.com",
+          "source": "nature.com",
+          "_hash": "74fc20e8ae7076bd",
+          "_ageHours": 8,
+          "_inWindow": true,
+          "_score": 40.127473333333334,
+          "_corrob": 0,
+          "_cluster": []
+        },
+        {
+          "title": "Optimisation of a field-deployable portable qPCR workflow for the detection of Aedes aegypti in Kenya",
+          "link": "https://www.nature.com/articles/s41598-026-81489-8",
+          "date": "Sun, 29 Nov 2026 00:00:00 +0000",
+          "summary": "",
+          "publisher": "",
+          "_via": "nature.com",
+          "source": "nature.com",
+          "_hash": "2e2f8506d6ca5edf",
+          "_ageHours": 8,
+          "_inWindow": true,
+          "_score": 40.127473333333334,
+          "_corrob": 0,
+          "_cluster": []
+        },
+        {
           "title": "Warren Buffett, 96, is giving away billions faster because his kids may not share his longevity",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY2lLLWxWbEhJWWJrWGRaRUxaQ3BQWmFDT3VBa1N3dm9EY2hvYnZ5Q2dPdURHQkVDdkZ0UG43X21ZN1l1RGhnOE0tWkt1c2p0enAtOE9nV0RJazJZemxKeFRqbURyZ2lObVdSeTRvYjVmQllneFM2ejFoejNrQW13Z092N21QRUpwbUM0MUpNdDZ5bTMtdWlrY3dGdw?oc=5",
           "date": "Sat, 28 Nov 2026 11:59:00 GMT",
@@ -941,9 +998,9 @@
           "_via": "news.google.com",
           "source": "fortune.com",
           "_hash": "7ed03ab5a0851612",
-          "_ageHours": 16,
+          "_ageHours": 20,
           "_inWindow": true,
-          "_score": 43.47300305555555,
+          "_score": 39.11080666666666,
           "_corrob": 1,
           "_cluster": [
             {
@@ -964,51 +1021,6 @@
           "_hash": "b2290f5eb3f819fa",
           "_inWindow": true,
           "_score": 30,
-          "_corrob": 0,
-          "_cluster": []
-        },
-        {
-          "title": "Hepatic extracellular vesicles govern bone endothelial cell function and prevent bone loss in cholestatic liver fibrosis",
-          "link": "https://www.nature.com/articles/s41420-026-03473-5",
-          "date": "Sat, 28 Nov 2026 00:00:00 +0000",
-          "summary": "",
-          "publisher": "",
-          "_via": "nature.com",
-          "source": "nature.com",
-          "_hash": "a2b4af5e8b130193",
-          "_ageHours": 28,
-          "_inWindow": true,
-          "_score": 20.48966972222222,
-          "_corrob": 0,
-          "_cluster": []
-        },
-        {
-          "title": "GC–MS and UPLC-MS of marine Vibrio sp. metabolites for synthesis of biofunctional ZnO/CuO nanocomposites with enhanced antioxidant and apoptotic effects on MCF-7 cells",
-          "link": "https://www.nature.com/articles/s41598-026-80836-z",
-          "date": "Sat, 28 Nov 2026 00:00:00 +0000",
-          "summary": "",
-          "publisher": "",
-          "_via": "nature.com",
-          "source": "nature.com",
-          "_hash": "d2816215595cba64",
-          "_ageHours": 28,
-          "_inWindow": true,
-          "_score": 20.48966972222222,
-          "_corrob": 0,
-          "_cluster": []
-        },
-        {
-          "title": "Z-TAC enables custom and combinatorial degradation of cell surface proteins",
-          "link": "https://www.nature.com/articles/s41467-026-79448-y",
-          "date": "Sat, 28 Nov 2026 00:00:00 +0000",
-          "summary": "",
-          "publisher": "",
-          "_via": "nature.com",
-          "source": "nature.com",
-          "_hash": "b7a6840e0f9df88e",
-          "_ageHours": 28,
-          "_inWindow": true,
-          "_score": 20.48966972222222,
           "_corrob": 0,
           "_cluster": []
         },
@@ -1082,9 +1094,9 @@
           "_via": "news.google.com",
           "source": "quiverquant.com",
           "_hash": "2073784ec7542635",
-          "_ageHours": 6,
+          "_ageHours": 11,
           "_inWindow": true,
-          "_score": 66.57272388888889,
+          "_score": 62.210525833333335,
           "_corrob": 5,
           "_cluster": [
             {
@@ -1115,6 +1127,42 @@
           ]
         },
         {
+          "title": "Taiwan votes to end 'nuclear-free homeland' policy and reopen door to nuclear power use - ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUXVER3IwWWFVcU1aNDdwZmZ0aTNjQjdrcWVXbVBTN0ppZWNoc3dEam9HQ21QcjdMdXQtc2FFUmdObjV4SU1DWnE3QkFlTDhGN202X2tYb1VPTEFVNU1pM01rVmxXeVY1YzNCZmZJcVcyRDAtRUFMV21sSkJ3aEpEY3ZvN3djRklMSHpuNFliZWJHaWE4LTdlWGdUbkxmdXlaQ2ZBZnE5UXd5QdIBrwFBVV95cUxQRUtMYTRHNFZ6ZjEzMTF4MVlocjhsOVF0WTRHd19IUHlGakk2UEZWSDIzRXdvMlhtOEljVnRodGxtZ1BNY0dHTTlIWHNvb282UDB3TTNIUEhCc2JzaVkxNWR3WEN2SFd5QW4tdkFXaW5udWlSOHRmZkh5RXd6czhxb09PMnE2X0VlQXBLekZWWG5TN282Q0k4aGVZS2NZZnZkbHdrOE1JRUotMGxMZDQ4?oc=5",
+          "date": "Sun, 29 Nov 2026 06:26:12 GMT",
+          "summary": "Taiwan votes to end 'nuclear-free homeland' policy and reopen door to nuclear power use ABC News - Breaking News, Latest News and Videos",
+          "publisher": "abcnews.com",
+          "_via": "news.google.com",
+          "source": "abcnews.com",
+          "_hash": "7b4d6724fe2707a7",
+          "_ageHours": 1,
+          "_inWindow": true,
+          "_score": 51.56385944444445,
+          "_corrob": 1,
+          "_cluster": [
+            {
+              "source": "politico.com",
+              "title": "Donalds pursues Florida nuclear power revival despite industry headwinds",
+              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkk2OG5NT0lEXy1nTjBVVGZMbExid2NhSzBRV1hDa2c0cHBleUZtZDh0WWM3SHVDVHlSbjJ1TjB2QmFMb1labnVFNWNaN2hXWDE1WEVNWXpxUFBlWFZzR09mckVkRDN5WmVxNWRHTDVQbVRTOV9RS2FIYlZ3X2pUZFpCT05TS2M?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Gas Cars Suck. People Just Don&#8217;t Realize It Yet.",
+          "link": "https://cleantechnica.com/2026/11/28/gas-cars-suck-people-just-dont-realize-it-yet/",
+          "date": "Sun, 29 Nov 2026 04:50:09 +0000",
+          "summary": "Professor Ray Willis, Raphael Wellmann, and Peter Newman had a very interesting article a few days ago on EV adoption trends in different countries and how full electrics (BEVs) eventually take over markets while plug-in hybrids (PHEVs) tend to have their moment somewhere along the growth curve but then fall ... [continued] The post Gas Cars Suck. People Just Don&#8217;t Realize It Yet. appeared first on CleanTechnica .",
+          "publisher": "",
+          "_via": "cleantechnica.com",
+          "source": "cleantechnica.com",
+          "_hash": "f3a4b0a39006efcc",
+          "_ageHours": 3,
+          "_inWindow": true,
+          "_score": 50.96302638888889,
+          "_corrob": 0,
+          "_cluster": []
+        },
+        {
           "title": "BYD&#8217;s Sales Abroad Up 103% in October",
           "link": "https://cleantechnica.com/2026/11/28/byds-sales-abroad-up-103-in-october/",
           "date": "Sun, 29 Nov 2026 01:57:40 +0000",
@@ -1123,9 +1171,9 @@
           "_via": "cleantechnica.com",
           "source": "cleantechnica.com",
           "_hash": "3c2ee97172e94786",
-          "_ageHours": 2,
+          "_ageHours": 6,
           "_inWindow": true,
-          "_score": 52.45050194444445,
+          "_score": 48.08830416666667,
           "_corrob": 0,
           "_cluster": []
         },
@@ -1138,9 +1186,9 @@
           "_via": "cleantechnica.com",
           "source": "cleantechnica.com",
           "_hash": "3749d6f132f7d35e",
-          "_ageHours": 12,
+          "_ageHours": 16,
           "_inWindow": true,
-          "_score": 48.12050194444444,
+          "_score": 43.75830416666666,
           "_corrob": 0,
           "_cluster": [
             {
@@ -1159,9 +1207,9 @@
           "_via": "cleantechnica.com",
           "source": "cleantechnica.com",
           "_hash": "6ddd42830bb52ec7",
-          "_ageHours": 12,
+          "_ageHours": 16,
           "_inWindow": true,
-          "_score": 47.95800194444445,
+          "_score": 43.59580416666667,
           "_corrob": 0,
           "_cluster": []
         },
@@ -1174,9 +1222,9 @@
           "_via": "cleantechnica.com",
           "source": "cleantechnica.com",
           "_hash": "49807f435ac543b6",
-          "_ageHours": 30,
+          "_ageHours": 34,
           "_inWindow": true,
-          "_score": 36.00077972222222,
+          "_score": 31.638581944444446,
           "_corrob": 0,
           "_cluster": []
         },
@@ -1189,9 +1237,9 @@
           "_via": "cleantechnica.com",
           "source": "cleantechnica.com",
           "_hash": "993cabb04b2b1dbc",
-          "_ageHours": 29,
+          "_ageHours": 33,
           "_inWindow": true,
-          "_score": 31.0785575,
+          "_score": 26.716359722222222,
           "_corrob": 0,
           "_cluster": [
             {
@@ -1210,9 +1258,9 @@
           "_via": "cleantechnica.com",
           "source": "cleantechnica.com",
           "_hash": "b7b62c6e25699043",
-          "_ageHours": 30,
+          "_ageHours": 34,
           "_inWindow": true,
-          "_score": 24.47244638888889,
+          "_score": 20.11024861111111,
           "_corrob": 0,
           "_cluster": []
         },
@@ -1225,9 +1273,9 @@
           "_via": "cleantechnica.com",
           "source": "cleantechnica.com",
           "_hash": "7ebfacf579724bbc",
-          "_ageHours": 36,
+          "_ageHours": 41,
           "_inWindow": true,
-          "_score": 23.787724166666663,
+          "_score": 19.42552611111111,
           "_corrob": 0,
           "_cluster": []
         },
@@ -1240,9 +1288,9 @@
           "_via": "cleantechnica.com",
           "source": "cleantechnica.com",
           "_hash": "ece8e8d7ed9f129f",
-          "_ageHours": 30,
+          "_ageHours": 35,
           "_inWindow": true,
-          "_score": 23.523835277777778,
+          "_score": 19.161637499999998,
           "_corrob": 0,
           "_cluster": []
         },
@@ -1255,39 +1303,9 @@
           "_via": "spectrum.ieee.org",
           "source": "spectrum.ieee.org",
           "_hash": "09fee6aa32a359e2",
-          "_ageHours": 38,
+          "_ageHours": 42,
           "_inWindow": true,
-          "_score": 22.489668888888886,
-          "_corrob": 0,
-          "_cluster": []
-        },
-        {
-          "title": "Musk Space Based Data Center Idea Is A Betrayal Of Humanity",
-          "link": "https://cleantechnica.com/2026/11/27/musk-space-based-data-center-idea-is-a-betrayal-of-humanity/",
-          "date": "Fri, 27 Nov 2026 18:23:29 +0000",
-          "summary": "Despite copious evidence that Elon Musk is little more than a snake oil salesman and carnival barker like P. T. Barnum, the world continues to believe the man is somehow smarter than the rest of us. Few seem to realize his empire is built on nothing more than wildly inflated ... [continued] The post Musk Space Based Data Center Idea Is A Betrayal Of Humanity appeared first on CleanTechnica .",
-          "publisher": "",
-          "_via": "cleantechnica.com",
-          "source": "cleantechnica.com",
-          "_hash": "4919385ba3d2b286",
-          "_ageHours": 33,
-          "_inWindow": true,
-          "_score": 20.880779722222222,
-          "_corrob": 0,
-          "_cluster": []
-        },
-        {
-          "title": "Solar is coming for the No. 2 spot on China’s grid",
-          "link": "https://www.canarymedia.com/articles/solar/solar-no-2-china-grid",
-          "date": "Fri, 27 Nov 2026 03:30:00 -0500",
-          "summary": "See more from Canary Media’s “Chart of the Week” column . Solar energy is poised to become the No. 2 source of electricity in China, capping off a remarkable ascent over the last decade. Hydropower has historically been the runner-up on China’s grid — a distant second to coal, which provides more than half the…",
-          "publisher": "",
-          "_via": "canarymedia.com",
-          "source": "canarymedia.com",
-          "_hash": "57522afb8fc2a521",
-          "_ageHours": 43,
-          "_inWindow": true,
-          "_score": 16.98939166666667,
+          "_score": 18.127471111111113,
           "_corrob": 0,
           "_cluster": []
         }
