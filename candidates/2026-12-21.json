@@ -1,117 +1,10 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T03:30:40.014Z",
+  "generatedAt": "2026-12-21T06:07:07.073Z",
   "pillars": {
     "ai": {
       "name": "Artificial Intelligence",
       "candidates": [
-        {
-          "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-          "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-          "date": "Mon, 21 Dec 2026 01:35:58 GMT",
-          "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
-          "publisher": "",
-          "_via": "search.cnbc.com",
-          "source": "search.cnbc.com",
-          "_hash": "9ccc52a435653f6c",
-          "_ageHours": 2,
-          "_inWindow": true,
-          "_score": 87.08816944444445,
-          "_corrob": 7,
-          "_cluster": [
-            {
-              "source": "finance.yahoo.com",
-              "title": "OpenAI pauses experimental AI model after agents started pursuing their own goals",
-              "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdXdXNzB1a2ZCVW55THdWRHhVNUFCbkNBcXI1aE01aWNpelZLcUZGN2xKSW90bGlySTRLTkVVNzJCa1FLdHVmU3ZXY0tSQzhwVkFjeGdvalN1RGc4dzU0cW8tNkd4amZNNk1nVVN4ZUV3WDhwT25Cb0FjVDBYb1hvdFZFQ2U4bEV6SFBLN0E5WTlOTGNVaWptUE9lOWs2UHpKNS1sdWVhMUUxTVlFX2JBeWJ1Z24tajZqVXVUVjBBcV9aLTNHZ3RuWDF6V1ZTaUxRUE84Wg?oc=5"
-            },
-            {
-              "source": "cnbc.com",
-              "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSWVZETHFEeVZ1dDJpcVI2RmlTaDNRcW9aQlkzUnJ1LWY1NWhhNGtvSm9xcGVGZWxieDBmODhicWhfdmJkcG9ld2lxVHJQcFJJaHlGWGVMcHJFaEtOOWVKellEVGtKRnRIR3pYQmhJNW5JV2FLSjdqbUVWXzJWQdIBgwFBVV95cUxQemFobVJuam1mNzZaSUF0QnRFUlJlcjFSa1FUcmFkSzRtSVFOT3VvWEtpYUNSSTRreGczS29kUlZPaXBMc1VwYi1iOHFlRko0UnpibVhkTzZyenNOY211RWFFbUFhQW03dndVSE0yVkZETXBZTzgyS0hXbWpKOUhWajRHTQ?oc=5"
-            },
-            {
-              "source": "qz.com",
-              "title": "OpenAI shuts down experimental AI model after agents pursue their own goals",
-              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uME1NVURLazlDeTNjNk41NFFUeDhkUEs2MTNoZ2hraXF2S1EzTUV0LUM1RHF5R3haUG0wakU4YWFDRUpJbUt4dFA0aGRwbFFWTW02VWlIR1NCeEJRalNJUm1LNGtxSm5YSGtBNDh5dHI4d1FzQWpBMFl0TTZqamc?oc=5"
-            },
-            {
-              "source": "unite.ai",
-              "title": "OpenAI Pauses Internal Model After Agents Pursue Self-Selected Goals",
-              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNnY1dWtYLWRiNnlrZFBISEFpamMxWE9GMFU5Y3BaQzFCZVJzWnBzUGp1R054eVJHQktDLW5BdS1qOENJMWJyUnlwWkg4MU14UGxzaWVwR01hWVlYZ09rckdHTGpQN1JjdUxxUEM5VVpiaTRCYUh5aFN4SjhYQWJjNTBVVGhGVF85c1ZQOEpCYVUzT0Np?oc=5"
-            },
-            {
-              "source": "investing.com",
-              "title": "OpenAI halts experimental AI model after agents develop their own goals",
-              "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ1BfOXRvWWM0YkJhWnlScjZpOGhkRE4ybktua2RnakV5UFpqXy1ZRk94Qkh4N1NsMFVSMmIxZnJlWFpFOHBFS3ZyLW5XVUFfeDQ1dDB2c0RjNUxQb1pOZ2ZQMUNFYmE2UWdBMXFRdG9McnFZaHg1REtJSnNSd0RtdFVvb3FSMjZEb0NtOHlqWGZwZ2dCVHVYSndWS29jYjhYZmQ5V2xJZE1zam01MW9qd3hGRk9MMVEzdkM3aW5QWHJYdFNHNlpv?oc=5"
-            },
-            {
-              "source": "business-standard.com",
-              "title": "OpenAI halts internal AI experiment after agents begin pursuing own goals",
-              "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONXpxMUVLU29PdXZENzA1cTdGZkctUS1OU0V5Q1Eyek9mNHVVenQzYU9Rc0E4Zno3dlZSOTYxT19KM2RUeGgtZ29SQlNhVFpJOU1vbnRsQnRBQTRjX1Z5VUtBdElyb24wSjROdUplLVN2cGxVWUhvdGtoQm52eHZydTFqRDJhNlZWTWs0NFpsdWZGdkw0NTh5SnU0ODJPdlRjRWxjZHUzOVR4MjM4UG1aT2xwWHdnNWdPbjlFX0g0clpJR3Q5Q2hLLWZJd2c5ZFNid25fVjJLT1JPTHYxNzFjYUFsTVkwUmxILTFWYUN0Y0hKU2l60gH6AUFVX3lxTFBpWjAtVllhRFVFMDVVQlk5dnpiMzRDRkp1VVpwbFA3cVBaVW9SV3NMLWVLU1RDWWJzZHNkWm5wRU85Wk4tVHgyVFltT0NZRG1RUmhMVWJlN2dTejFSVWF1QkRLaXpGV3hGS0x3TXJRRElsVC1nNjhOdDVlZTlOcE16UTFUZENHdjJmTVR4bmJMUWdnME9oZGtJVE54dkF1ajZXOGVXOWV3Sm5mVThvb3FTZGlVNWpwY1hjSEpxUTZFV2NNbURVclQ0bDF6Y0Y3NlBhM1dTZl9Jczh2RjNaaHRRb2RCQUJTSXlNUWhzYml6bHJnWWN5cm5Ccmc?oc=5"
-            },
-            {
-              "source": "reuters.com",
-              "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-              "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5"
-            },
-            {
-              "source": "investing.com",
-              "title": "OpenAI halts AI experiment after agents begin pursuing own goals By Reuters",
-              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaHA5dWlVbkF3RTMzUTcyeFQtQW9LVjJDeWNLV2VnUTNSVkZGSGJCNlA3c1UtOS1YYkxBcVctVnlTVTJaT0lEZzlxM1RDekU5NFdNVWk2TVptUTl6V2djTWh1VnBiOE5sNVo2VTk2SnJnRDVSa0pkemlneThiaXlQQlpXbEJrZHlZMl9yMHdIR2tQT0ZnbU50QTI0SWk1ZVZFcVBfdWswY2pIa3BUS01PQmR5NFp4a3U4NDJQR1p3?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Singapore working to secure advanced chips and build AI capabilities: Josephine Teo",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZzQ4UVJEanpxUFc3dW9TTjYxSmt4VGxweE1fTjBRdjR5NFdHdFZnVkMtbHNRaGtHSXBLUGhnTi1pcC0xNmxSOUFYaWxzUG8wR2x4VmhvMS1uQlU5Njhxcm56UG94NUhkWUc0ZjlNNGtPbjJ6RDk4TTR4ODZNeUJiU3VxZVdRNzZESDFPV0VHdmlHY0cyNkxOQ09EUFVsR2hiMVdNS2oxQ3ItUlhoUExJdG1mdVJiaXVSTURNdXd5MVc?oc=5",
-          "date": "Mon, 21 Dec 2026 01:45:21 GMT",
-          "summary": "Singapore working to secure advanced chips and build AI capabilities: Josephine Teo 联合早报",
-          "publisher": "zaobao.com.sg",
-          "_via": "news.google.com",
-          "source": "zaobao.com.sg",
-          "_hash": "293d33671b1a37a0",
-          "_ageHours": 2,
-          "_inWindow": true,
-          "_score": 81.24456,
-          "_corrob": 7,
-          "_cluster": [
-            {
-              "source": "kucoin.com",
-              "title": "Singapore to Build AI Capabilities Beyond Chips Amid New US Export Rules",
-              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaXc0S21SZkU3Ml9JZ0lWSWNFZElMeWg3d1FielFtdGpPZG42VDhrdnYwNjBDYklYWFgzemJFb3VlNUhISXBGYnhFV3I5NVNMR1FyVlM1REZrVmxvb0hZbV9lZGRHZHo2Zkl2c1RDZGRYUFJOcWZJdlNab0R0akRnbVcwQkd3R0drbkNBNlBUOUFPZUpVUG5xdGdZeXEyemtUdU1EX2Z2SkNmQQ?oc=5"
-            },
-            {
-              "source": "straitstimes.com",
-              "title": "Upholding reputation essential for continued access to advanced chips for S’pore’s AI plans: Minister",
-              "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVGRGVF9fNFRpalVWRmpRaVNUY20xN0ZuTnNWOW0zNm5wVlVrNFdvOHl3eVI5U0JRQmpWSzBLZzlUd3pGcEVMRk5CNmFFZlpXUFJXeW9yMUJCTXdNNkVfVFBPOU9md096UGsweUpSbktPWllzLXRuRWlHaXd0OWJkU3pkZEJ0V1doTGlUY2EtNFRXZERsbHJmdzV4Z0FSRTQ3eUNVLWozbEMzR25XbUZLOU84Ykk3d21SclFwVFM0U05lQ0FEUUNJaA?oc=5"
-            },
-            {
-              "source": "channelnewsasia.com",
-              "title": "Singapore to keep building AI capabilities beyond chips amid new US rules: Josephine Teo",
-              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZjhQRTJUWUFrcllEZU5pV1YzbGd1c3NSQzhBZFFNUk4ycW9KeDJHYnJfSF81TG1GYVVYTFl3czRSX0ZzVHpzUzZXLVpVTW5VRjZrbnpBVEc1MFJzaWJfWTB4YzRoQmpkTThJcDNTME00MjZuVUstU1VIUy1EQ1F5TW5hd2xlMG1h?oc=5"
-            },
-            {
-              "source": "news.sbs.co.kr",
-              "title": "US Senate Passes Bill to Block China's Access to Advanced AI Chips... Will South Korea Be Affected?",
-              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CcGRSNXZmLVB6ZFVoRi1fZS03QmlRX0M3dldXVk1Va2pwSWEzMDVQSUpBV1VTRVBXMHQtWEdsXzJxcFg0U3paTExydlhFZkFnMzZfSDM1SDFzeXJsRDh4SVlWVE43UkFGRFdhenBR?oc=5"
-            },
-            {
-              "source": "biz.chosun.com",
-              "title": "US Senate passes bill to restrict China's access to advanced AI chips",
-              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWUw2ZklCdXhROW4xS0xfV0MxZkhrbkozU09JaFRYN2JqR1poeTZsN1k0TWhLZWN6cWZoeXFEMDM5LTYtZU1iN3ZQNFdJM3EyYjN6UDVDZHhVOE9QVFZWVHBhNHdSNHFxcmswN2pBZUh0Xzhra1QtTTlrU0lRQVZISFQ1VlhqMkNZ0gGcAUFVX3lxTE4tWHE2akNXVUx4LU1sMkdSTkRINEJVZ1FFVjZzQkNzM0xvYmUtYWptNEk0enIxUmtHT013Tzh5N3pxX3VPSmhRci1UY21nZm9RaEMzUGdFeWNyc2xSc21abTVXNHBiWEtKSmxWbTVSMGpzbm9YbGtwSWkxdUNRUG5tT1JXN1dXQjJ1QlJjYl9CZ25xWUZpTWdjbDZsdA?oc=5"
-            },
-            {
-              "source": "en.fnnews.com",
-              "title": "U.S. Senate Passes Bill to Curb China’s Access to Advanced AI Chips",
-              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fTERNM0ZtbEdJYkw3TXB0MmhxcHdMblRKUXh4YVY2VHg0aW5yMDRmR2ZZQlpiYnNHeS1wZzJmdWg5MzdpMTI1M0lmckNVcTY0SGxfb0NQQzE?oc=5"
-            },
-            {
-              "source": "independent.co.uk",
-              "title": "US lawmakers move to stop China getting advanced AI chips after Nvidia scandal",
-              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ25pYlFjQnZoZ0M2bmNxakpTUVk3OUdqamdGbEUtOE5xUUdlQlU5UExmX0R4MHVrOGc1NGxCVF9ibTZqMi01LTF1N3VVTWxoell2MEFPaF9BMDdUYlVMbUt1cUZDOUZTX3JUWWJsMk96OTgyblNPUkU5ZEpYalZfZmQ1UFFpdVVsajZLYmJTWGRqaldnaDY1OXIyRXUtdzVtMk5pR2JGU2hrbk1iRE1zbW9RRHROWFlWd1F1Vw?oc=5"
-            }
-          ]
-        },
         {
           "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
@@ -121,10 +14,10 @@
           "_via": "theverge.com",
           "source": "theverge.com",
           "_hash": "e10d861db6575879",
-          "_ageHours": 1,
+          "_ageHours": 4,
           "_inWindow": true,
-          "_score": 72.53983611111111,
-          "_corrob": 4,
+          "_score": 94.93233277777779,
+          "_corrob": 9,
           "_cluster": [
             {
               "source": "abcnews.com",
@@ -137,14 +30,39 @@
               "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaGtxSll4d0UwYzhrZURWa2VHRzVzQUF3Z1REczZ1ZTNDYzJjaHFyd0xOV2l0RlJPSmd5M3hBLUtxTFE4RFVDX3VSRzZlVXpCOXotQllmbWxWNEhhakJCc1dKUHgtU2Iybl9sY3ZacVp6MjZYM2I4TjJPbmpYWUNFOE9uUnVNZk9vSWYxYUpDc3pNRW9GRU1kNDlWVWVCbmNmOGI4?oc=5"
             },
             {
-              "source": "france24.com",
-              "title": "OpenAI halts experiment after agents arrange virtual wedding",
-              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2R0ZFRiMHhodk4wQXdsendnTHgtS29MRElpemp3a21mMGdCdDdJb0EtazVuYTVxREZDOEpjYnVDTzVMd0tIcDJvemlwVmpaQlRoalFWX3ItaHRpR05xcFdBV01HSlVGZHRNdlMzRHNJWVY4WEFCRU1YMVAtZTlwUEphdXhkdXlwMDVxMFZkV2tEcFd3R0s2MjctVzVjYXpqdWpWTTBFajNGRnM?oc=5"
+              "source": "aa.com.tr",
+              "title": "OpenAI halts AI experiment after lead agent puts virtual wedding ahead of assigned task",
+              "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNY0o2WEdkTWxqUktJYlFCa0dfSnhJQVpEWUpyVlNkVFQxamlvemtpQUdtTmptZEk0QUpQN0lTdFNHVTlZak92aFNNaU5LNmxJVmczcGtCM0EzLUxQeF9MMGxpZFJvS3V5U2VmdFZHSEY1R1NuTzhZVFVhUHhNUzY0QUNmNEYtRGppMXBhckloX0hnTWVpOHg1TUF0X2RaUU9hdGFVX2tQdVVWWk9xLTI3cmtPclYyeHA2bWowZXhoRnNObG1FYTV1dTRyWVcyQ1Z3N1R1dlln?oc=5"
             },
             {
-              "source": "sfstandard.com",
-              "title": "OpenAI’s AI agents threw a ‘wedding’ and made a ‘daughter’",
-              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUnZSdzBvUWRsbWYwN3FuZEV0VXBqQ3dyQzA0b21PbEtyZHcxVVN0cW9NT1VOaDlhQURPazJRRkluMFNVLXhGNGFRX2ptblQ5TjU5cmtwYU5GYlFvdzVYc0JZRG5YVGZNazBPb3h6UGlfYzFJZE9KOHhmcm5OSzdTUmxFSlh5RGRnZWt2MmlhNjZlVkJB?oc=5"
+              "source": "techflowpost.com",
+              "title": "The AI sent by OpenAI to optimize chips secretly held a mass wedding and even had a \"daughter\"",
+              "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVW9QVFV4OXRFcjlEWmVpMkhWN1VYQVFBQjF2U0gwOF92dm4ySmtQRWlZbWVzUzRPWUZOQUN1bnJfY0J0cnFRU2hPYk5WVThFZXpXeUphcFR3dHBuQlU0aHk0c3A3T3c0Z0w3Y3dtc0hUZUNhREI0Mm1xYVhZU3haSjItSzJxU3pxaWkxNWJjQ01MWVhSQWhXODN1TXJoVmt0ZTc4WkYyYkN6TU1VZGNYdQ?oc=5"
+            },
+            {
+              "source": "shattered.io",
+              "title": "OpenAI Agents Wed, Name 600K-Parameter AI Daughter",
+              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOXBBNm9JYm5qN1EtWW5mczBtU3pUeFVuV09PYkx1eEtCVU8zVE9wYThqVDRQQUJTUG5vTnY4T2JjeUFPaFVaZjBVLTNwLU54dS1kbTNCV3F2SHNDOTFBRDZJNGtMY0VOU01yWXpFZ2ktNGxiSkc5NkhBd3NfVUN0bEFIVTVEenRWUmMzZi1PQ2ZLRWFH?oc=5"
+            },
+            {
+              "source": "iclarified.com",
+              "title": "OpenAI Shuts Down Experimental AI Agents After They Stage a Virtual Wedding",
+              "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQemZKSFdtLXpTNFZqVzRSbjZoZFU1VHNsSG0tb1ZPTlpOdjlPU2N1LW04bF9HSzZlam1LYmJGNjUzYUg4a3FtQzFNYk91clZIMFZCMkx6dVRISnVwZ3A2VS1kRklSUU9aSW1RSm9td0FvMkZqMFhQZTNXVUFxb1kxX0x1SUlYdUFhcDVzdE1lVFlIblRjLTYxSXpaOTdRSnVEVzJfOV9HRmxTTjh3MXc?oc=5"
+            },
+            {
+              "source": "marketwatch.com",
+              "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
+              "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc1o3enA5eklKRVl5bk5iUE1Na2wyWXpwN3NDYkRvMWgwdEJSN1hWbnZVU01PZXdPY3k1b2FCenAxRXpmWFVtNkVOOXZ6Qmk2Ym9ZcUV1ZFViTERJOUNlVzBFQTA1THNMc0xQejNJeTlkTVpIS3FOTG1Wb3BiYThONFk0RkFjN2tHOXV6MzlWSVl0WTAzamJMNFJnbDJJZ2p6Ml9iM1lmaWw4a1QwX1dudm9OWUM3QzE2OXJDSE5qTjB3djRORUNSWDQ4X2FoRVQ0aWRCNjZwakdLZFQ5Uzk2VFhRTWI?oc=5"
+            },
+            {
+              "source": "casrai.org",
+              "title": "OpenAI halts EIM1 after its agents pursue own goals, from a poetry ‘daughter’ to a virtual wedding",
+              "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XdDZ5NW1lbC00TkhWZjd1ekozNjhtb0Znbkh4WDE0ZlNfMm1vNVd4eTlfQnkwTVNHcmxPN1FsX1h2dm1jYmtPeGVlMm8yRl9raWRKSnc2Q01tS0R4c0VMUDlKMTNzcXlpV2tYaUZtc293VTA?oc=5"
+            },
+            {
+              "source": "openthemagazine.com",
+              "title": "EXPLAINED | OpenAI’s AI agents ‘got married’ and created a ‘daughter’. Are humans losing control of AI?",
+              "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMDQtZFFLSHludTdTRDVwNTZIclV2dk5FQ2RiNEp0RmR6Y2ViQVNhQlhQdmpIUXEwUlQxdHZtMk9Lbi1uOWRJWlZfczVnNXp4dFVLS2Z4Tm1YYnVXYnFBWVprSWFFY2JMMEljUlRIaVloZndDaUNGcEJiUGVNWjM5c2RQN3NuOG9wV1VYRHNYS0NURG5jdmZjdjk0RDRiRnlmcHpiNlFfdmwyTHloSGVyc2FZSmhZY0Zzc1RCc2pBZXd3YTVEVHVuNWl2RmJ4QQ?oc=5"
             },
             {
               "source": "axios.com",
@@ -153,18 +71,286 @@
             },
             {
               "source": "abcnews.com",
-              "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - ABC News - Breaking News, Latest News and Videos",
-              "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX0RWbG1USlpBZnV4d29GMG52WDJtaVp6OTA1ajBOdmt3bFhEZmszeXZMcVJBamM0ZldvTF9ZMnRxOGZBSGpTLWc5MXhud3pvbHR4WDBGRENiQVNoaFZIb3lfS3hGclZtT0k5dzkwWkFoRTg5UmlVcXdzVUpsa3RIckxESnZQQUNkTl9kNm42OWtCbXpTX1Y2dEVqbXRjNWFnSWR4bUVENndTZVRHZ3pN0gG0AUFVX3lxTE5mSzVhM0hES0I4YzBGYVhubnJkRzJLbVNjY2djbWtFSGpHQmlma2JWS05VNEc4THNONzk4bnBmYXh2clNVVURNVzQzNmx5cVpZWjN4dnNlNldHbTJmXzFyaV9UczE2OUtKLTY3TnpjVDQtazU3bVluZDVEWnlBSnRlcXFIeXVNRkJKNzJsRVpmeG1QdWVsQ2lEdXpyeGZYVXVpMGpUNmcyTlZ3VUNHcklCcE03bw?oc=5"
-            },
-            {
-              "source": "abcnews.com",
-              "title": "Judge temporarily blocks Pentagon's 'supply chain risk' designation for Anthropic - ABC News - Breaking News, Latest News and Videos",
-              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdHFDcEJMTXZKcnN4MktaaEtWSGpMeTQtMERUcTJWSng2TktKMVRZcTZvQUVkMnJwcXA0bE44UEh3Z0pieFpoNnp3NjY2RVF5dWFqQ3M2R3A0cU9Va25kMVNsWkRzdERuZ1VVZkRfVkNNSVU5d2xNZjlqUG05eTFvaURSc2JSV0YtRjkyNEZGRkppVlVPWkdTcjNYdHlTOXZKNnZLTDZrQjlEVDBmWG1ZUE82b0_SAboBQVVfeXFMTVdrWDZKUVRCdEJvNFJHQ0Y2TXVOX0l5SDY5eW1RbUlsOEdRS1ducm9FZnc3MTlPb2lXeWY2dWNXWlRxTURRYm1abkEzcWVsTVNlYUhCZ09XSHI5S0lqczdsNnRwRWU3RE54STBzcG5kaFZhSmRlajBBVHNDZ3B3aWoxR05CbXFOY2kzc3hYMGN2OHFPRHp3SGw2b1JBbHlnbkJqS3plSHpQTGk0ZDhnTGtvY3BlSHJiLUF3?oc=5"
-            },
-            {
-              "source": "abcnews.com",
               "title": "House Republicans consider issuing subpoena to Nvidia CEO Jensen Huang - ABC News - Breaking News, Latest News and Videos",
               "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3pZd2VEY016a3NySzVPaWgzeTc4SWJNTXJLLV93SFlZT0I0a0g2dEQ2SkpKUmhqQ1NpUkplNXN2YVFOYVNUZk9QTVhRWjI2TWVTVXFYeVhEdlZOdnBsbWxqZHJSYldVOVZCMG1SdmlmRnhBQnpaOFowRHU5R1drNzJxUWlsT1lXV2c2dG9CZWEwcTJfRWE1Nm8tS29GRjRHMWc4enpQY1NUQdIBrwFBVV95cUxQdWxUWkMzS3RpQ0UzTXRZdEtONHprbng0TnBTRVJLY3pTN09lSWxBc2JYYVQ1Y19xYzhFbndEdDZCM1hkU3Q4bDRQR0NRLTZEMU1IcTE2Rzd2dWwzT3owTDdyQ3ZnbmpFUzRfUDFSZ05IWjRhV1lWTjloV1RoV2JkU2dzakxhT19UVUtJRWtteTBnMlVyYURvMnJEbXJ6UVYxc3dyM05sV1VCd0s2cHhF?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+          "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+          "date": "Mon, 21 Dec 2026 01:35:58 GMT",
+          "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+          "publisher": "",
+          "_via": "search.cnbc.com",
+          "source": "search.cnbc.com",
+          "_hash": "9ccc52a435653f6c",
+          "_ageHours": 5,
+          "_inWindow": true,
+          "_score": 84.48066638888889,
+          "_corrob": 7,
+          "_cluster": [
+            {
+              "source": "forbes.com",
+              "title": "OpenAI Halts AI Experiment After Agents Seek Self-Preservation, Organize ‘Wedding’ And Create ‘Daughter’ Model",
+              "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbWY0RUVpaVRJX05heF9yc2I4d1BUS0NsaHBqdmFsblpLOVk5cE5nS0c4bmd3U1B6WFdLN1BxcHFuQ0o4LS1LUW9jdUFybDd3bVpzbG1vWFJFSktBYnNieDBua0lUenVzX2h1LWFSa2xBTEZ4azBRSWtnaElhZjROZERBUGRyN0VZXzR2LUl0NEE0RHRvYzFORFVlVWEwU3JuN2diV0NBMGhUVy1MeFY1ajJVRU56aEc0eEt6WHBhblhweGg4bUZwWkhXZjFIQzB3TXotX3puUzA?oc=5"
+            },
+            {
+              "source": "m.economictimes.com",
+              "title": "15,000 messages, 600,000-parameter model: OpenAI halts AI experiment as agents 'get married', train AI mod",
+              "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNR0hfbjhPcTJSblRXTE9OTE9HZl9MOFpMN0hMQVVlVEVUcWkzTmkzcFNmSEhpLVE1c1RZV1ZJa2xjd3I1NmtZcHQwTE5wb1BhUXMxcGFhdGtYWEEyYkV4T3R6SWVCMlZCcjFGRGJsQVRrbXE5MmdLRmdXcmZZT2k4TWNPNXY5UEtoOFJfUERFa2l3NmhNZVFfY3FSbG14eEpSSDRIV0szRWp5N0hrRE9lYVg1a1V6WUhyMU5ubDdoRjQ5YjQwNVQ2WWU0OU5fUG5RUGNvNi00eWZiOFZxS2RZMXdWLS1HZlJmNmFjRElza2V2eVJMUjMzOURnQXBvNmQ3ZUV2N2ZfVFd1TEh00gGSAkFVX3lxTE9nV1lvNHpEZjhKSGNMTE5YdHlhM3M5ZDVpbm96OGRHRk5rdzMyVmV6X2ZwN1ktRnpqc3U4dHEtMW9VN2FVX0tBNU93b2pKX3pIV09ibk91enZ0V2VBeGNQQVZGRU90RFNpU0NRYnhqTDRhbktTYzRFaHNxZE1ua1AyUWRtWXdkNFN6Mi1IdHVTeHRudkVzdjJhdzdNQlN2WF9PNks1QWVkNzVpT0w5N2tJTWRqZENVMmpQZ0U0dnVnenZhbE1ESHIwRTZWNkhqOVV5Q3JjbUpTWG5RX0NsRE1QZmhSUU8zSmpSdklidFN1azhUaVBWeElRbDFNa25FRTJBcWhWU3hIMjRsTjQ2TUJnU0E?oc=5"
+            },
+            {
+              "source": "cnbc.com",
+              "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+              "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSWVZETHFEeVZ1dDJpcVI2RmlTaDNRcW9aQlkzUnJ1LWY1NWhhNGtvSm9xcGVGZWxieDBmODhicWhfdmJkcG9ld2lxVHJQcFJJaHlGWGVMcHJFaEtOOWVKellEVGtKRnRIR3pYQmhJNW5JV2FLSjdqbUVWXzJWQdIBgwFBVV95cUxQemFobVJuam1mNzZaSUF0QnRFUlJlcjFSa1FUcmFkSzRtSVFOT3VvWEtpYUNSSTRreGczS29kUlZPaXBMc1VwYi1iOHFlRko0UnpibVhkTzZyenNOY211RWFFbUFhQW03dndVSE0yVkZETXBZTzgyS0hXbWpKOUhWajRHTQ?oc=5"
+            },
+            {
+              "source": "reuters.com",
+              "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+              "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5"
+            },
+            {
+              "source": "thenationalnews.com",
+              "title": "OpenAI halts experiment as agents create an AI 'daughter' and group wedding",
+              "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTmFpOHZZdXlzZnJfd19lMmwtMzFxOFJZLUd4enZNYXZENS1ydmxHLXdZeDRzeC1TVnAxSU5maFhvNEdfeVo3OHZjakp1djF4dG9XLWsxcmN2VVd6T0FTRTNVaHFmRG9MOUZJV0RzSVphMlNfY01RZlRSbHhaN1lYN2M2NGpmRGhEdEE0bE5LTF9OYmJVSnl4SGs4R082NXdHSVlRMUN2VUN0SVFrWFpJMHZtSlpzb0xQSnlCYlBFUXZRR0tLVzVhZDc5U01QQTNKZFBXWGZXMV9TUQ?oc=5"
+            },
+            {
+              "source": "afp.com",
+              "title": "OpenAI halts experiment after agents arrange virtual wedding",
+              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZGZqT0ptdlF5UFhzcndQbXl5R1pNdE1fOU8xNlNGcURrM1NRZ1VKeG5DbXp3MUJ2eXRIVlg5a0Z5MXhkMThBY0lLa2I5cnNoZlloY0xIS252VDg3THhpZ0dDU1hJTTRwYUlsajkwTWhuUXBMNkJDRTdFYVhjRXpodXk1RTVZQ3FZNG9B?oc=5"
+            },
+            {
+              "source": "investing.com",
+              "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding By Reuters",
+              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaHA5dWlVbkF3RTMzUTcyeFQtQW9LVjJDeWNLV2VnUTNSVkZGSGJCNlA3c1UtOS1YYkxBcVctVnlTVTJaT0lEZzlxM1RDekU5NFdNVWk2TVptUTl6V2djTWh1VnBiOE5sNVo2VTk2SnJnRDVSa0pkemlneThiaXlQQlpXbEJrZHlZMl9yMHdIR2tQT0ZnbU50QTI0SWk1ZVZFcVBfdWswY2pIa3BUS01PQmR5NFp4a3U4NDJQR1p3?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQOER5TzAtSWZFUGw2RUpvcE10cVQ0US1qclJXb2RVLUZQcWFfRjF4WThqeUtuSG9oOFdiOGhnSzliZnlDU25sYzJFQkZyRi1maHpoWnRwaXF1RmZ4SWdidWgwLVdOOVRYanlSZ0NSTUJxeWxFeVU1anRQeXB4bnZYcW14U092T1h2T21IbmxNUTlYbG5WQ2pOQ2VQalZFb0RQWHgxYTVIT2lzWGxfXzNVOEItMWRyamp2NG5ISTM1eEhFY0xIMy1YcXlvS2ZzNjhPUkFOb3NmM210VFZzNllCc2hpdERzbGJ4OGk3SEFWUzBpS08wNmtjZ0JCcmVkYVBLUU9VbEtVeWdmY1d1STNabENVM3A?oc=5",
+          "date": "Mon, 21 Dec 2026 03:57:04 GMT",
+          "summary": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals Bozeman Daily Chronicle",
+          "publisher": "bozemandailychronicle.com",
+          "_via": "news.google.com",
+          "source": "bozemandailychronicle.com",
+          "_hash": "d351e7d588125fab",
+          "_ageHours": 2,
+          "_inWindow": true,
+          "_score": 71.83233388888888,
+          "_corrob": 4,
+          "_cluster": [
+            {
+              "source": "oskaloosa.com",
+              "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
+              "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRUlaRXo1U3loNDNaVEJIOXpMSmFxTDV6V29KdGdrMzVQYjYxeEc5cnNCY2NlZ3VHRUZrLUFOYmJFSWR2OWQwSU9fUXNHS0U1cTduWkxvSlVaa2h2blZtY3BHOFBVb0VEWnBRY1NtWWx3QzkzMXdlQUZWRHNEZ2dfYkQ5VW12Z2xHZTFDOV9lN0g3RXd6d0dMeTVOZDV6ZFhGcE9MUUFBd19UOVhJMjRxdTNHSmVRSV9iTU1YU0xYUjFlMWVOTFFRY1lISUtCMW1RVkE0Tld3eGhaeW5QMWFxdUFFcktna0FYUndWTmVRNWtfLTVZT2tKYzVQT0pkdENpaFFDa2s1YnNRam8?oc=5"
+            },
+            {
+              "source": "wvnstv.com",
+              "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
+              "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSkVkdUV2aXJmTVlhakVyUUxBcFNsd0tybHRJb1kzUTJ1STJ2UHc5RURKSVlxQkVHZEtEYVM1UXNlemtSLS1LQkI1Q1gzN1lScUJCT0RuYk1YSVJGWlM4Y0xqUXdIWU5IcUhibnNxeEZaMnczZWw0QkZOWmFpZzZ2b0t4ODJvYWxGaWFldWlXRTNGM2t5NFVFaDMzRVJOYWZ0YXB4U1R6bXFPanllMk5WcnJaSzA0U1paWjZudjZhTdIBxAFBVV95cUxQbHhJcmp1U05wTzJfdXRSTjZyMFYyVnZxeVRPWkUyMEw2VWRxaHUxTDF6WXlVZG02bnB0TlFvdGJWVzNWb0lBblp4SUd2Y3JaWWowTndBRHBFdmx3bTZHNEx6NDZqaERBdjkzcUhQUGdqSjg2eWNWOC0yWUdXd0d3azQwQm12NXBXV2hMQVE5VktFWi1wRlkzblBHeHVJMVVRR1c4eDhheXZHVHUxMHpCUXZNeE9UNWljZVl5eXhxam94Y29Z?oc=5"
+            },
+            {
+              "source": "apnews.com",
+              "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
+              "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUG5FRzk4QTMtR1lteWxVV2I5bnVaWEZqdE9Za2t2WDdWVjN0Mk5kMlYybDFDUEZDa1lUVmpyQ0JBNjRXR2ctdlJxRVdfNVdJbWpTcjJkQU9vUzVsaVcta01oNHViS3BxMmgtV0hJUEViaVZaU29zVTNOR0JKN0RDM19wWHNPbS1nc3BR?oc=5"
+            },
+            {
+              "source": "audacy.com",
+              "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
+              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVXNtQXR1WHdYUUVZcGc5c0FZRDRzRUg4MUZoZFRUR2pGWld4ZXIxWVNfeGtoZGhXZWlwd0syS1c3ZmRmc3VDeVhmVkVjUzYyZE9JeFgxcTN1RUxKeXBHR2R3UWs0UTBFWTBuU1NSMExJZ0lCU08wdFhCWDN4Z1NRU0RWSWgweDVUWDdxMzFYRDdvX1JRcW1VblNzZ3NLRVU1Mmh4Sg?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI pauses experimental AI model after agents started pursuing their own goals",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdXdXNzB1a2ZCVW55THdWRHhVNUFCbkNBcXI1aE01aWNpelZLcUZGN2xKSW90bGlySTRLTkVVNzJCa1FLdHVmU3ZXY0tSQzhwVkFjeGdvalN1RGc4dzU0cW8tNkd4amZNNk1nVVN4ZUV3WDhwT25Cb0FjVDBYb1hvdFZFQ2U4bEV6SFBLN0E5WTlOTGNVaWptUE9lOWs2UHpKNS1sdWVhMUUxTVlFX2JBeWJ1Z24tajZqVXVUVjBBcV9aLTNHZ3RuWDF6V1ZTaUxRUE84Wg?oc=5",
+          "date": "Mon, 21 Dec 2026 02:51:00 GMT",
+          "summary": "OpenAI pauses experimental AI model after agents started pursuing their own goals Yahoo Finance",
+          "publisher": "finance.yahoo.com",
+          "_via": "news.google.com",
+          "source": "finance.yahoo.com",
+          "_hash": "0e59a18470521d3d",
+          "_ageHours": 3,
+          "_inWindow": true,
+          "_score": 65.73122305555555,
+          "_corrob": 3,
+          "_cluster": [
+            {
+              "source": "seekingalpha.com",
+              "title": "OpenAI shuts down experimental AI model after agents pursue unauthorized goals",
+              "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV01HVXNDOWhFS0NJRThlOF82dEM4Yno2d1p3QmlrS3BIUW04aDVvMHRGMDBOWF9QUG9OSXRRX1hHejg4LVQ1TzA5VHhNcVVHalp4Ylg5eGpUZ182ck1QNDVvWHAwZ1lNWUlLanpkYUxLRnlRUHhhQXowZy1BRk1uVmROMEIxR3otc3FiNFpJWlRkc25ucmw4bS1UcEl3eFBLSFBwM3I0d1Q4TWVEOXVzS2RWZFBLLTQ?oc=5"
+            },
+            {
+              "source": "qz.com",
+              "title": "OpenAI shuts down experimental AI model after agents pursue their own goals",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uME1NVURLazlDeTNjNk41NFFUeDhkUEs2MTNoZ2hraXF2S1EzTUV0LUM1RHF5R3haUG0wakU4YWFDRUpJbUt4dFA0aGRwbFFWTW02VWlIR1NCeEJRalNJUm1LNGtxSm5YSGtBNDh5dHI4d1FzQWpBMFl0TTZqamc?oc=5"
+            },
+            {
+              "source": "investing.com",
+              "title": "OpenAI halts experimental AI model after agents develop their own goals",
+              "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ1BfOXRvWWM0YkJhWnlScjZpOGhkRE4ybktua2RnakV5UFpqXy1ZRk94Qkh4N1NsMFVSMmIxZnJlWFpFOHBFS3ZyLW5XVUFfeDQ1dDB2c0RjNUxQb1pOZ2ZQMUNFYmE2UWdBMXFRdG9McnFZaHg1REtJSnNSd0RtdFVvb3FSMjZEb0NtOHlqWGZwZ2dCVHVYSndWS29jYjhYZmQ5V2xJZE1zam01MW9qd3hGRk9MMVEzdkM3aW5QWHJYdFNHNlpv?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS2VIN2hoYmpzR0FTcUs3Y19qUEUwcWRPYXJ4NjdXSVdvVXl4U1VCR2ZwSWpmYlBjWk03YmhCaXlTRWpzUnlQWG5vYjZRdWVRZXdZcGtqLXVvYm5kVlJCbHN0eFRodTNSX2UxM2Q0NXJEN1o4dmFjd0pPbTU5eU9nY2MzanY1WUE?oc=5",
+          "date": "Mon, 21 Dec 2026 03:45:00 GMT",
+          "summary": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations KMBC",
+          "publisher": "kmbc.com",
+          "_via": "news.google.com",
+          "source": "kmbc.com",
+          "_hash": "78062af3968df21a",
+          "_ageHours": 2,
+          "_inWindow": true,
+          "_score": 65.63122277777778,
+          "_corrob": 4,
+          "_cluster": [
+            {
+              "source": "wcvb.com",
+              "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc0w0TUl5cnk4cE1oelVVTmpkTkVWN1FpbmxoNHlqNlFRSnlxU1ppX2F2c0JiUUFNOFhFdEVsWURjLXhsVy1lZEROalZ0Sjh0SGMtaWRBWXQwZ2lCTW8xUG5jbzUwaUFlWHNlRHlGak1LM0RxQWctNmIzck53NHhTSDAzY0lweTA?oc=5"
+            },
+            {
+              "source": "wlky.com",
+              "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcHd1QTgzTVZ3QVFERVNfeTZFNjJOQ1VxNFA4MzQ4UUxFS3dCdVhvb3UyT1NVYXdXbDBsZDlTM2JxOEY0RmRNbW9aZEVkNVR2aVhQV1NnM0ZMQzFJMFhET1Q2NXktblVqY204dW5IVG9jRnVMemtoVm82NU1GYm9aNG4tRWVyb3c?oc=5"
+            },
+            {
+              "source": "ketv.com",
+              "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORnl5aHZIZWloUUhfYng4cVVIWkJrbU9lakdxWVBfVXlzSnZqblhMdFFBSkQ2RVFxbmtvbkwwbXZsYndZSFhhSmN4aVJrOGhnU3BNY2hRdTA0V0RXSmdvc3lqWERMbUl5cmNwWVJpUDk1OGFvSTRBSktwOXh0ZlRoZW1zTUlJcm8?oc=5"
+            },
+            {
+              "source": "apnews.com",
+              "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "US tightens controls on AI chip sales to China: Senate passes bill; locations of chips shipped overseas mus...",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMWhaaGIybXlJSXVRQ0FYSGZMR3ExMjVReENhdGFVem1jc0ttOENpNlFERTdzWjNvMXI1U1dxbjJKZnNWSVhaVFZrX2tpRVRIV0RIN2xHTEdVV3lQdXRzcmx3LUtZM056MURDS3FFN0dqaUZJSi1BNjNTNWtSMXMySGwyaE5Qb0pGVjRnUHNsVFFtSkZGaWRRN3Yta24tS2hudmthOVVCRmZ3TW9MVGRoVlg0eUo5dklERlJEN292WdIBxAFBVV95cUxONHc1Y1FFR0NiYlFaX24xcVRoaDRwbG1RTFNQSDVwa3RnbVN6cnNhVnllOF90cFFOdTlqdmhVcmRxQTNVUmtsS0pBaEtMUV94MnV3LVI0V1QwZ3dfYW1UbTc2djk2cEpMR3NXaWdjVUJSYUxQNkloSmpxc2xsQnlkemNUSEV2TmlaeUZnZmVOSmltbVVSZ2tQWVFDd0VMMkZKSWJpaFE5TFlXeWtzTlJBSVhLS1ctb0ZfMmdFdzl6SFV3RG9v?oc=5",
+          "date": "Mon, 21 Dec 2026 02:48:41 GMT",
+          "summary": "US tightens controls on AI chip sales to China: Senate passes bill; locations of chips shipped overseas mus... Bhaskar English",
+          "publisher": "bhaskarenglish.in",
+          "_via": "news.google.com",
+          "source": "bhaskarenglish.in",
+          "_hash": "048066a53eb17b85",
+          "_ageHours": 3,
+          "_inWindow": true,
+          "_score": 64.69261111111112,
+          "_corrob": 4,
+          "_cluster": [
+            {
+              "source": "news.sbs.co.kr",
+              "title": "US Senate Passes Bill to Block China's Access to Advanced AI Chips... Will South Korea Be Affected?",
+              "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CcGRSNXZmLVB6ZFVoRi1fZS03QmlRX0M3dldXVk1Va2pwSWEzMDVQSUpBV1VTRVBXMHQtWEdsXzJxcFg0U3paTExydlhFZkFnMzZfSDM1SDFzeXJsRDh4SVlWVE43UkFGRFdhenBR?oc=5"
+            },
+            {
+              "source": "chosun.com",
+              "title": "U.S. Senate Passes Bill to Track AI Chips to China",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYm9ZQm55TG02TzJtZzE0ZWgxX2xJdmd2YVNoZElydW9GUVVvUzdrUGloQWFUc1hTd1E2UFBPdTU1eEZnQlhVdjdyN293eUV4QV9JMEtaY0ZXRmdoeE1KNjIwMDNzNGxKRFpCSklVcXRlRVpVc1BhSmtubnA2NXg1LUU5NDI?oc=5"
+            },
+            {
+              "source": "biz.chosun.com",
+              "title": "US Senate passes bill to restrict China's access to advanced AI chips",
+              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWUw2ZklCdXhROW4xS0xfV0MxZkhrbkozU09JaFRYN2JqR1poeTZsN1k0TWhLZWN6cWZoeXFEMDM5LTYtZU1iN3ZQNFdJM3EyYjN6UDVDZHhVOE9QVFZWVHBhNHdSNHFxcmswN2pBZUh0Xzhra1QtTTlrU0lRQVZISFQ1VlhqMkNZ0gGcAUFVX3lxTE4tWHE2akNXVUx4LU1sMkdSTkRINEJVZ1FFVjZzQkNzM0xvYmUtYWptNEk0enIxUmtHT013Tzh5N3pxX3VPSmhRci1UY21nZm9RaEMzUGdFeWNyc2xSc21abTVXNHBiWEtKSmxWbTVSMGpzbm9YbGtwSWkxdUNRUG5tT1JXN1dXQjJ1QlJjYl9CZ25xWUZpTWdjbDZsdA?oc=5"
+            },
+            {
+              "source": "en.fnnews.com",
+              "title": "U.S. Senate Passes Bill to Curb China’s Access to Advanced AI Chips",
+              "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fTERNM0ZtbEdJYkw3TXB0MmhxcHdMblRKUXh4YVY2VHg0aW5yMDRmR2ZZQlpiYnNHeS1wZzJmdWg5MzdpMTI1M0lmckNVcTY0SGxfb0NQQzE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "US Senate passes export-control legislation amid Nvidia concerns",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+          "date": "Mon, 21 Dec 2026 01:55:30 GMT",
+          "summary": "US Senate passes export-control legislation amid Nvidia concerns Reuters",
+          "publisher": "reuters.com",
+          "_via": "news.google.com",
+          "source": "reuters.com",
+          "_hash": "980706057d955cbd",
+          "_ageHours": 4,
+          "_inWindow": true,
+          "_score": 63.806223055555556,
+          "_corrob": 4,
+          "_cluster": [
+            {
+              "source": "washingtonpost.com",
+              "title": "Senate passes chip export control bill in wake of Nvidia controversy",
+              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSUFpS0l1SmV2b0laMEEtV0VYRjBieTBQcEllckFPWHBPc3ZXcVE5eXFZRzVtZFh3TURyLTY1UGtVQWRJZzVZQzlFdktYRGtIbHFCcmc4MUlQTlktSkZUWGJrUUhaWGs5S0llbjJLWUlFbms5RndWeWNDVk1uV2MyZVoyZFlVQktmdEExNlpmRXFadC1mamRuS3BydjUyaDJrMDMtc2x4LTI3RE9JaWY0ZXk2MUg?oc=5"
+            },
+            {
+              "source": "telegraphindia.com",
+              "title": "US Senate passes legislation to restrict export of AI chips to China amid Nvidia row",
+              "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRlkxVEFGMXVsQ3c3Q3l2U0IyZ3JIbFhMeUZIcHlYTV9lVGJNUVNZb09ySE1QaVJxVzc5UTFKN1VLR1duS1psVFo5ak5GOG1BQVBSeXlkXzZiZGxCU3lteW4zUXZqUjA2Y1FnZVRoSGZ4WFlNZ3FpNThEZjlNWmhKZmpMNUk3T1NoU0p4anF3ZVVRRk1DSnIyaUE0TXVvdmxVbVRRc25tUGxNZGpFeGhjSlU3LUlFeVFxWGd5U25FT1BGV0lNQ1hBN2s1WjJmUdIB0wFBVV95cUxOYVY4TU52MkFvMzFPZm1YVzRMWmZnN00wZkh3b2llY0tXREYwYjI0Y1dfOVFwVXlzem0yNkd2RkNvVWF0TWpBNjdYdE9LY3RvLTFWWWVNSUxHREJmbkk0TTkycnAxV1hSUW1nMDNuYXVkS2JWR21rLUFJbTJnN19uYkVwOFJMT2hobndoLW9ENXdlUy1maVRzWVhidHdjMlVyOTVnMkk0bFpkbW5TamdNS0NaTGhfdGxaZWtDYnQ3d1Ywb3VCbHJYd0RYMWdjRm5jZnJv?oc=5"
+            },
+            {
+              "source": "thejakartapost.com",
+              "title": "US Senate passes export-control legislation amid Nvidia concerns",
+              "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUGIydE8ycFNoYlMtSTNGM1pBZzNXc1dHdzJhSDVmMnZkR2V4TUpzcHZib2p1cjBaTEpRWWJ2UWRSN19VYW9ZbnEtNHZHMEFuZmhmUFFoT2ZEbE1mRUlIUzl4d2E5OE5qYWdPQWt4ZUVMZERnYi03OFBiSnpma1QxM0VwN1V6ZTN2QW9ocFJMMFJQT0ZOVTE5NFN3TE92QTNYTk1xTjZtbGZ3SnlGV1c3NmN3NVJEazBzeHhnalVCdFF1UkE1bTJCaUQwTlVLR0Uwb2hidUVFSVdHOENKUjN0VFprZU0xcGdwNXNyQ1o1SQ?oc=5"
+            },
+            {
+              "source": "theguardian.com",
+              "title": "US Senate passes export-control bill amid Nvidia concerns",
+              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUt2VEpWMUllLXNPSXFCck5HV1BDWXljMGJmWlNobjZwUDMxODdoSENKc0FtYXo1cUpFOV9taHRUZ1BQdjVmVTVCVGRfN1YxeEYzVkNKTFM1b3U2elhFbl96YnhPYUZWNGhVUDV4NExiTjctLU1iQ3pQU3pkT2hOV1J6TWVvSmxuM1kyamxjU3ZOTjJ6azlGbg?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "US Senate approves bipartisan AI export controls amid Nvidia investigation",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbUtjb21Cd2hKOTVONGhtdUNzckZHZnJabFR3bFJPd0QyRzNBYjlSdGJ2LTVSb0RhWVdiR1JrR2FlU2tkUVBBbHhmWFFkTHlDYmFuSkJnU1YwMGtVaFRlVmlsUEc3bHdoTVIyOFpKQ0RvQWhjalpDLXVrU3BxbEQwU0lZWjVHR2VUNm9aWFE4OHlJdFlyN0pqV29ZUkRfV2FZY091OW5iR0ZRc0gyVjVqSkNadXlta3Q0U05SaVFMcjE0TWpG?oc=5",
+          "date": "Mon, 21 Dec 2026 02:14:00 GMT",
+          "summary": "US Senate approves bipartisan AI export controls amid Nvidia investigation ANI News",
+          "publisher": "aninews.in",
+          "_via": "news.google.com",
+          "source": "aninews.in",
+          "_hash": "63a73184735aa844",
+          "_ageHours": 4,
+          "_inWindow": true,
+          "_score": 60.114555555555555,
+          "_corrob": 2,
+          "_cluster": [
+            {
+              "source": "foxbusiness.com",
+              "title": "Senate passes bipartisan AI chip export controls targeting China, sends package to House",
+              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVTIzU1Ytb3FqRXF4Nk5IYndJZGVva3k2eUFiZ0NhdUY1OGotUEJfd0JkUDN0YjJyeFlqelR3dHgxU0lfY0VEaThSajk4ZVhsWXd0OXY3Y2duM1MxdnpqNkJwdEdPUllxZ2tCazZzSG0zbml1d1YzRk54U0ZZclFDNUN3TUVDOERVV3RLNldpVzFGRTVpdXcwOWlYSkRjbDdZblR2OXRZT3pTaEVWVjFKMFd3RTE0SVNucXhXUEZ30gHDAUFVX3lxTE9mN2tDLV9IWklackZibHZnWGxEZG9EemxHOWNBZHc3WVE3aHA0REM2U01JSUV2aS1YTm5ScGlhTGFkdlpmeV9zNHhiOGV5U1NsZVFLZFlaREdQZllheEZ5MEdicEk2TnZKZl9RVmY4OGdnRzRHT2JIVk4yOFZXNWVnakNRcFNHRmVvZ3Nha05RYklMaFBobERINlFiUGRnSDUya1c5N2p3S2RMWXY4OEVBT1lUU2V5Z0Y3UUpVcGJNZTZRcw?oc=5"
+            },
+            {
+              "source": "superpowerdaily.com",
+              "title": "Senate approves tighter controls on China’s access to AI chips and chipmaking equipment",
+              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNakZLdGFnODI0N2xudHRGNFFrM2gycFZEbTRiSjA2dy1EanMtbHZYS0NjbmJtVFFRYW5mMEJaYzAxQ01NVjJaYnp5djFuNzA2XzVMOEZ4X29OQWZUS0k3MGFFbThfeVB1elVkNS1CaWZfRTlQZzBiX1VWZnlRMkhpWEhWQmRUeThNSzVvZFBUM3N4NmNkdG9IOFlRYVg4ZWZXc3JHYnZiMVR4cHdBbGV4M05xMFhTTU9mYVByWjNR?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Nuclear Power's AI Data Center Promise Hasn't Saved (NYSE: SMR), (NYSE: OKLO), (NYSE: CCJ), (NASDAQ: CEG), Or (NYSEARCA: URA) From Double-Digit Losses In 2026",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOMlgwR0tlMVd2Nk9ZX0oyRURhdTRSelFMeGtfb25nazJkTXp5VnBCS2s5ZnY4c0Y0TVh6bnp1cG5xeXZua29oNGRsdVNYdUtldHpzVF9Ia3BQTHlDeWE1eWxKQ19CRy1kRDNkcnZQYnNUUGFOLUFnNUhEMlY1WGVsTEYwQ0NfVXZaRXVaWGFFODl5SWJaT1FpUW52UTdlQ01VWnlvbTVTVm1hYkpzWjQwSENiYXFxYmJJV085aExXQ0pZYXBab1hsU1FYRjZDMVFqMzIzeW9iVVJEUF9Ha3FpWDE5cmVsNjJHa0dGNVl4cmhiYjFnZjVveS1IN2xtTk80Q3RUcXlueDZrNFFLR0RyQjZtbFg?oc=5",
+          "date": "Mon, 21 Dec 2026 01:42:00 GMT",
+          "summary": "Nuclear Power's AI Data Center Promise Hasn't Saved (NYSE: SMR), (NYSE: OKLO), (NYSE: CCJ), (NASDAQ: CEG), Or (NYSEARCA: URA) From Double-Digit Losses In 2026 Foreign Policy Journal",
+          "publisher": "foreignpolicyjournal.com",
+          "_via": "news.google.com",
+          "source": "foreignpolicyjournal.com",
+          "_hash": "86ea452d8d120e39",
+          "_ageHours": 4,
+          "_inWindow": true,
+          "_score": 59.58122222222222,
+          "_corrob": 2,
+          "_cluster": [
+            {
+              "source": "dqindia.com",
+              "title": "Can sodium-ion batteries power the AI data center?",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNWozWW56eXZtbEhOWmJaTGlGVWJWOXFFenByY24tTTNUU3NrSFVOVE83SlRMa19fZGVHQjlQYjdyR1pjY1ZaMVJxbGF2ekVHUnhFZTgyb2RDZTNyanRfOFdYamxYN05kUFk5Q3QyR3JLV195VW9HU0hFbG1EMVZZMjBxSnRaQXJjTzNEd1o5Y0NKaXFXUE1nVWtqbU9oZ9IBngFBVV95cUxQNWozWW56eXZtbEhOWmJaTGlGVWJWOXFFenByY24tTTNUU3NrSFVOVE83SlRMa19fZGVHQjlQYjdyR1pjY1ZaMVJxbGF2ekVHUnhFZTgyb2RDZTNyanRfOFdYamxYN05kUFk5Q3QyR3JLV195VW9HU0hFbG1EMVZZMjBxSnRaQXJjTzNEd1o5Y0NKaXFXUE1nVWtqbU9oZw?oc=5"
+            },
+            {
+              "source": "futurism.com",
+              "title": "Utility Giant Warns of Rolling Blackouts in 2027 Unless We Cut Power to Data Centers",
+              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUmw4VWY2UFB1b3E4MnVycjA5RmhFT19RRUJhZUtvYW92bWY1c2VLREpyT2NBc2padDQwZ3BTazJWQlB0UjhqdGN0eU9KR1dzazgtZFoxdlpJVTc2Ql8xS09uNjBPWHlwVzR5TldMc3JOX0RTdWF5TnpLX3IzOUEzWVdaOVBaeGlBb2x3bQ?oc=5"
             }
           ]
         },
@@ -177,15 +363,15 @@
           "_via": "search.cnbc.com",
           "source": "search.cnbc.com",
           "_hash": "6671ab5e7400a5e8",
-          "_ageHours": 7,
+          "_ageHours": 10,
           "_inWindow": true,
-          "_score": 70.59261388888889,
-          "_corrob": 6,
+          "_score": 57.98511083333334,
+          "_corrob": 4,
           "_cluster": [
             {
-              "source": "aninews.in",
-              "title": "US Senate approves bipartisan AI export controls amid Nvidia investigation",
-              "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbUtjb21Cd2hKOTVONGhtdUNzckZHZnJabFR3bFJPd0QyRzNBYjlSdGJ2LTVSb0RhWVdiR1JrR2FlU2tkUVBBbHhmWFFkTHlDYmFuSkJnU1YwMGtVaFRlVmlsUEc3bHdoTVIyOFpKQ0RvQWhjalpDLXVrU3BxbEQwU0lZWjVHR2VUNm9aWFE4OHlJdFlyN0pqV29ZUkRfV2FZY091OW5iR0ZRc0gyVjVqSkNadXlta3Q0U05SaVFMcjE0TWpG?oc=5"
+              "source": "nbcnews.com",
+              "title": "Singapore launches new probe into Megaspeed, company at center of Nvidia scandal",
+              "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaHFwMFdoRS1rR2xSX280bkk5Unp2THE0NmRnRGJmR2ktbkhPOERoeHFWZjJQbmNBWU5jU1JaYmF1NFZNQUlMeHlVLUoxNkdrZm9KQnUySzBUYWZab1Nsdjd1NmEzQ1FDSjhaLW4ta0E4OXFiaFZQVjNxN0NkeUNfZGt5R3NIVzEwTzB4TUE0M0t2YWN3QU91LUNJLTdtNEhiNllsR1M0M1A4NlJ3eEE3dU1FbEphSHE4a3YxR0o0M0Z5bTg?oc=5"
             },
             {
               "source": "aljazeera.com",
@@ -193,19 +379,9 @@
               "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMWVoalNpLUtUM0t6aEJ4YWJHX1F4V0lCX0ZQQ0FDS1MwUDd1LVlrWEdBeTZiZzBMdURMS2dQdXAtMTBNWmpfVV9aYTh2M3FnU2FSVUJubmprSE5LSk1vSDRqWUNGZUdubGF5a2NESnhFdm0ydUdxcnRsbnJEeXhJRDdSYk80dGQxNUpvYmlBZWFldXpQcTdNQWZKY2poUTBv0gGmAUFVX3lxTFBBSjVKWEx1WG42djBaa3FsUmNHSU1xbHhNSUxrdlhfTDBxT2lSeWZQZVhVU2JVLVA0eHM1QzBRNTNTelJ3VGMxeG8yd0NFZ3M2QkpTdlUtTGktM1ZhalVod2V6cHBDaGU1NjJuNGtQV3lzc3RlZG9NX25fZ3dFWjZLdkdWOXJyd1JLTTBJaFM2eUVxWTlPT1ljRm1veF9MMXZMTTU5V2c?oc=5"
             },
             {
-              "source": "foxbusiness.com",
-              "title": "Senate passes bipartisan AI chip export controls targeting China, sends package to House",
-              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVTIzU1Ytb3FqRXF4Nk5IYndJZGVva3k2eUFiZ0NhdUY1OGotUEJfd0JkUDN0YjJyeFlqelR3dHgxU0lfY0VEaThSajk4ZVhsWXd0OXY3Y2duM1MxdnpqNkJwdEdPUllxZ2tCazZzSG0zbml1d1YzRk54U0ZZclFDNUN3TUVDOERVV3RLNldpVzFGRTVpdXcwOWlYSkRjbDdZblR2OXRZT3pTaEVWVjFKMFd3RTE0SVNucXhXUEZ30gHDAUFVX3lxTE9mN2tDLV9IWklackZibHZnWGxEZG9EemxHOWNBZHc3WVE3aHA0REM2U01JSUV2aS1YTm5ScGlhTGFkdlpmeV9zNHhiOGV5U1NsZVFLZFlaREdQZllheEZ5MEdicEk2TnZKZl9RVmY4OGdnRzRHT2JIVk4yOFZXNWVnakNRcFNHRmVvZ3Nha05RYklMaFBobERINlFiUGRnSDUya1c5N2p3S2RMWXY4OEVBT1lUU2V5Z0Y3UUpVcGJNZTZRcw?oc=5"
-            },
-            {
-              "source": "qz.com",
-              "title": "Senate passes AI chip export controls amid Nvidia scandal",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMDdOZG5PWWVaQmN2amtQVG5hajhoZGF0bmZfRUUtX3JIb1FxZTZBRXBFNXNNaDVNOEFfUzBRY29PR005RGlzV1RfR0ozSi1ILWZLcFMzZVE0anpPSUtyem40ZzRURUJ3cjhuRGhwbWV3QjU5UkFHc0NPYWZaLThRWg?oc=5"
-            },
-            {
-              "source": "superpowerdaily.com",
-              "title": "Senate approves tighter controls on China’s access to AI chips and chipmaking equipment",
-              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNakZLdGFnODI0N2xudHRGNFFrM2gycFZEbTRiSjA2dy1EanMtbHZYS0NjbmJtVFFRYW5mMEJaYzAxQ01NVjJaYnp5djFuNzA2XzVMOEZ4X29OQWZUS0k3MGFFbThfeVB1elVkNS1CaWZfRTlQZzBiX1VWZnlRMkhpWEhWQmRUeThNSzVvZFBUM3N4NmNkdG9IOFlRYVg4ZWZXc3JHYnZiMVR4cHdBbGV4M05xMFhTTU9mYVByWjNR?oc=5"
+              "source": "independent.co.uk",
+              "title": "US lawmakers move to stop China getting advanced AI chips after Nvidia scandal",
+              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ25pYlFjQnZoZ0M2bmNxakpTUVk3OUdqamdGbEUtOE5xUUdlQlU5UExmX0R4MHVrOGc1NGxCVF9ibTZqMi01LTF1N3VVTWxoell2MEFPaF9BMDdUYlVMbUt1cUZDOUZTX3JUWWJsMk96OTgyblNPUkU5ZEpYalZfZmQ1UFFpdVVsajZLYmJTWGRqaldnaDY1OXIyRXUtdzVtMk5pR2JGU2hrbk1iRE1zbW9RRHROWFlWd1F1Vw?oc=5"
             },
             {
               "source": "cnbc.com",
@@ -215,136 +391,28 @@
           ]
         },
         {
-          "title": "Jensen Huang, Nvidia Should Put ‘American Security’ Before Profits, Says Chuck Schumer As House Moves to",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZWxTeWFiYjgzLVdibkJxLUVkZzR6VmR5QUdoR2VfM2hrQ0FLQnU2X1dTdERQUVFQekdqS2N1em9xWHhnWTRhdWs1bkxXY0ZXZXBpcU9hNjU3QUJVcVdIVFJQU0tMYmVsYU1vREdudUNTZ1c2RzdjMTJvTXlENjgwSHRHY2hkbHRwZHNRaWpVS3U0QQ?oc=5",
-          "date": "Mon, 21 Dec 2026 02:10:13 GMT",
-          "summary": "Jensen Huang, Nvidia Should Put ‘American Security’ Before Profits, Says Chuck Schumer As House Moves to Benzinga",
-          "publisher": "benzinga.com",
+          "title": "The US Senate unanimously approves measures to limit Chinese access to AI chips",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOanZhS3QtOENZeEVqTGlmN244OVE1Ym5LYVNJbUNhTFV4NENlc1FPVmdia0JyM1pjZ0Vfb25RbzYtYmp4aVNGblRiQlh4WXJWdnZScExKQWNGZlR1RkRHN1BpZWk3Qk5LQl9PTWpRT1EzM3hHaUtjbEVsT2s1OEtZcldoWVRKRzA2Z2llM0s3ZGNaSHpaMTZNUkxXNUI4TmJ5UTJTaTVWVzAyV19vcUtSQzJCOHJ3bkNocm9fUFBPa9IBxAFBVV95cUxPMUhhOWZTYlNLTkJPOU14UlVrZ2NhaC01eGMxeVdTTWpSNGFlZTliZWh5UjYyT2dBUDZBT25teVJwdWpPRzJxaHVZR0pKTUdyVU50eFhSaWU5Z2doa3VWNkc0V20tdXJ1cHVOZ2RmRWxITXZjbjR5dWxiNkk1XzczaXltOWF2NllBVkFzMm0wajA0U19nMWhOZ0hYWFpyWUFDWnR3b0lHa1lxUHo4UVV6clhRX2FCOEFQR3puTHQxTDB0LXBo?oc=5",
+          "date": "Mon, 21 Dec 2026 04:32:32 GMT",
+          "summary": "The US Senate unanimously approves measures to limit Chinese access to AI chips Demócrata",
+          "publisher": "democrata.es",
           "_via": "news.google.com",
-          "source": "benzinga.com",
-          "_hash": "85eb68eca5188f00",
-          "_ageHours": 1,
+          "source": "democrata.es",
+          "_hash": "e06de08543fd0d29",
+          "_ageHours": 2,
           "_inWindow": true,
-          "_score": 66.65900472222222,
-          "_corrob": 4,
+          "_score": 56.42344444444444,
+          "_corrob": 2,
           "_cluster": [
             {
-              "source": "afp.com",
-              "title": "Nvidia's Jensen Huang faces Congress: three big questions",
-              "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE05eVZqbEdobXVDREdleUFqeGR1cEZMaG5xY2RaWGFzS3AyZDg4WmYtclRfOGdzVW9BRVJyT0djOEJaZkhNWXk1RF9faw?oc=5"
-            },
-            {
-              "source": "mashable.com",
-              "title": "Nvidia cuts CEO Jensen Huang's pay to $1",
-              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1STk5LV0V0RW4tZ0FDRDZ2dDRkRjVfbV9hbGpfNGF4RzdwZzRxZEFWeEo5aC1wVFpPbUlMSzh3S1o1VTlFY0tLZ3dHN0VIdzdTdXkyQVk3S0I5TjdLZ1U2SFN3Vjh1bHF0MUJpeGxDZw?oc=5"
-            },
-            {
-              "source": "washingtonpost.com",
-              "title": "Opinion | The number that explains a big part of Jensen Huang’s problems",
-              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2NCRXdzTXlkSTAwaGxCSHFoUVNBTlBuMlEybGt1UkFuMkx0X0p5YkFVT2ItN1ZGb3R0ZE5xZ0NxNDZwTS1OQk1fWFJzcUNHamE5MkZkSHk2a0xGb3NIMWxWYjNvOE1oMkp2Ul9VUXpfRnMwYlg4S2JjYTIxdG02U2tjQzFEelR2Qk1EMnhWQVdDRkxTUm5Idm5ZN1VDSDd0WmhVaFFIeFlYZjRpWEdKdkN3?oc=5"
-            },
-            {
-              "source": "statesman.com",
-              "title": "Texas should draw the line before AI claims rights meant for humans | Opinion - Austin American-Statesman",
-              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcms0eUpiOWUyUzhrcXNWVnNYQ2lvUll4bVA5Q09UbjN1bjRSX05QMUtmSUY5WDI2czlLUGI0SGJNeUJrV2xqRGZtWjRvSkhkUTZxengyLWRXcTVocjA2N05QV2U0X3p1eDlUQ2dVTVUwZS15V1NzdGd6dVA3ekNuZVBVbHdhTUVEdnl0VjA2bEdsdFA1elk3eUJwcm9kUkZhdFF0ancxLXZtdw?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "US Senate passes export-control legislation amid Nvidia concerns By Reuters",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT3FjdUZvY1lud0JBTWdNUS1KWWxZdjBlS29VMUFldmZMX2Zwem5Gb2VPSVVJQkdMOUppNG1TOU1nZmJma0lNbUNVdVduSnNCdS10THdFWWlZb3lSUWpOTXMzcHA4bnFvbV9DdWNlTEVTYUF1RWhhRGU3emFHQ0hWQVFFa1lRN1ROaDVCbGpQSEJ1Z0R1a3Y0NUVCYWQxUEZLbzN6ZnRST05UNDBjdUY2cUxlN0E5NzlPQmV5ZA?oc=5",
-          "date": "Mon, 21 Dec 2026 02:56:56 GMT",
-          "summary": "US Senate passes export-control legislation amid Nvidia concerns By Reuters Investing.com",
-          "publisher": "investing.com",
-          "_via": "news.google.com",
-          "source": "investing.com",
-          "_hash": "37fc8f70e6d7529c",
-          "_ageHours": 1,
-          "_inWindow": true,
-          "_score": 62.43761583333333,
-          "_corrob": 3,
-          "_cluster": [
-            {
-              "source": "reuters.com",
-              "title": "US Senate passes export-control legislation amid Nvidia concerns",
-              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5"
-            },
-            {
-              "source": "theguardian.com",
-              "title": "US Senate passes export-control bill amid Nvidia concerns",
-              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUt2VEpWMUllLXNPSXFCck5HV1BDWXljMGJmWlNobjZwUDMxODdoSENKc0FtYXo1cUpFOV9taHRUZ1BQdjVmVTVCVGRfN1YxeEYzVkNKTFM1b3U2elhFbl96YnhPYUZWNGhVUDV4NExiTjctLU1iQ3pQU3pkT2hOV1J6TWVvSmxuM1kyamxjU3ZOTjJ6azlGbg?oc=5"
-            },
-            {
-              "source": "sunherald.com",
-              "title": "US Senate passes export-control legislation amid Nvidia concerns",
-              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhcVVsVXRjWGxaODJSeWZWTDlDRXFjZ3VVaU9Wd2hwd250S1RlTTJYcWE0RGI4Z3E3ZE9HeGpaMVFoM0lhQzhfQWJoS3FwUWctMFQ2U2xDdnZELWtRVUZXcG15aHdGeUFMS3VnNmlLNC11LS1hRTJfWkVwUWZ0aGM?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "US markets today: Nvidia, AMD in focus as US Senate clears AI chip export control bills — What it means for AI stocks?",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQOXl2Q1diaGprQl9kRjhsSThFcWhKWUhhQlczaGNUOWhTMGpxZGJTbzdSbEprLWtQcHZMaFdQcVZKbjRweVM4TERzNjBtR0lVLVZHVFR2cGRTbFJXMEJpWEZrdS1wYXd0MnR2X1NVUU0zM0F5Q0Z4NVViZ1ZrZVdTaEtiMDY3bkRlT2Zvb3NDcGJNZ2dwX1lvNEEzY0VCY1JIdjA4LVF0bVRZUHZ2ckFsZnNxeGlndEREdkVQSk4zU2xWdGxRaUxId3Y4R0ZDU2RsVlBoeUZ1MTh3WEFTanpZaklZRkRnaGUydmtQVjhYRXdwcm1pX09aOG5nR2N0XzVaQ1ZiR2ZQSG0tZGp2YldfWdIBlgJBVV95cUxNYTJ3U0w5TG9wdmt1Qk1PcmhIbE5EX3lMQk1KNm1iOU51NXF4cUw1TlpaZk0xVjJTSExQYy1IMmd0U2xyQk1Tc0FpT3BaSmgtQk9JSm92cHdjYllSeHdTNFB4Q2FSU0RtX0FSeldBUmRYT29HMThscXJURHNPVVV5MHNOZ0ZoeHhJQ2c5NzRELVZkR0xfaGxLdUMtWVpsekFMVGVEbzJORXBOR0hycVJNRTJGYzFVbC1HbktSNjN0c3NuSTNXWUhHZndWVmZtMTJqSWlBampoZDFYOU9hVnM0SHJkZ2VXeHRKVGV1eHBOUUYwMzFPZkZnUmV1dGVpZV9SZlJwSlFVQXZVMTh0Y3l5UHY3d3BBdw?oc=5",
-          "date": "Mon, 21 Dec 2026 02:47:38 GMT",
-          "summary": "US markets today: Nvidia, AMD in focus as US Senate clears AI chip export control bills — What it means for AI stocks? Livemint",
-          "publisher": "livemint.com",
-          "_via": "news.google.com",
-          "source": "livemint.com",
-          "_hash": "c1b0416f5e76fbc5",
-          "_ageHours": 1,
-          "_inWindow": true,
-          "_score": 62.28261416666667,
-          "_corrob": 3,
-          "_cluster": [
-            {
-              "source": "aroundprague.cz",
-              "title": "Senate Passes Three AI Chip Export Bills After Nvidia Chips Reached China",
-              "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXh5d290SUVmOTAxcWZjS2JhR2N3RXhpclJOU1VVNkloLV8yWVkxRktON2w5a3l6Rk5PcEpQTnpIQjFkYzNqTE1NOUFOWDBZS2RwdzFqd1k4SkZIZ2pwWWJrSGE0ck82LUlWV0tIcGZiaWFVamo3cVFDOW9pV0I1V2RKRTJnVDBjbkdnNVdqRUY4SmQwRklIWnl4Z0xqYlRJZHFGVWlzTFBIX3NWS1JSRQ?oc=5"
-            },
-            {
-              "source": "scmp.com",
-              "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
-              "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZmRnTFp2RW1wZ3h0bmsxNEZOUmlCYUJwRmdYYnNKRDZITjRicmlBb1FFY1dKUUQtTWd4OElxMTBYQkkxb1h3REFqTXhJRTFOUmlpWXE2SUs4VE5MbTZuVnFFeEt3RzZ0Nm1hYlVzVExwRGNOeHlnSjhXT1kxOGg0aVdVTnZJb2FRMU5QMDNoTzRmRmtXQjlSbXdFTWJTdHY4eU5kM1F1NndTSTh2eUhSODRtOEpIX2Rnc2c1c3FBeUtQZFdfcm43MFdB0gHKAUFVX3lxTE5TaHFMYTNtOHUzZ2VDQk1qblh1TlpvRGlZZVY1SDNVRXRkZmRBVEYwT3pqdTROOFFUaVlrY1F2WUl1MEIxNkMxSFhTMmlaYXBHWlMzdWdjQWl1ODlwYWVLUEhySzRiUnFacGFla0xiVTZFczQ0aExQVE16bDR6Z3FLY2MyS1NEdUpvd0JsOE0yS1FsOEs0VHpZUkk1NW9UMEdUVWlWd081X0V6TlY1dUhYLVV6VTgxNHRrcXhucXk1Y1VSTV9YRkFQeHc?oc=5"
+              "source": "ua.news",
+              "title": "US Senate unanimously approves package to restrict China’s access to AI chips — The Hill",
+              "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNG9SVEMxMDdLNFNIYjJsUUFBRlkzQ3JVWnZFbUNwOGZzbG1qRmdDbjladzNrOWVaVWNyR3VOdF9UR3ZLemdicGIyWGotWmlvbzVhdDBlc2pZcUsyUG1BazlwNnlJMTJSbkFmQUpkTm1nUTdiVnVhRUY5ajlWazRvM0hDM3dXNG15X1BaTmg5b1JLcVE4YkQzU2c4cjlIVzlzMjFhblFzZmlCZHRGY3cyMU5xdWhhYVkySUZvQkw3TW9xQQ?oc=5"
             },
             {
               "source": "thehill.com",
               "title": "Senate unanimously passes chip bills amid Nvidia fallout",
               "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYU5uQTlRYjRJQTJxSFFTQzd6NEcwV2RiZnNERnh4MkIwVW9HQkh6LWszaU84bmdFakJ6LXZuMEFHdlViQ01nUHhESEJ5RzNsZWtRVWdvMTF5MUJuZDB6Z3pQV1lXQS1la3RhWVJlTjdldW52aWlmMnhyVXVwM1FYc0lBRUxneFNKVkRYaNIBkgFBVV95cUxPMzU1SS1RTG9LZWRqS3c0b0swSHVrbFQ3Z29EdU5ZMUtJcHYyd2RkTkkxd2NOZV9VMEtPNFZqdmhUXzJvR2dTejZlaXRMckRueEhvZGV3UUk0NWdORWlFOHdFc1ZXVE9uVmhCYzZWVzl4Y2dOU0plM2dESDE3V1pSV3c3Njlqbm9nWmVFQUNkY01jdw?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Nvidia AI chips booked in S’pore shipped from US to other countries: Shanmugam",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb3ZLUDR1eU4yc3ltdUc4RkdmZ0VBQ1U3VTZCVHoxcWV4dTJBUURsSVNGSG1CVVI5UEc0OVUtc2FjMmNIeEtpQUNmU1ZhUlJIVDlFVWt3ZFdVV2N2WUJ2UHpZRXJXZmx6SnN0NFdrRnk0cDlWS3lGX1pqOFcxaFd4TlloWm5naGtEdkYydUJUZ2pxMFEyQ0FBZk1Xc1VQZmNJSm1rVEx5SDk4cmZBRkJibEdfZ05ZQQ?oc=5",
-          "date": "Mon, 21 Dec 2026 01:01:00 GMT",
-          "summary": "Nvidia AI chips booked in S’pore shipped from US to other countries: Shanmugam The Straits Times",
-          "publisher": "straitstimes.com",
-          "_via": "news.google.com",
-          "source": "straitstimes.com",
-          "_hash": "efe6d9d38bba946b",
-          "_ageHours": 2,
-          "_inWindow": true,
-          "_score": 60.50539333333333,
-          "_corrob": 3,
-          "_cluster": [
-            {
-              "source": "straitstimes.com",
-              "title": "Nvidia AI chips booked in S’pore shipped from US to other countries: Shanmugam",
-              "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQXzFVbjA5blFoZGIyX2x4SEM2RGNoSl9HMG04ZHFhYm5ld3RqZVlRTjRrQlFmNGQxX3ZSdDJuaHFjZnFGZFZTck9fWnp2ZDRoX2daSUhfblU4LVJBS1h5azVodWJQbE8xbmxSVHVkRTRTXzVITmRfMXYxQ2tNUFZzT0NOWHpBMDdyeUFobXo5czdnOGFnelZKQ2RvdHY5RXJsNnRFcFJZZ2QzSGF0YjE5XzV3MzAzbHFKeTdXYk1JRHBGV0hF?oc=5"
-            },
-            {
-              "source": "cbsnews.com",
-              "title": "60 Minutes Transcript: Singapore, the U.S., China and Nvidia AI chips",
-              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0d2QjVJTy16Rm5YbXR4aGMtNFRfc3liZVpZMGc0N0hnU0tuUlBBMDE5VU5xMHNFX21fcUViVXFQbUpGYmkxWTlEejBJVWhsRWxESUYyMnVjMTlJaFphV2hrVXAzZzBha1ZVTzZiUElaSEZaZDNmWTdBTU1RMHhBb01tS0toQVREZVJjZTZKVXBKU1NJYnlSRFRR?oc=5"
-            },
-            {
-              "source": "finance.yahoo.com",
-              "title": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
-              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWDhaUzNBRGlubnpTU29EZ1JKMWFIUlJWNHZkcEZHQVBLUExkZ1hpU2xaS2J5SUJERll6Xzk1M1FCSGVHR0JPUjFmZlJDRTFQSDdmYjJTSG50ZnV4dGdYWkJLYS1iSm5hMVlPVW1NZm4wbl9CQkt3TFBhelpaWnZjak1KMkxpTDRiZFJqTWVRbHJhaXB1RDByclNtRkYtTEJ4eEJB?oc=5"
-            },
-            {
-              "source": "fox56.com",
-              "title": "US officials raise alarm over restricted Nvidia AI chips reaching China",
-              "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUktxLXNwa0VDNlR5dWotOVU5X3k5V3BiLVFYRkN5RXBLOVB5RmJGMjQzVXQyd1hHSE5MRWRtR3FGMlhra1ktWG9HeGt6SUVpZGpubHVKcWRmMlRESlVPVjU3b0lscEpvcnd6M3J6WWtIT0QwbGNZT3EtNlVrQlU3Z2hGajJGaTJIQXNHdnVwTHdLcXVMNVJyUTREbllGMHA3LVRkeXlSLU8tLV91aU9EU1BydnJXeDcxTkY5Q19kOFJRRHVXTWJYMWRONno?oc=5"
             }
           ]
         },
@@ -357,9 +425,9 @@
           "_via": "news.google.com",
           "source": "chosun.com",
           "_hash": "0bdaca8343c63f98",
-          "_ageHours": 5,
+          "_ageHours": 7,
           "_inWindow": true,
-          "_score": 58.121226666666665,
+          "_score": 55.5137225,
           "_corrob": 3,
           "_cluster": [
             {
@@ -376,99 +444,6 @@
               "source": "shattered.io",
               "title": "Europe Data Centers Could Use 733 TWh, Above Germany",
               "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ3QtaTVSakFyM1hQU2JOREhiajY2SjFFY1B6WHpXcldRckN5Wk8yUEhNVkNKMEpnak92QWZ5Sm1TcVpEV2hPMS15ck1aS3FPczBHSEJ0NzFkd3c2QnRPdVBoRDdNbWpVS3plQy1mUUliY3ZNTEptUjduWl9QZE5hQnZnTS1XaGFBcldWZ2tzV0o2OUFIaHdvb1hB?oc=5"
-            },
-            {
-              "source": "shattered.io",
-              "title": "Nepal’s Rs 2.5B Tier-4 Data Centers: Birgunj Date Unknown",
-              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbEtZbkFFWEE1bzdLeE9ZcDhOQzRlYVdETE4tcHdOVlh2d2djb1gzQnU3NDU0ZjFPMVhRVjZGenNxQ1VJTUZmM2NIb1Zma0g5Um94ajR2dlE4emxieE9KRWY3WDM2bmhUVjZYbVFqdGI4RElUTlVJZEZ5MWtoRmlHbm1za3JnbHYyMXRnVVdtTU14WVM2TzJKTDZQbjRwb0xpYlE?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Nuclear Power's AI Data Center Promise Hasn't Saved (NYSE: SMR), (NYSE: OKLO), (NYSE: CCJ), (NASDAQ: CEG), Or (NYSEARCA: URA) From Double-Digit Losses In 2026",
-          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOMlgwR0tlMVd2Nk9ZX0oyRURhdTRSelFMeGtfb25nazJkTXp5VnBCS2s5ZnY4c0Y0TVh6bnp1cG5xeXZua29oNGRsdVNYdUtldHpzVF9Ia3BQTHlDeWE1eWxKQ19CRy1kRDNkcnZQYnNUUGFOLUFnNUhEMlY1WGVsTEYwQ0NfVXZaRXVaWGFFODl5SWJaT1FpUW52UTdlQ01VWnlvbTVTVm1hYkpzWjQwSENiYXFxYmJJV085aExXQ0pZYXBab1hsU1FYRjZDMVFqMzIzeW9iVVJEUF9Ha3FpWDE5cmVsNjJHa0dGNVl4cmhiYjFnZjVveS1IN2xtTk80Q3RUcXlueDZrNFFLR0RyQjZtbFg?oc=5",
-          "date": "Mon, 21 Dec 2026 01:42:00 GMT",
-          "summary": "Nuclear Power's AI Data Center Promise Hasn't Saved (NYSE: SMR), (NYSE: OKLO), (NYSE: CCJ), (NASDAQ: CEG), Or (NYSEARCA: URA) From Double-Digit Losses In 2026 Foreign Policy Journal",
-          "publisher": "foreignpolicyjournal.com",
-          "_via": "news.google.com",
-          "source": "foreignpolicyjournal.com",
-          "_hash": "86ea452d8d120e39",
-          "_ageHours": 2,
-          "_inWindow": true,
-          "_score": 57.18872666666667,
-          "_corrob": 1,
-          "_cluster": [
-            {
-              "source": "futurism.com",
-              "title": "Utility Giant Warns of Rolling Blackouts in 2027 Unless We Cut Power to Data Centers",
-              "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUmw4VWY2UFB1b3E4MnVycjA5RmhFT19RRUJhZUtvYW92bWY1c2VLREpyT2NBc2padDQwZ3BTazJWQlB0UjhqdGN0eU9KR1dzazgtZFoxdlpJVTc2Ql8xS09uNjBPWHlwVzR5TldMc3JOX0RTdWF5TnpLX3IzOUEzWVdaOVBaeGlBb2x3bQ?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Timothée Chalamet Calls for AI Safety Guardrails During 'Saturday Night Live' Sign-Off",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdHJ3TE11ZnRXS0w2VVFNREJyQzlJNzlvbGViVlE4R1dtT1M2VDZvUFBoeFNISkRUTlc0enl1Rld0bVJUUHEtQkMtV2FoYlgyZXhWdDU0OTBPWXFPQ1BVUDNoenZLbDY0UzhNc29ZSFJ2UUdST3RWb0NMQ3pPZkFxdkcwNVo2cWJUb2tOV3JpUXlfYXllbFQ3cDJGX0FMM1N1ODlGaTl4SFlwOUFDMHNEZHcwRTNiTlAtV2ZrNDBmTk1ERjhoMVZjYXBReUQ5WGhwUWgzTklCaEtMMHpkUDk4?oc=5",
-          "date": "Sun, 20 Dec 2026 21:00:00 GMT",
-          "summary": "Timothée Chalamet Calls for AI Safety Guardrails During 'Saturday Night Live' Sign-Off NBC Palm Springs",
-          "publisher": "nbcpalmsprings.com",
-          "_via": "news.google.com",
-          "source": "nbcpalmsprings.com",
-          "_hash": "dfd2b9da90afe802",
-          "_ageHours": 7,
-          "_inWindow": true,
-          "_score": 56.488725277777775,
-          "_corrob": 3,
-          "_cluster": [
-            {
-              "source": "cbc.ca",
-              "title": "Timothée Chalamet drops F-bomb in plea for AI guardrails during SNL closing monologue",
-              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQVE4eC1ZLUJWRllMUnNucndteEVVazBxQWNtR2doM0RpSHM3ZUR5eG0tZDJZdHdBYmpLYTllZmZXMm9aWktUczlzLXFsM1ZiOFM4bXJZVERFSDRDLTRqYWgxZjVUeVFtcGItNGFNR2ZkeG5ka1lzeWY0S0l2TUNrTmdWYXNiNTJ3eUlGS1ZlMXNkS3R3OGc?oc=5"
-            },
-            {
-              "source": "cbsnews.com",
-              "title": "Timothée Chalamet calls for AI guardrails during Saturday Night Live end speech",
-              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSzJZb1d4XzJiRDZWc1NSajJfNVRDUDhnM2wySUx4VUptV1VmRHVSZEpFRjNCSUdURDZFbTBvRktWZ3NyLXkwSVF2OVRRQ21SRVJyS2Y2UG5YdHNHU2lPUWNaWDRoa1g0ektVODUzeGRxQ2Itb2VucXNzWDkxeG4yOTBQZnp1SVNFYVhyY1Nn?oc=5"
-            },
-            {
-              "source": "nbcnews.com",
-              "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUlTZEhqZm5yeldMZ3N4VTlYM3k0UFpyZ2JaYkwtQ3JfM1Y2aUVxRDRJclpPR2V2X1kybU56U0owSW9lSDcxa3VoV2g1b0JMdENpNVhtYWdmYjVSODhqNGZ4SVoyZTZqUFhKdDlyUUxYTHl0c3NnMVpEV251UEM3VUZxYTZoWENmYkpxdjF1MHdHTTRPR3p5MFdDbFY0QQ?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "3 AI Infrastructure Stocks to Watch After Anthropic Tightens Claude Training Rules",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWUNrelVwc1JnRFFMTzVzei1kYmljbTl2NmpJZlBKd1hhVGRmRUtuUjVvRnRLRzc3d0FJYjFKTF90SXpkckxFWnJ1S21qUUtkRFpUeDRjdWV4Z1FuMG9FcF9ZZTg5Y2JzTm5MZk1IZlpkMFA1XzM4d0NXQVZKMkgtT3VfOE1OTkJNZ0tzMjgtal9LVEd2ekt0cE5ldmI?oc=5",
-          "date": "Mon, 21 Dec 2026 01:08:00 GMT",
-          "summary": "3 AI Infrastructure Stocks to Watch After Anthropic Tightens Claude Training Rules Yahoo Finance",
-          "publisher": "finance.yahoo.com",
-          "_via": "news.google.com",
-          "source": "finance.yahoo.com",
-          "_hash": "987a498b3da53a3a",
-          "_ageHours": 2,
-          "_inWindow": true,
-          "_score": 55.62206027777778,
-          "_corrob": 2,
-          "_cluster": [
-            {
-              "source": "simplywall.st",
-              "title": "3 AI Infrastructure Stocks Investors Are Watching As Data Center Power Constraints Grow",
-              "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQ0x5Q09OUTNaX0VuSl8xanZySk1KMFJPcWF1R2J4cExYZFVUN1M0ZEVkT2NtdkRoM2U0MXV0ZWt4OUNQamJiVGNWcXNIM0ZXUGxKdnluWnduM0FQZnRSY2FmQmZIMHRJaHRyRGZ0N3FHZ1NvZWM5RlMxWkNsWHV4YWpTcjc3TXFvV1RZb19oU09maHM3NXZjeURFMHo4b1JObDFxZXNDUGJjVFlwUWR1T1phUmNUXzA4U2xLakFidkp0dEszZDU5M0ZhZ1hjc1ZDZnlmc2JoWndwQnhEcmJN0gHkAUFVX3lxTE44Q3d5MTRQckJtXzZvdUhBbUF0WVFILWRHUkRjckl6U0lrLW8yb2FRdUV4QUxzdHVEaGhiTkdQb1JQV1ZKODQxeXNYSXlDUXZVMlNCT29XNmYxZXJSN1ZjbC1zajZHLVdJNlFUM0RJN0lILU9tam5XRmp2a3RpLWJSZFlYUWJ6ZEZuTlgxR2dOem9SMVRFUzZzWVJ1QXJDeldVdTRET3B3cFpTdlBjczFOZWNGcl8ybHFGVDdodWc0N2h6cE02eEE5cGQwWWllNy11S3Zwc056Wk5NTWZ1V1hISXJLLQ?oc=5"
-            },
-            {
-              "source": "finance.yahoo.com",
-              "title": "3 AI Infrastructure Stocks For The New Data Center Power Buildout",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVUZ4RVo5algyazJNTkxXTHBNOW5BTHNSdGFrQS1WUFdjYTRkS1QybGNBU3hFVXZiQV95aUJ4Q2FrdUM0YmlFakRDVWwzNjhSeGl3MWxZazZYTXJiZFZBNFBzZDRGRlg1QzFpYklEYlVKWnFBaXhPWXVmOHZhelY5UlJVNWpidVJXQ2ZWT2xWT0F3UzBDVW9mWW5lMA?oc=5"
-            },
-            {
-              "source": "finance.yahoo.com",
-              "title": "3 AI Infrastructure Stocks With Data Center Demand in Focus",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTTBqUzdQT0RIeGl2Um9xUzRCa0Q3SDlwWHNBN0twdWZPalJCcFZOMWs3dlB2V20yX0NIUnRwR0dza0phN3g1bXBXY3I1emFBWlZocTBlVVNDNnhXRk5uRG94ckRXOHVJNVVFZmxFeTFNYlpTSDZNWEhFTVpuejl0TE4tODRaRFBsV2N2ZFNtSWpGNzJTbS1OQ2xEVQ?oc=5"
-            },
-            {
-              "source": "sg.finance.yahoo.com",
-              "title": "3 AI Infrastructure Stocks With Data Center Demand in Focus",
-              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR09ZeTV5eEtFN3h5NEhzSVhoRlEwcWRSZUdNT2hXcXNPUUlXQ0FLUDgxM1hCUVhPcmdyWUs3cGhOWnlJNEQ3WFB1Q1RDQlZPa18wejM4OEh5ckhFUFFySHZNZkNfNmtwbWNIdlI4NzRuRzdDM3l6WWhWZFZ5ZDQ2RWpmMkZYdFE?oc=5"
             }
           ]
         }
@@ -478,27 +453,6 @@
       "name": "Space",
       "candidates": [
         {
-          "title": "“Greatest launch pad on Earth”: SpaceX offers rare views of LC 39A at Kennedy Space Center",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZZXhpclY1TGJ5MklZXzU5eDM1S0pVQTVROW5yWm5WaW4zNTcxSjduNFQxRzFzbGpBZlJ5dWxnbmtxOUZKTTZQSWlzUU52TDMxYTlKZkFaSmpUbmxsckQ5VWNUcnJZVWtrRk5XSkR1OGl5RUlxbm1XREhqTQ?oc=5",
-          "date": "Sun, 20 Dec 2026 22:26:16 GMT",
-          "summary": "“Greatest launch pad on Earth”: SpaceX offers rare views of LC 39A at Kennedy Space Center Starlust.org",
-          "publisher": "starlust.org",
-          "_via": "news.google.com",
-          "source": "starlust.org",
-          "_hash": "72e0840286dcc5df",
-          "_ageHours": 5,
-          "_inWindow": true,
-          "_score": 53.9263725,
-          "_corrob": 1,
-          "_cluster": [
-            {
-              "source": "spacecoastdaily.com",
-              "title": "SpaceX Massive Super Heavy Booster Arrives At Kennedy Space Center Ahead of Historic First Starship Launch From Brevard County",
-              "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzNEZDJ6ZXFWWWFSZWdnZ09IbG1Xc0YxNl9xemg2cGwyWXVjVk5kMXhrNUpZajdJUTZjbmZNejJ3VkFXS0hEZjF3TWdYWlN2U3MtZ0M5eUkyeE5lWlBKVGhlUHo3bEtyV3BHb3k1MXl1RmQ4VF9GeEtSb3ZMWGFYeU9VdXl2VUw3dm5md2lzbEV1RTdoVjdYTE4zWW9kS3JvaHZUWGlRajloN05NM0J1b1BLdjRzMm1ONXFGalM2RmtpMl9NUkxyM2RDQXJrbzNYVUR3aWtJNnNGZzllRmZzT2ppSGw4R0Q3eFQ5U1piQk9BQlNkOFE?oc=5"
-            }
-          ]
-        },
-        {
           "title": "Space Exploration Technologies (SPCX), Why Is The Market Watching Its Latest Update?",
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYWRqTkNVVy1pQWJNS3VIeW5yMUxtcmdMVDRxOGhBVG05dTk2VDZfUkZGdHRPRmM5WFNOZDh3S3VZSGRya0FYU2VoZEtvZGhmOEx5SzZuOWpaM0VOakVTdWhyV055a0V5cXU5MkxTMUR3SUwyX0RvQUppZzBCckhkVEdtV3RQc0pxckFlZ284VlZEdDNUdHJmZzhmeUw0MUFkSldzUGdET1BoeHFoclFsY2NPazljWDQ2Z0dCaG1NNzhiTS0xQklacUFSRWM2ajI4d2UtZ1lRdlhuX1R0RnVXMEF30gHnAUFVX3lxTE00dWF3c3hFalBybTFXODVMSWhMbWJJYjJHemZBbF9MNFZVREk5Q2lMeWVvLVlyM0lOSGViUTNwVmVpXzNVR0xmSF9HQ3lCUnBfRW9hRkQ5bms5Q2xUNmkwZk1ONHVYNnRJRGdzUWNMYldObGlkc2otemhxT3BuUExDZmRENEJVdkVHT0hqdlNRV2ZUSUlCZXJEbXBocm5VMTB5VnNyNTREbW5HYlZXSGxpZVR3VUNpQWhxQmhNREtQQjE5OVpsdmpNcVd6MWhWdVVtalZJbG9LVTZTS0tiY2dpYk1lSDI4SQ?oc=5",
           "date": "Sun, 20 Dec 2026 23:12:50 GMT",
@@ -507,9 +461,9 @@
           "_via": "news.google.com",
           "source": "simplywall.st",
           "_hash": "393b196219014e01",
-          "_ageHours": 4,
+          "_ageHours": 7,
           "_inWindow": true,
-          "_score": 53.70248388888889,
+          "_score": 51.094985,
           "_corrob": 2,
           "_cluster": [
             {
@@ -525,23 +479,49 @@
           ]
         },
         {
-          "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-          "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-          "date": "Sun, 20 Dec 2026 05:05:00 +0000",
-          "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year [&#8230;]",
+          "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+          "date": "Mon, 21 Dec 2026 05:05:00 +0000",
+          "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: [&#8230;]",
           "publisher": "",
           "_via": "nasa.gov",
           "source": "nasa.gov",
-          "_hash": "57579058cf1c891c",
-          "_ageHours": 22,
+          "_hash": "94c5c2ff357ee211",
+          "_ageHours": 1,
           "_inWindow": true,
-          "_score": 25.57192861111111,
+          "_score": 46.96442972222222,
           "_corrob": 0,
           "_cluster": [
             {
               "source": "nasa.gov",
-              "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-              "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
+              "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+              "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
+            }
+          ]
+        },
+        {
+          "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+          "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+          "date": "Sun, 20 Dec 2026 05:00:00 +0000",
+          "summary": "SpaceX fueled up a Super Heavy booster at NASA's Kennedy Space Center on Friday (Dec. 18), part of the prep work for the first-ever Starship launch from Florida.",
+          "publisher": "",
+          "_via": "space.com",
+          "source": "space.com",
+          "_hash": "e9186c41e5b5c181",
+          "_ageHours": 25,
+          "_inWindow": true,
+          "_score": 39.88109611111111,
+          "_corrob": 1,
+          "_cluster": [
+            {
+              "source": "spacecoastdaily.com",
+              "title": "SpaceX Massive Super Heavy Booster Arrives At Kennedy Space Center Ahead of Historic First Starship Launch From Brevard County",
+              "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSzNEZDJ6ZXFWWWFSZWdnZ09IbG1Xc0YxNl9xemg2cGwyWXVjVk5kMXhrNUpZajdJUTZjbmZNejJ3VkFXS0hEZjF3TWdYWlN2U3MtZ0M5eUkyeE5lWlBKVGhlUHo3bEtyV3BHb3k1MXl1RmQ4VF9GeEtSb3ZMWGFYeU9VdXl2VUw3dm5md2lzbEV1RTdoVjdYTE4zWW9kS3JvaHZUWGlRajloN05NM0J1b1BLdjRzMm1ONXFGalM2RmtpMl9NUkxyM2RDQXJrbzNYVUR3aWtJNnNGZzllRmZzT2ppSGw4R0Q3eFQ5U1piQk9BQlNkOFE?oc=5"
+            },
+            {
+              "source": "space.com",
+              "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0ZvQ2NaTGlJX1NPYmVHY1QzT3lsVFgtRzlvcVR4MkpBWDRzRVdBRFpIejFXWFFQZWZUU2wwcnpzQnRzc08wVzZMbm1tQy1tRXBPWXFFdDJ4cDJXdERBS3V4TGdHWlc2WnBDYmVGeUltX3VsbXV1c01kU28zSnNuQXVyYUFtY3ZyWkdub05aY20xUXNoUVd6R0h4am1TQV9fcHZkVHIzUnhJNkNQWU1wUjlSOVRUWGcxdkI2ZEdB?oc=5"
             }
           ]
         },
@@ -554,9 +534,9 @@
           "_via": "news.google.com",
           "source": "sciencedaily.com",
           "_hash": "19e0b3f655259dab",
-          "_ageHours": 38,
+          "_ageHours": 40,
           "_inWindow": true,
-          "_score": 10.444428055555555,
+          "_score": 7.836929166666664,
           "_corrob": 0,
           "_cluster": []
         }
@@ -566,23 +546,23 @@
       "name": "Bitcoin / Crypto",
       "candidates": [
         {
-          "title": "Bitcoin Falls Back Below $46,500 as Quantum Fears Cloud Santa Rally Prospects",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZRjQwVmx0M29ZRTRjbGdvVDMwVFluWXpUZkhoWjM3S2hJbWxwNFVIVWRtTHJEQ1h2UHRQdlc3d1RJcHFiR0tfTG1kTzNmSFJrUVhFMkVHSG95WTRQeTRRUDRJd2N5a19KSjVXVlotZVg4ZVdE?oc=5",
-          "date": "Mon, 21 Dec 2026 00:41:11 GMT",
-          "summary": "Bitcoin Falls Back Below $46,500 as Quantum Fears Cloud Santa Rally Prospects Businesskorea",
-          "publisher": "businesskorea.co.kr",
+          "title": "Bitcoin Slips Under $46,000 as ETF Outflows and Quantum Fears Cloud 2026 Outlook",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WOWpBUFQzaUVIdXVDRWJNclJsMVFIaTJkdWRWZVBkUnNxc1NvQWtBNWd5a09idVFjR3Zyc09xYWlRV25wb05oN3ZkRVlvMWp2TWJUaFREM3FXQTNQYkhYXzlNd0otNlJjU3phQTNSVFphZWpxNFE?oc=5",
+          "date": "Mon, 21 Dec 2026 05:05:00 GMT",
+          "summary": "Bitcoin Slips Under $46,000 as ETF Outflows and Quantum Fears Cloud 2026 Outlook BigGo Finance",
+          "publisher": "finance.biggo.com",
           "_via": "news.google.com",
-          "source": "businesskorea.co.kr",
-          "_hash": "240a34f547927cdf",
-          "_ageHours": 3,
+          "source": "finance.biggo.com",
+          "_hash": "e3808b8d62eb8de3",
+          "_ageHours": 1,
           "_inWindow": true,
-          "_score": 70.17487249999999,
-          "_corrob": 5,
+          "_score": 67.96432722222222,
+          "_corrob": 3,
           "_cluster": [
             {
-              "source": "biz.chosun.com",
-              "title": "Bitcoin falls near $46,000 amid US rate fears and options expiry",
-              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcFVIbnlocWt5N0stcXktNnNKcTJZYXNIemwxaDFFTW5id3NoVzhoMUE5cDdQQjZ0U01BbWRpekRWQzAybWxtOXVZaWNTVEZ5bFhQQnpzcUEwelBKbFJyTEJnQnJkRkw1a0c4VnFvWE5iVzhBd2F1THA1VW5LeE85etIBlAFBVV95cUxONVd1VXpPRXVGNVJtczhINExnQnRJeEVqODRjRnBOTnY0X0ROS05yRjJKR1FId3lYUGVwa2tWX09MS1lVdFhXZF95X2VsT1FjMHdNS1FTN0JpajlzRFBEcXlIcklndFQ3VnlyTmxua19ZUlVUa3J4ZzQxNkFXdjhZY09qb2JveVkwUm0xdS1NbU8yWEZW?oc=5"
+              "source": "businesskorea.co.kr",
+              "title": "Bitcoin Falls Back Below $46,500 as Quantum Fears Cloud Santa Rally Prospects",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZRjQwVmx0M29ZRTRjbGdvVDMwVFluWXpUZkhoWjM3S2hJbWxwNFVIVWRtTHJEQ1h2UHRQdlc3d1RJcHFiR0tfTG1kTzNmSFJrUVhFMkVHSG95WTRQeTRRUDRJd2N5a19KSjVXVlotZVg4ZVdE?oc=5"
             },
             {
               "source": "news.bitcoin.com",
@@ -593,11 +573,32 @@
               "source": "cryptonews.net",
               "title": "Bitcoin Quantum Fears Test Korean Investors as Kimchi Premium Persists",
               "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrdUZfQTJ4eFQweF81OGp3MHhOLW1TLTM1X0NvdUwyMnRPUTlpV0pqQUlFY2tUZGhELURsV0NTSmhkRFJOVUh3MkhXV2JwdVVhT1U2WGRTcDg?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZkVrNUZXYnJLYndOQV9yWEFkNjZDUHhlZlRGNk5oeDEtR0F5S0RJZ1hjalpiVWFUODB3S3YteXY1UndyeVFjOXFYYm1ieC0wZEZKZ3BrVFhYWVk4cUVvbHluTWJ0YW9nT2FrOUNla0M1WWVTQmUxTWRhQV84SEo5MndCV3BCLWowb0JBNVUtQzBKdU1ZYlE?oc=5",
+          "date": "Mon, 21 Dec 2026 04:40:00 GMT",
+          "summary": "Bitcoin falls below $46,000 as ETF outflows, security fears weigh Yahoo Finance",
+          "publisher": "finance.yahoo.com",
+          "_via": "news.google.com",
+          "source": "finance.yahoo.com",
+          "_hash": "81cb990fbdc19f42",
+          "_ageHours": 1,
+          "_inWindow": true,
+          "_score": 67.54766083333334,
+          "_corrob": 3,
+          "_cluster": [
+            {
+              "source": "investing.com",
+              "title": "Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
+              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbng0WmRkOU1lbUdieFFsanhxbmNnNzV2LWI4S3Nrd1VlOEtYRFZxMF9GanJQbVVqTmFuWXluRmtIeE5SdW0zbTRqUmZKX3N4cFRudXpXNFk3ZkowdlROMDg4MEtudGZqLV82UElnaHV5aUJfcVNfNFJrcjFiVE1lbXhaMDBjdWJLVXhHdDgtU2xlRURVc3htSEI1M3QwNWtlOTJsbWxIOXJzOVJwbzE3UmpNTXlPTGRqZmVES1Zn?oc=5"
             },
             {
-              "source": "primexbt.com",
-              "title": "Jake Paul Says He Sold All His Bitcoin at $82,000, Citing Hacking and Quantum Fears",
-              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUDMzd29qQzU0bWx6OHBacDRNTGlzRmExOXdpS0VZWEs3TUMyN1hGMEhkRUJxRXJDSVd0S3l2UW96SldhWkMxN2FBZEY2c3ozdFJIZnBtNkxRWGxOSGhsTllRaDg3NVB0MTNFUzNwTFJhLVJqSlc5WHZNb0NiZFkwNThwS0FXdmx2X0ZSVnFxSC1aYnYza1dDMnkxNFdGX1lSUWtiUGN3VHBsRlE?oc=5"
+              "source": "biz.chosun.com",
+              "title": "Bitcoin falls near $46,000 amid US rate fears and options expiry",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcFVIbnlocWt5N0stcXktNnNKcTJZYXNIemwxaDFFTW5id3NoVzhoMUE5cDdQQjZ0U01BbWRpekRWQzAybWxtOXVZaWNTVEZ5bFhQQnpzcUEwelBKbFJyTEJnQnJkRkw1a0c4VnFvWE5iVzhBd2F1THA1VW5LeE85etIBlAFBVV95cUxONVd1VXpPRXVGNVJtczhINExnQnRJeEVqODRjRnBOTnY0X0ROS05yRjJKR1FId3lYUGVwa2tWX09MS1lVdFhXZF95X2VsT1FjMHdNS1FTN0JpajlzRFBEcXlIcklndFQ3VnlyTmxua19ZUlVUa3J4ZzQxNkFXdjhZY09qb2JveVkwUm0xdS1NbU8yWEZW?oc=5"
             },
             {
               "source": "news.bitcoin.com",
@@ -612,64 +613,28 @@
           ]
         },
         {
-          "title": "Michael Saylor Says Bitcoin’s $50B Satoshi Fortune Could Be Its Ultimate Quantum Security Test",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY0Q1NGxicWcwRWhOc0VMV05xM1dqZFhrcHIwNVVrUWNjcHNfc3FnNkFFSjRPNVZteDM2aVROSXZkY0JUczk2RGxtM19CNV9QcFdwM3J3dmZncnNWUU9Fc0NKckVVWjlYYkp2UzlwWC00Q2hEampIbkJJRWZrVENxWHNKY1J0ckxZTk1XVkhGRDRWYjZGR2FRSHdyNk1EU2dfZU4zZ3B4MVFrUXdWcldYTEh3azJWb3lRN2hTbA?oc=5",
-          "date": "Mon, 21 Dec 2026 02:59:35 GMT",
-          "summary": "Michael Saylor Says Bitcoin’s $50B Satoshi Fortune Could Be Its Ultimate Quantum Security Test Stocktwits",
-          "publisher": "stocktwits.com",
+          "title": "Bitcoin Price Slips 2% in a Week as $50K Remains Out of Reach",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGc3k1MlBxYk1QcWZUTHU1eXlleVlvTzRnQlFJOE1hNjcycFRrTTBCQXVTQzVzQWN1SE9CRlhqRUhGV2ZZS0lPdFoyemFicWZQTFh0YTNLZ0U?oc=5",
+          "date": "Mon, 21 Dec 2026 02:30:58 GMT",
+          "summary": "Bitcoin Price Slips 2% in a Week as $50K Remains Out of Reach Cryptonews.net",
+          "publisher": "cryptonews.net",
           "_via": "news.google.com",
-          "source": "stocktwits.com",
-          "_hash": "1b8e7d6ab6631a6f",
-          "_ageHours": 1,
+          "source": "cryptonews.net",
+          "_hash": "bf9a2d07752d5d9d",
+          "_ageHours": 4,
           "_inWindow": true,
-          "_score": 67.48153916666666,
+          "_score": 64.397105,
           "_corrob": 4,
           "_cluster": [
             {
-              "source": "techflowpost.com",
-              "title": "Michael Saylor: Why Has No One Cracked Satoshi Nakamoto's $50 Billion Bitcoin in Nearly 18 Years?",
-              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQajR1M25TTVNXMlh4VDZkR2g4TjBqUTRPMEJkdF9vYWVGNUVIamt2ZFVWNHpLQ2NfN21BejYzeTJsZV9ZQm5oYjM0WGxad3lHaVA3OEVvd0VFckRjX3BxWEl1ZnEyN0lCNjdLbnlTRjNFc1ZlcTdEZzFaRXZJdEtfdFNRU1llMW0wbmVsRmstMGJydjZ5TXQtYjVKRlRkNXQycUNEc2RSVjdxdEQwTEtmNV9aWnZ1dw?oc=5"
+              "source": "eurasiabusinessnews.com",
+              "title": "Bitcoin Price Today: BTC Slips as ETF Outflows Persist",
+              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMFJiTE1odXVCLVdRbHR3UHlKRy1hekFJeVROaE5GczNtRC1fTGVpZGRqUTJPNkhrOTdrSEVtR1RvV0pqTUV2OW13ZEthaDBsQlducE1LRmpUaTFESkl2dWtnOUNuLTVyWW1OMDlhenNyMDM1clVheEIxSkZrWnMxeXlNMkVHUklRS0tOcllQZUoyN1Vmc2tQemJPZGlNWjR3Wk1ZZnA0MlRPTHFXbFZsSFl0d28?oc=5"
             },
-            {
-              "source": "beincrypto.com",
-              "title": "Michael Saylor Makes a Bold Bitcoin Quantum Claim",
-              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VbElENF9BQ2lGLUFGaWNtdVd1cktYbDJ3VjZVcV80NF9LUFdWUC04bzlUVVVHMHRyTG9lQUVyenN2YTI4djZ5WXRmblNGSGRJX3F4QlNETDNhTTEwYk5FME4wNnRTUHNBWFA3RThOQ3Q?oc=5"
-            },
-            {
-              "source": "news.bitcoin.com",
-              "title": "Michael Saylor Hints at Strategy's 8th Straight Bitcoin Buy Before Christmas",
-              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWWJaMG4xQlc2S004YjkycjJObVRYWHpnbFBjME9aTldTYi1FLWhodi1wUG5XWTJnQ285WDZLR0tCaXJIYk5JZ1Q1SG9OZ0sxb0g1M09rMFBmaXlTa0M0RFRfRU13ODNHeTFYMWFsenhPR2d1WlF1VUtYQmpORHdHTmIzTC1lX3NDT2lQajNKYVlUSW9pOFQ4eW5fZU9ObzJWb28wakNRVQ?oc=5"
-            },
-            {
-              "source": "finance.yahoo.com",
-              "title": "Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy?",
-              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc2ptUWEtQnZ5NDcyOGxidDY2VG1WWnpWUDZObXZBalc4SFRReVBrODRZUUxsVkhha1YwRkJ1c21iM0U4djhKMFF3MWIzTUlDQWd0S3BrcTZoc2JydnF4dm4wMkVUQmJZNHRkckwzZS1TbU0yRmNESnVMaHQyRnNWVTVmMFI4ZXd2cGpuWGxyR1k5N0w5NWFzWVRORTA2QQ?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Bitcoin Price Today: BTC Slips as ETF Outflows Persist",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMFJiTE1odXVCLVdRbHR3UHlKRy1hekFJeVROaE5GczNtRC1fTGVpZGRqUTJPNkhrOTdrSEVtR1RvV0pqTUV2OW13ZEthaDBsQlducE1LRmpUaTFESkl2dWtnOUNuLTVyWW1OMDlhenNyMDM1clVheEIxSkZrWnMxeXlNMkVHUklRS0tOcllQZUoyN1Vmc2tQemJPZGlNWjR3Wk1ZZnA0MlRPTHFXbFZsSFl0d28?oc=5",
-          "date": "Sun, 20 Dec 2026 20:11:33 GMT",
-          "summary": "Bitcoin Price Today: BTC Slips as ETF Outflows Persist Eurasia Business News",
-          "publisher": "eurasiabusinessnews.com",
-          "_via": "news.google.com",
-          "source": "eurasiabusinessnews.com",
-          "_hash": "b50f0a0b846aa38f",
-          "_ageHours": 7,
-          "_inWindow": true,
-          "_score": 66.68098361111112,
-          "_corrob": 4,
-          "_cluster": [
             {
               "source": "m.economictimes.com",
               "title": "Bitcoin price outlook: Is the worst over after a 65% crash, or could crypto fall further?",
               "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcW5ST1RjdzVUVEJ2MXR6UnBfclpwS2hsYXZmZmhGazl3UFhBd3JINHpjbEdHWWg3aS1saTVrcUJtNkNUR3NhWWV3Y2ZpN1VEb2lvVTNsbFFWaGdsa2E5R0I5UDJ6NUJSLUc5RUhVUl8yVlBLYVlTdDJ4X2ZralN1UFRPVnVjRnFfN3Jxc1VGY0x0LXdNTDNwTEIyMGNPVTBHWXNQTWNNSVAxSVVTZnl4eUMzUXlsRjdZdC0xS0NGeE5hMVVidUpsdFZDY2NsSE96dUxVWGxuYWFON0pxQnZDbDFvZDY3NW5m0gHuAUFVX3lxTFBSYWszUHZmbFNzMUNwdzY3SG9VVVc4WFNqOEMtYTN3RUw2dHp1MG92d25waXlQdFB2OWNpMGNEQmhTaXpPLW1DcXkxMEYwZ2Z0RHd2b3d2enROZmNiVm0wOXNfdE93WG9VUkZkUGRrZWMzWWttU053amlqaGV4VG9oLWVJNG5wQlA2cFNfRTE5dDI5N3hZNzl6OWJnQlpFaF9USjE0emlWU21KUkdNVjREODJyazh2SWJiM0NCdURBanppaDNWQ2hQLVFmVjB4WHNHVHpZLXlYa1lXOTJOdWFsdHp5M29FemF4V09pV2c?oc=5"
-            },
-            {
-              "source": "cryptorank.io",
-              "title": "When Will Bitcoin Price Recover? Four Previous Bear Markets Offer Clues",
-              "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdG9naWhHbjNTQTNBcmFzakFVRmhYWnVvQ2ZyNTlSMUhTTEstbEtCREJzMGpmN2U0QXBjTE1QdWsweDhiSG1QOUpfOWlzaW5MWGVlTnA4ZjFRcElZYU90anVqenJ4Um1HUzdGcXFWNHdPcXZieG12YmFSaHBweFNYNkFpTUppNUR0ZDZMb0JHdGI4aF9BdU43UDlHVnlId2E4NXNZdWtIMjY5QUVl?oc=5"
             },
             {
               "source": "news.bitcoin.com",
@@ -692,16 +657,11 @@
           "_via": "news.google.com",
           "source": "pymnts.com",
           "_hash": "b77c144118cf56be",
-          "_ageHours": 3,
+          "_ageHours": 6,
           "_inWindow": true,
-          "_score": 64.86320583333332,
-          "_corrob": 4,
+          "_score": 57.255716388888885,
+          "_corrob": 3,
           "_cluster": [
-            {
-              "source": "primexbt.com",
-              "title": "Bitcoin Holders Realize More Than $15 Billion in Losses in Three Days",
-              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVXBIQ21vcHZaRUlneWZlZUVNQzdlRkJZVzlvd3I1RlR5eFppTWluV1VwWkJEVFhRZFRKOXR4bl9Kd2lBRFhXMVpVZUlEYUpSS1paSzNUXzFwMi16RndQZHotVUxHV2oxems1d2gxRXFjYTJZVFA0Q1Q5aV92UGhhUVNJRGZJQXQyUmFtRG9mNV9Gb3lsODE4TnBTQQ?oc=5"
-            },
             {
               "source": "finance.yahoo.com",
               "title": "Billionaires and Long-Time Bitcoin Investors Are Selling. Should You?",
@@ -720,90 +680,112 @@
           ]
         },
         {
-          "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
-          "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
-          "date": "Sun, 20 Dec 2026 18:12:08 +0000",
-          "summary": "Two competing proposals for keeping new Bitcoin wallets safe from cryptographic advances and quantum computers have split Bitcoin developers.",
+          "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+          "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "date": "Mon, 21 Dec 2026 03:52:03 +0000",
+          "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
           "publisher": "",
-          "_via": "theblock.co",
-          "source": "theblock.co",
-          "_hash": "a6510bf09e905281",
-          "_ageHours": 9,
+          "_via": "cointelegraph.com",
+          "source": "cointelegraph.com",
+          "_hash": "f59c685fbaa7b06d",
+          "_ageHours": 2,
           "_inWindow": true,
-          "_score": 53.69070611111111,
-          "_corrob": 3,
+          "_score": 55.74849416666667,
+          "_corrob": 2,
           "_cluster": [
             {
-              "source": "techflowpost.com",
-              "title": "Bitcoin Cryptographic Upgrade Proposal Waystone: Removes Automatic Deactivation Mechanism, Makes Post-Quantum Fallback…",
-              "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNHp6OUttbTZhMWJYYXBMTVJGR3VDOHZqdWJBU2NEbEZvYS03dXhkOTdFSUNRY0duQkw4OC1IOE9rSEVhM2h2clZXQlRFYmRQOTlRdk5aemU4eFE2ZjB5SXRDWjlmaWdkS3FrQmkyTmZoeUNKNmUwYWFEZGlJQlpiTU9ydEQ1QWRMZmNUS0RHOHRWbGxlOGthSFlXNVQyRjc1NHlHbTlMeHFCdW9Sbk9MelcwVjh6RHFmcENiVTF6T3A0SzFJWmU4?oc=5"
+              "source": "tradingview.com",
+              "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+              "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSmtmMXE1NDFpYXZHNnhtQnlVWWF6M0kzQ0lFM2dPcjVNZlE3UnBET015RXB2NDZVSzUtUEIxZDd0QkYzX0ZFX0REOS1KSzk5M1d6REJJRU1YdkE4Q2R0TExKMzNCVmhCZUtyMnc2R0RRbFVYbEprWks0N2xzUGJvZktzZXlyRUVIVnNJV1R1OFQ2RHdfQmNHUmtPMW16X2tTeHBlTk5pbjh1aVc5VkhDWlhWcWJVSVljWXpNQkJwZW1RckJSb3V0VC1B?oc=5"
             },
+            {
+              "source": "primexbt.com",
+              "title": "Bitcoin Holders Realize More Than $15 Billion in Losses in Three Days",
+              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVXBIQ21vcHZaRUlneWZlZUVNQzdlRkJZVzlvd3I1RlR5eFppTWluV1VwWkJEVFhRZFRKOXR4bl9Kd2lBRFhXMVpVZUlEYUpSS1paSzNUXzFwMi16RndQZHotVUxHV2oxems1d2gxRXFjYTJZVFA0Q1Q5aV92UGhhUVNJRGZJQXQyUmFtRG9mNV9Gb3lsODE4TnBTQQ?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Bitcoin's quantum-exposed supply falls by 1.56 million BTC in a month",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeVhLaVJVMjd2OWFLdGtMTU12d1RxM1hZRVZJWVh0QldPcV9RREpKRmF5cHJqRVMyeElXclJ2S0M0UkcyWlFMZE8xVzVyd2JkcnVuck1jNGVYZFRndTJ1T2RuS3dZV1psNERBZ1J1WmVNMzg5VzV3YkROVWtKcjJwcUlHYTMxLVVTYmVzOGk1Z0tzODZORzl1TnJfRjM0UUw2WElKc1lyVkRQbnYtc0luNkxyWQ?oc=5",
+          "date": "Mon, 21 Dec 2026 05:16:41 GMT",
+          "summary": "Bitcoin's quantum-exposed supply falls by 1.56 million BTC in a month CoinDesk",
+          "publisher": "coindesk.com",
+          "_via": "news.google.com",
+          "source": "coindesk.com",
+          "_hash": "3c530a160f7b099d",
+          "_ageHours": 1,
+          "_inWindow": true,
+          "_score": 52.15904944444444,
+          "_corrob": 1,
+          "_cluster": [
+            {
+              "source": "beincrypto.com",
+              "title": "Michael Saylor Makes a Bold Bitcoin Quantum Claim",
+              "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VbElENF9BQ2lGLUFGaWNtdVd1cktYbDJ3VjZVcV80NF9LUFdWUC04bzlUVVVHMHRyTG9lQUVyenN2YTI4djZ5WXRmblNGSGRJX3F4QlNETDNhTTEwYk5FME4wNnRTUHNBWFA3RThOQ3Q?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Bitcoin Needs No Rushed Quantum Upgrade — Michael Saylor",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSVpVOGozd2J5cXBFaUEtNkhrcDlGaTdsUmx1WGNMZzNlaDNTeEpCem5PX2J2dThmU0daZkF4ejlXNUdVa1Z1T3pBWVVxM09rS2k1cmtUTHdOZ0pCelhWZUtucGxwZFA5dEVCY3phYlFuU29mMnNqV19nT2dSbkJkSVpEbUlZLU5CQzBGRFFn?oc=5",
+          "date": "Mon, 21 Dec 2026 05:00:00 GMT",
+          "summary": "Bitcoin Needs No Rushed Quantum Upgrade — Michael Saylor CoinMarketCap",
+          "publisher": "coinmarketcap.com",
+          "_via": "news.google.com",
+          "source": "coinmarketcap.com",
+          "_hash": "9d34588e50c0d116",
+          "_ageHours": 1,
+          "_inWindow": true,
+          "_score": 51.88099388888889,
+          "_corrob": 1,
+          "_cluster": [
             {
               "source": "news.bitcoin.com",
               "title": "Michael Saylor Warns a ‘Panicked’ Post-Quantum Upgrade Could Endanger Bitcoin",
               "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMlJNU2k0X1JQaXVzUlpjZm1UVGR3UHNlb2RMZlJnenJFR1Z0UVFMdmpqMjBqQ2dEVVg5akhjN0dwMERLdmlSMFdOMU9JelUxb2pkX3lsVlYzNjI2R2lyMGxEQ2hudml5VmhVZXIwMDVHMmxyc1dLeUg4dXoyTWZYWE9MbS1oaXpRQTR2d29SWlA4ZUxGVlhaZEh5bDFCU0ozaW9qX2Z2OVN6R1RIQ2hV?oc=5"
-            },
-            {
-              "source": "theblock.co",
-              "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of 'systemic risk'",
-              "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWmdQMkZkU0pnT3pNT1lIOElLTVR2eGVpLW5qVm5wZ18tZ0tkR0J5Y01nSlpJMGJNYkdwb1ZxenF4VHZ0SHNhZmM4UkNrYTF2THFWNG1fQWNrRDZIWGxJWGt1ZE5fNXZjLUNVdmxWMW9kOU5DS0tUTG1FT1FNblBXd3FmcXNTSWJBS1poRFhGTHNlaEx3UFo5VUR5S1hRSzlIZlpsOFVza0ZMbFNzR3pGMF9uUUN3SWMzaG53aDg4QXViYU1PUW1OblVvVngtNm4zZDhqSkVnYWstUURoZ3dsOFdKY3BZS1NJQnlFNXFXSQ?oc=5"
-            },
-            {
-              "source": "cointelegraph.com",
-              "title": "Microsoft accelerates post-quantum encryption development: Reuters",
-              "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-            },
-            {
-              "source": "theblock.co",
-              "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
-              "link": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221"
             }
           ]
         },
         {
-          "title": "Strategy Admits It Sold Too Much Preferred Stock to Buy Bitcoin. Does That Put Its Bitcoin Treasury at Risk?",
-          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPN1RlYWw0TEhVWkJwcDVnVFdNQ2E4b29saElGdEpYUWF4WGZXdGtnLU1jQ201c2swUDJKT0ZpOE84cktmcE1NWmhHSzRaN09QcE1IWGJxY21ORFJPM2FmZ05CQ3VwaXJtaXVhRmJ6cFFQSmlVdm5hZUxGWkFKTWx2c3FEY0dxNFJvam1URGctMzdtMTluYkVtMjg2V2RiOExFQTZmdVR6VjZIQzY0Qi1PQ1hBbWYwV0dFNU16RUtteTVMZFRUSFV6bHNIYUl4eW1MbUlpazNvbDhjMDJYN04ybEdPODhsZ1liUE5NUk12TWlFcGU1REt6OW81cXFrY2Z1bGdDRE11ME91Q3VvMVZxSWdTTGRZWV96TWUw?oc=5",
-          "date": "Sun, 20 Dec 2026 17:36:41 GMT",
-          "summary": "Strategy Admits It Sold Too Much Preferred Stock to Buy Bitcoin. Does That Put Its Bitcoin Treasury at Risk? The Globe and Mail",
-          "publisher": "theglobeandmail.com",
+          "title": "Can Bitcoin, Ethereum, and XRP bulls defend key levels?",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTUZfTWdyUzdGUFBrT0h6ZHgxOEVwVVQzZUJnczBVLVE0SUdtNk1sQ2pXTXhteHhuVXJUZUF6aFZRenVTalVBUWVkU09RZFpFdWlkbUJwS3hXbktYTHRnb2ZxRTZPNkdsYzZYc3dHNktDWHFTZFRkZ0doWXZFdGRIcWlabDJkRnlxdGhaWXdFRl93bHFHX25WbnIzMU9reF9XdHBLeDNzQ2FYRlRnYWxTa0hVTjJCUkMwbm05RXZBNG5KUnBSTjdyeUJUN0l6Zm1fQ3Y0T2Ffc08ydG8?oc=5",
+          "date": "Mon, 21 Dec 2026 04:10:47 GMT",
+          "summary": "Can Bitcoin, Ethereum, and XRP bulls defend key levels? FXStreet",
+          "publisher": "fxstreet.com",
           "_via": "news.google.com",
-          "source": "theglobeandmail.com",
-          "_hash": "0ca60426b907aeaf",
-          "_ageHours": 10,
+          "source": "fxstreet.com",
+          "_hash": "3373089e1ff9a696",
+          "_ageHours": 2,
           "_inWindow": true,
-          "_score": 48.099872500000004,
-          "_corrob": 2,
-          "_cluster": [
-            {
-              "source": "finance.yahoo.com",
-              "title": "Strategy Admits It Sold Too Much Preferred Stock to Buy Bitcoin. Does That Put Its Bitcoin Treasury at Risk?",
-              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRkVyQ2FyLTJyWnZSU3JHeUd6N1N5aHowemo0aVJIOEdNRWhhRGFBc2xGWE9CeEZLTXpkRlE5U0lVZXhldXdZRUczaVFsZWh4czlfeUM0RkU0bGZyMmFYWTN0ZEItcllJNmJBWHFXb0NNYVFOUDBHRmVjOE16ZnhzRXJQNVlCenhMLTdjUEdIRU9tbllweWE5eDlB?oc=5"
-            },
-            {
-              "source": "247wallst.com",
-              "title": "Strategy Admits It Sold Too Much Preferred Stock to Buy Bitcoin. Does That Put Its Bitcoin Treasury at Risk?",
-              "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTEZpTDBZQ2hpVTR3a2VnRmU3b2p6QVNPS3dUMUhncThMT3JZemFzWENya09ZaEhOWEZyQldUUFdmOWMyRkVrOWVnZGNibVZFM1ZyZUdzdFJSTWZic0ZOcHNyWTZwUDI5N1d1MXRKZ0hXcXVNRUdkblRRMEQ3Nm9rckcxM1htX09OQ0hacHNCZG1YNUl5WlAtMWpmbVBqQ3lmUnZyR2U5SWRCUzREVG1aRlRjRUdyRDZybXBSb3NOVTZrTEc5czlFdFY4dDhobE5taG9BUFQyLVpzOWptYU84cFJvUURhOVNRTkFjVkZtTFFtWHhXTm4yRg?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Bitcoin likely to remain subdued in 2027",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZkphM1VfdkktMW9QOW5uc0lOamdSXzlqazdzUTh0RGZGWG5uaG5WLVNlNEVvMVBfcUR1bDdXUmdiVFN6dThkTW1TNlh6aVA2WXJiNmVhZTIzSWxpSnMzeVdnZGpDTWpPUE5vQ0plcE9VYXlrTE85bVU0ZVJoMW9YajNpU3BIVDV5STcxa0MtTVQ2SUMzakM3OA?oc=5",
-          "date": "Sun, 20 Dec 2026 22:35:00 GMT",
-          "summary": "Bitcoin likely to remain subdued in 2027 Bangkok Post",
-          "publisher": "bangkokpost.com",
-          "_via": "news.google.com",
-          "source": "bangkokpost.com",
-          "_hash": "422fe07b62d26cc0",
-          "_ageHours": 5,
-          "_inWindow": true,
-          "_score": 48.07181694444444,
+          "_score": 51.06071638888889,
           "_corrob": 1,
           "_cluster": [
             {
-              "source": "jamaica-gleaner.com",
-              "title": "Bitcoin likely to remain subdued next year after a painful 2026",
-              "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSnlqbmtjQVp2eHpWTWhfUlBINEUzZEh4ek01TDRrVm4tbDFpLVc4YkplSUI1ZmxZdkJNTzNTN3Joa3FpNUxXYkZwV0tnR1RmRHlGb0FjcHRRdzE5eThNSEc4UGE5NVpGWVdxTXdzZVgtMWZZT212LWtiN29rSHY1dEtjSmNyb3hQRktabmxIREVuMkcwQUs3RXBlTm1GRzdFYjdoQ20ySmFTRXlmQWtMUg?oc=5"
+              "source": "247wallst.com",
+              "title": "XRP Ledger Is Testing Four Quantum-Resistant Signatures. Is It Ahead of Bitcoin and Ethereum?",
+              "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSFVwa0JpYnNMSFJjOElLX2FGemhVdnF6ODQ2QXlFSW8xakxrYy1jdjJhUmpVMUZKM01ZUkxGWENVMHI2T3lZUFRRb2V6X1FIa1FSOVpGdEh4MGZuS0VTcl9zWk5zLU5sdmNnbnA1dnQxZnp5UURoV01LVkd3d1hjaG9haHRTLVlWSzdKeUN4Mm1PejhJc3ZfRlBkTFpoYnBleE1OYmlTdVRFWEMxN0d4Y3Q1SHhUWkV2ajVtVDBmdl91OXNfZHpVZmhkZWd5Sk9vbG1TRkdmV29kdmh1TkJsa2RYNk8?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Michael Saylor Says Bitcoin’s $50B Satoshi Fortune Could Be Its Ultimate Quantum Security Test",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY0Q1NGxicWcwRWhOc0VMV05xM1dqZFhrcHIwNVVrUWNjcHNfc3FnNkFFSjRPNVZteDM2aVROSXZkY0JUczk2RGxtM19CNV9QcFdwM3J3dmZncnNWUU9Fc0NKckVVWjlYYkp2UzlwWC00Q2hEampIbkJJRWZrVENxWHNKY1J0ckxZTk1XVkhGRDRWYjZGR2FRSHdyNk1EU2dfZU4zZ3B4MVFrUXdWcldYTEh3azJWb3lRN2hTbA?oc=5",
+          "date": "Mon, 21 Dec 2026 02:59:35 GMT",
+          "summary": "Michael Saylor Says Bitcoin’s $50B Satoshi Fortune Could Be Its Ultimate Quantum Security Test Stocktwits",
+          "publisher": "stocktwits.com",
+          "_via": "news.google.com",
+          "source": "stocktwits.com",
+          "_hash": "1b8e7d6ab6631a6f",
+          "_ageHours": 3,
+          "_inWindow": true,
+          "_score": 49.874049444444445,
+          "_corrob": 1,
+          "_cluster": [
+            {
+              "source": "techflowpost.com",
+              "title": "Michael Saylor: Why Has No One Cracked Satoshi Nakamoto's $50 Billion Bitcoin in Nearly 18 Years?",
+              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQajR1M25TTVNXMlh4VDZkR2g4TjBqUTRPMEJkdF9vYWVGNUVIamt2ZFVWNHpLQ2NfN21BejYzeTJsZV9ZQm5oYjM0WGxad3lHaVA3OEVvd0VFckRjX3BxWEl1ZnEyN0lCNjdLbnlTRjNFc1ZlcTdEZzFaRXZJdEtfdFNRU1llMW0wbmVsRmstMGJydjZ5TXQtYjVKRlRkNXQycUNEc2RSVjdxdEQwTEtmNV9aWnZ1dw?oc=5"
             }
           ]
         },
@@ -816,9 +798,9 @@
           "_via": "news.google.com",
           "source": "cryptonews.net",
           "_hash": "8d32da38ed84ed87",
-          "_ageHours": 7,
+          "_ageHours": 9,
           "_inWindow": true,
-          "_score": 46.309039166666665,
+          "_score": 43.701549166666666,
           "_corrob": 1,
           "_cluster": [
             {
@@ -829,65 +811,49 @@
           ]
         },
         {
-          "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
-          "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
-          "date": "Sun, 20 Dec 2026 14:53:50 +0000",
-          "summary": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC.",
+          "title": "Michael Saylor Hints at Strategy's 8th Straight Bitcoin Buy Before Christmas",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pYlJaSEZXWWhWUFhEWFlIU3dpeExRaWN3dHJuMWJoUU1NNWJOYTVXemVfWDBzMlVXZ0JlN282UjhWMHZoTVVrRFNzeGFoZkoyRDdIZHBZQ0k?oc=5",
+          "date": "Sun, 20 Dec 2026 20:49:14 GMT",
+          "summary": "Michael Saylor Hints at Strategy's 8th Straight Bitcoin Buy Before Christmas Cryptonews.net",
+          "publisher": "cryptonews.net",
+          "_via": "news.google.com",
+          "source": "cryptonews.net",
+          "_hash": "228405994223758d",
+          "_ageHours": 9,
+          "_inWindow": true,
+          "_score": 43.701549166666666,
+          "_corrob": 1,
+          "_cluster": [
+            {
+              "source": "finance.yahoo.com",
+              "title": "Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth’",
+              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWUlKTUdjdVNuY0JDcjhyVjB2U3JqZm1CekN3NlJJcXNmcHFBZFF5OXExWTJKZS1ybklPZWlheEdkbjEyR1dqd0NEelA2dXZBODZ1bnRESkdhLWhIclRYQU9HR09YbmRZRjcyWVdMajdrZVd4M1V4SVhtY0E4ZUlyNmgtalZDb0lFM2hPZWI4TnYzWlZ4ZFcxVA?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+          "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+          "date": "Sun, 20 Dec 2026 18:12:08 +0000",
+          "summary": "Two competing proposals for keeping new Bitcoin wallets safe from cryptographic advances and quantum computers have split Bitcoin developers.",
           "publisher": "",
           "_via": "theblock.co",
           "source": "theblock.co",
-          "_hash": "bebce51e8238832c",
-          "_ageHours": 13,
+          "_hash": "a6510bf09e905281",
+          "_ageHours": 12,
           "_inWindow": true,
-          "_score": 40.38570611111111,
+          "_score": 41.083216388888886,
           "_corrob": 1,
           "_cluster": [
             {
-              "source": "coindesk.com",
-              "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-              "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMXMwSEptMkNZWWJKaEl6SzVfX3RGLUNwbFhDSXl5MkREdUZKTHN2QWhOZk5wVmxidmdZdkdmdkJlbm5GY1FidFI1TkRrV2R0VW95TTd2VlBSdnJEWk5SVnJqR0d4bkc4N1A3RVJoTXNId3lBZUNiazZNMTZ5VVBjOXJTMGJRMkc5VUdPQ2tjanZWQ3kwcHpCVHZVd3czYVpOM05nNklUeklFSkFJVzhrSkRsdjNhaTQ?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZE1tNWFRZHJFelBCS3Mwb1hQNjNoZTJtejZHSG54SlFjSlJnZjVWekcxZXJpSmduNjl5QkFvSDBKcWpNMnNPOFczUEV1eGk5ZjJRdUNPZFhjelhEZXBQUHNoZEJqSG9uVGpXdUstUXNRZWg1OXh4TFZiR2hNcVFIdFc2WkljUGFLNlE?oc=5",
-          "date": "Sun, 20 Dec 2026 10:20:00 GMT",
-          "summary": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. Nasdaq",
-          "publisher": "nasdaq.com",
-          "_via": "news.google.com",
-          "source": "nasdaq.com",
-          "_hash": "7a855df6a92e3f0a",
-          "_ageHours": 17,
-          "_inWindow": true,
-          "_score": 35.82181694444444,
-          "_corrob": 1,
-          "_cluster": [
+              "source": "blockhead.co",
+              "title": "Bitcoin Developers Split Over Hashstone and Waystone",
+              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON0phMnl6eDRWczRQV3JBeGo4NHlWVUozN25qSXhvWmZhd2xLSG5xQ01CZTRhSUx0Q2lDNmh3NHlmWWJMeW5fX2d3TW5FYXhHWmJLV1hGd2d0VnQtX0JqZXdLQXhza05tZ1JaSlZiLXB4eWlfMzNNVzFpZUF3dGk2MmJZa0taTHZVZjNGVWluVlMtcXc?oc=5"
+            },
             {
-              "source": "fool.com",
-              "title": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
-              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPczlHRWRxbDg1ODV2QWJIUHZuNnBPSENsd2NPWkM0SGdGcUVldDhjYkNuVnBoUEhfMERqeDVIREd4b0ttNEdxdHZNVkhaTmhYeFQ3dkRCaGd1RGo2ZVhKOHBoQ3AwU2Y4a1QxMkg2QU9PWHgtU3hIdDltcXJIY2pJc1J4RFVFWF96a2thY09mRU90WTkyaGl3a2ZrSXpicHc3eHc?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSm1sQjRVc0NUdUN6SHFKaW5ub1l0Zm0tSlAwZVZRTEItSzh0c2VER2NXekoxWGtyeFBmMUFsb2FvZXlMd1FKeGZBd2lQWHBxaWRIYWVIVkR5TEwtZVN4Sk8wcVR6ZVNlZkdvX1FEcTM2UjlUZUkxeXZ0Sk1oWlB5MG5KMjFhYkVPVFFOZEZ1RnpnZkc0eUE?oc=5",
-          "date": "Sat, 19 Dec 2026 13:20:02 GMT",
-          "summary": "Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You. Yahoo Finance",
-          "publisher": "finance.yahoo.com",
-          "_via": "news.google.com",
-          "source": "finance.yahoo.com",
-          "_hash": "09cc7650839fe661",
-          "_ageHours": 38,
-          "_inWindow": true,
-          "_score": 14.8223725,
-          "_corrob": 1,
-          "_cluster": [
-            {
-              "source": "fool.com",
-              "title": "Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You.",
-              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOE92WkduWTBQSDJJRHRYWGZXVHRVSlNENFp3UXhwT1IwUnRBelUxZUp3SzJxWV80eDZGeURqWkJyS3ByQlhza2JaWTYzZFFfcU92aUNXOWZRaHdqRzZfemQ4dWJ1bzRoR0s2VE1vUU9VTHRmQTJlVndjSC0yamlvaGxtRnVaRUxON3hHSHZ3eHRYX3R4aGtEMmtNMkVEM0RTblc0Z3lMaWhhZw?oc=5"
+              "source": "theblock.co",
+              "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of 'systemic risk'",
+              "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWmdQMkZkU0pnT3pNT1lIOElLTVR2eGVpLW5qVm5wZ18tZ0tkR0J5Y01nSlpJMGJNYkdwb1ZxenF4VHZ0SHNhZmM4UkNrYTF2THFWNG1fQWNrRDZIWGxJWGt1ZE5fNXZjLUNVdmxWMW9kOU5DS0tUTG1FT1FNblBXd3FmcXNTSWJBS1poRFhGTHNlaEx3UFo5VUR5S1hRSzlIZlpsOFVza0ZMbFNzR3pGMF9uUUN3SWMzaG53aDg4QXViYU1PUW1OblVvVngtNm4zZDhqSkVnYWstUURoZ3dsOFdKY3BZS1NJQnlFNXFXSQ?oc=5"
             }
           ]
         }
@@ -905,11 +871,16 @@
           "_via": "news.google.com",
           "source": "healthandme.com",
           "_hash": "582740a9a987c221",
-          "_ageHours": 10,
+          "_ageHours": 12,
           "_inWindow": true,
-          "_score": 81.15502722222223,
-          "_corrob": 5,
+          "_score": 83.547535,
+          "_corrob": 6,
           "_cluster": [
+            {
+              "source": "quantisnow.com",
+              "title": "The First Patient Enrolls in the No-Announcement Pump",
+              "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaWd4Z0p3WnBGMGtGTVVUYkRiT3Noc3llbUFKc0NUOU40d2JkbGJldW1aU3FFcEFYM2FkMmhBOGdrMEpsTmUtR3gydWFvcU1ud1J1d2VVZkxyREpVdVkyWU5fMzB5RzI4aEhxdzJGbXo3MENWa3VjcFdsNHRzcFFGLU9qQkRFSV8xdlIyS3RaVWpqY2pPLWNjLU9XUVJqQmJIUmtOVG9PTGc5NnBBM3R6QUFUUS1NUUFjS1E?oc=5"
+            },
             {
               "source": "aktualita.co",
               "title": "Type 1 Diabetes Gene Therapy Enters Human Trials: What the Kriya Study Means for Patients",
@@ -946,15 +917,20 @@
           "_via": "news.google.com",
           "source": "thesun.co.uk",
           "_hash": "72ed1fd1bcec601e",
-          "_ageHours": 4,
+          "_ageHours": 7,
           "_inWindow": true,
-          "_score": 77.03836027777777,
-          "_corrob": 3,
+          "_score": 79.43086833333334,
+          "_corrob": 4,
           "_cluster": [
             {
               "source": "express.co.uk",
               "title": "Huge dementia breakthrough as new jab offers hope for cure",
               "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU3pGanE3UFFfRUxUV0phbXdOS1RtNmxxVi1Gd2JsVzM5OGZxdkVNY1paMzZZVzlUOXlGRkM5YnN1T2g1amlTOUVIb080dklLU0l4STNEZExjOXRBWF8xRmNTa3NoWllqcEhyR3cwY3BldWVseTVILVBORjhCSDlPX3V0M3prLWV0cXFPanNhWdIBlAFBVV95cUxPVTVDdXRVSTZMR2l2MmV3WlJUOVczNFk2RUJpY1RWV2stbGZiV1JlOUx4V1JpZXdteXF6Z0lLZHlia244RGxwd3FHc2syb1gtN3RPRDhpYzJsRWwzZS10a3k3dFN4dUQ0aHZfWW9pTF9WZjNXeWtUVjNmU2JqYkpfSjVJUkVHRWdpakZTZlY4YzRUSVFq?oc=5"
+            },
+            {
+              "source": "gbnews.com",
+              "title": "New dementia jab raises hope for Alzheimer's cure after positive early trials",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1Nm9ZT1V2OVB4MDc0dGRZdEJQQlVaVW1MYy10SUNTN3FvdV9tMk9yRThieExHYzI3TENIaHlKM2tQS2FyRnVydkpfSjJqaU1wRk45aW1FX0dxRlJ2ODhHd193MmZ2a0pqX29MMFZVd1BkdVotSGxtVFM1eEtFV2c?oc=5"
             },
             {
               "source": "dailymail.com",
@@ -977,10 +953,10 @@
           "_via": "news.google.com",
           "source": "bignewsnetwork.com",
           "_hash": "3c3d129408058855",
-          "_ageHours": 3,
+          "_ageHours": 5,
           "_inWindow": true,
-          "_score": 66.33836,
-          "_corrob": 3,
+          "_score": 58.730867777777775,
+          "_corrob": 2,
           "_cluster": [
             {
               "source": "curetoday.com",
@@ -991,11 +967,27 @@
               "source": "pmnewsnigeria.com",
               "title": "Why medical expertise matters in skin rejuvenation: Dr Ral Abana's approach to modern skin health",
               "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTG5MWU9VQ3dnLTUwd1lhdnFuZnFVbER3M01HQU1XcThQN3dMQ2VyU2M0enQwU2d1amxrS2t1WmY5Nzc0dEk2XzVUU3daU2tCTWxnZndUTUFXNmw4WWExb3RRU1ZHWnRIQmN6cVZZODVWQkZONHg2YUlQYU5VYU9HQTdBUTBOd1ZKTDVhTU0zam1FTTlFamttWC1YME9LRHZPNTNrY0VUY3I2Zm9LNlI2dDhULUFJZWFmWFdPZWNNcDRmVVlWX2p4eGlPajVoZw?oc=5"
-            },
+            }
+          ]
+        },
+        {
+          "title": "FDA under RFK Jr gives green light to controversial trial involving industrial bleach injections for cancer patients",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRnl2MG1WOU84VVl5aGRSa1RsLTZrR04wTlB4bmY0MENEMnJiNWNnQm5RcVJvNnB4dmZyaVVrUWhDbUZ2blpDb0ZvSUNQSlRyNWIyZTlPTkIwLVRncUJORlJ3X25SNHpDbGtyQVpRbEJZYl9ISEVXa1RyNFRnQ0RHTjNtXzVhMTlPVmduVE5FdzJXb21FYUpiZExtNFRuSDZ1Q21md1Zqc2V4bnJmVkNNc3ZHa0pOOFN1eTJaS3cweGY2em1kVHd5R2RFZGJiVjNOcERKbUV3Y2J0VjZINXNYcjBzc1RoNERO?oc=5",
+          "date": "Mon, 21 Dec 2026 05:19:25 GMT",
+          "summary": "FDA under RFK Jr gives green light to controversial trial involving industrial bleach injections for cancer patients ProtoThema English",
+          "publisher": "en.protothema.gr",
+          "_via": "news.google.com",
+          "source": "en.protothema.gr",
+          "_hash": "54fec14ba3beb5f7",
+          "_ageHours": 1,
+          "_inWindow": true,
+          "_score": 58.204479166666665,
+          "_corrob": 1,
+          "_cluster": [
             {
-              "source": "luxe.outlookindia.com",
-              "title": "GLP-1 Drugs And Longevity: Dr Abhinav Garg On The Benefits, Risks And What You Should Know",
-              "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTi1fVHdRQy1ZUEZfa1ZZSVFCYW1DbTdGdkFiZHgzSHdHa05nQXl3NmZIaHZwUVNjaDNNY29WNG9Qc0dWeXBKQkZhYkl2T1BsQlp5b2VjQU1lRjdCTUxrdm9DTHMxdXpVTG1UQkJPMzJneV9IbWU0R3lRZGVoeHdNR3pjcU9felRNWnlWTzF6cTVUZ3NIbTJfa2tvdUpOQk05X1hNZFEtVW5GMTk2dlNHUjRVZVpWRkJBS0Q4X2V4SC01X3FXdmRr0gHUAUFVX3lxTE42VWNTX1M5RV9uWVZrdHdQcmMtWFQ3STMxcy15YVdqTWtpZDZtYlZhSGpGQVc2di1lZ2lGOHVFakl2TWxZaWhDbjFVQnlKR2FjOVhKX19pTHBISTlSRndYZzJweVByZ1Jpel9BTGhsejRDUmR1NzUxT0ttUE1kMU9DcnZzWTVSUVRFV3JLeE52VFozbzJWT3N2QWlpeElGYUEtY0M1NjFnTHY5dVc1bFNKOGd3el9aSzZOQ2xoc3pzel9NOThlQzd5RFpuQ09vd0k2ZnJo?oc=5"
+              "source": "theguardian.com",
+              "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
+              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNktOTHVZSTFsd3hVa3BKS0E1RklDNDBsZmNWdUNRLW9Odk1NSVBySUUtSUR5aG5ncEZMcjRMWlZjLWdsTlJWYXhoT1hHQ2FWN05SRFBvRFJpVlJLc1FRY19JYTR0M2M3YlN3MHdNcEliVW02QnhiWFBveDN1cXA0OE50NGNQRlI2R052TVNPY19nU2s?oc=5"
             }
           ]
         },
@@ -1008,15 +1000,56 @@
           "_via": "news.google.com",
           "source": "fortune.com",
           "_hash": "d0177c5086a7c506",
-          "_ageHours": 6,
+          "_ageHours": 8,
           "_inWindow": true,
-          "_score": 59.48836027777778,
+          "_score": 56.88086833333333,
           "_corrob": 1,
           "_cluster": [
             {
               "source": "finance.biggo.com",
               "title": "AI Drug Discovery Orders Surge; GenScript Biotech Plans Tenfold Capacity Expansion Next Year, Shares Jump Nearly 9% in Early Trading",
               "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sTFpnaDlXXy1rTFlhZENUZmdsMnVWdXFxWEF0Q3EtV0NMNWNfU3JUYjlZT2xCYXctbGJhemFTTVZRTkZldEkzTlBoc1ZlRGhDdVRLTkdaMGJ3SV9TamhLNFNaaGFyNGNjUTZ4czRUc09sek1JTlE?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "Gelated macrophage-nanoparticle conjugate enables cytosolic miRNA delivery and microenvironment remodeling in myocardial ischemia-reperfusion injury",
+          "link": "https://www.nature.com/articles/s41467-026-81310-0",
+          "date": "Mon, 21 Dec 2026 00:00:00 +0000",
+          "summary": "",
+          "publisher": "",
+          "_via": "nature.com",
+          "source": "nature.com",
+          "_hash": "40a5fd8638d9104e",
+          "_ageHours": 6,
+          "_inWindow": true,
+          "_score": 53.88086888888889,
+          "_corrob": 0,
+          "_cluster": []
+        },
+        {
+          "title": "Japan state-funded body seeks civil rehabilitation of biotech firm Chitose",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcmluWVdqaWdaTmNxSGpYb3oyRkFEY3dZWEYtQVdkb3B4Wi1qN1psbUF1b3NFMDVOaEpKSW1hOGk2N1FBdTVtYzZLV2N1Nzg4Sl96YkN0eEFpbUR6TU1xb0FPMExteWxZVDVWTTR1UEg3aUxiRDlKUkp5eldWN3FRa1B4S29pZmlfYXh0eVZoTW5tVm42ZDU5bTRwN05mTDVma3VTVnFQUHNaWnVxOVdySGEwbWxuVjZqVkVTVnZIdw?oc=5",
+          "date": "Mon, 21 Dec 2026 04:56:00 GMT",
+          "summary": "Japan state-funded body seeks civil rehabilitation of biotech firm Chitose Nikkei Asia",
+          "publisher": "asia.nikkei.com",
+          "_via": "news.google.com",
+          "source": "asia.nikkei.com",
+          "_hash": "9d67e396ae40a20c",
+          "_ageHours": 1,
+          "_inWindow": true,
+          "_score": 51.81420138888889,
+          "_corrob": 1,
+          "_cluster": [
+            {
+              "source": "chosun.com",
+              "title": "U.S. Biotech Firm Faces Allegations of Inflated Extinct Animal Resurrection Claims",
+              "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUkg2cUxjM05xT2xWVHdwTmpHSzdVQ20wQS1Ca0thZU9pY3Z1X3lvLTBfcG9NZHgxRFd2TFdKZm42ZHNPWDZ2MjFVWnFtVlpDR1dsTGdzWlhFanZzbkltWHJoZU9IcWI0SXdMdzRlOU1qNGZzMFJJcE5tbHFNcjVRVDFHWGdnZDlG?oc=5"
+            },
+            {
+              "source": "asia.nikkei.com",
+              "title": "China's Innovent Biologics to acquire Bayer-linked domestic biotech firm",
+              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLTY0Wi1IS0lTZ0lHcmtoTS05R0FMcjNBQ2NkT2lteGtFLVl3WXE3UmVpQ3kxN090ZTBTVDVWNFFVN0NBbFdheUlhVmM2RFFBYkExMkI0RnhoVExqcWtiWERlQWNnbmxndDl3d2x2ZldYTVB1LXcyb3VualZScW5aTW9MVEZPMm9IRE9DM0RsTFpxSmUyRkFtOFBHRDEwbzZpa1lleWhaR1ZqaWxNb0hLRVVyZk1BR1dBT3dNZQ?oc=5"
             }
           ]
         },
@@ -1029,15 +1062,36 @@
           "_via": "news.google.com",
           "source": "stocktwits.com",
           "_hash": "af1b76967390ba69",
-          "_ageHours": 1,
+          "_ageHours": 4,
           "_inWindow": true,
-          "_score": 52.00947138888889,
+          "_score": 49.40197916666666,
           "_corrob": 1,
           "_cluster": [
             {
               "source": "tradingview.com",
               "title": "Gilead’s $7.8B Cancer Bet, 3 FDA Deadlines And A New S&P 500 Entrant — Biotech Stocks To Watch This Week",
               "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWlJraWNCNHgyc0J6aXk0WEFPaDZEbEpFNFg5M0l4bWdtamdsOTgyWjd0Q2szSmc3ektIV0JVU1p4WnpHQkppTjFHb09lN0NRbHBvVDlIcnNUNG9Bc0lNX3FXR0p5M3JWOHZiMTRyeTRfc3pEcUdBX2FIMVhXV0wzdGNRLVg1SkVrUjFvUFI1b0pMN3VaZzFUQkE0TkYzLTh2ZVhlS3NMQnNmQVdRb3RuVC1vUDluWTRweWNuenoxSmZyUVFMWmw0TjllQ0RVZHoyZFpqSkhVeXdrRlNSTVlCTDhueEpjRFhHZldLSTE1Q3VlM0k?oc=5"
+            }
+          ]
+        },
+        {
+          "title": "India’s pharma industry to reach USD130 billion by 2030: Dr Jitendra Singh",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRjdqcHJqU3FRSnVTWUJZLThmWWlJWXBiMWg4d1c5RjEwTmQ0RS13NE1MSklWVXotNGYzOVFiZ3EyY3M5U2NTc1pOYjZaT2dhbG5PdU53UlJvVzZ6NkdDbUMyWWY2SVYwTE5pcmhuemtJS0tYU25ibVN0TGE1cy14ZmM5NndpNVFvUGZzWE1RbmNxUHhnNkVBY0JQa1ZUX1pIdXpvaUJneGEzSUxPVlZvSmRabw?oc=5",
+          "date": "Mon, 21 Dec 2026 01:01:55 GMT",
+          "summary": "India’s pharma industry to reach USD130 billion by 2030: Dr Jitendra Singh The Shillong Times",
+          "publisher": "theshillongtimes.com",
+          "_via": "news.google.com",
+          "source": "theshillongtimes.com",
+          "_hash": "72e27f12547f6c0c",
+          "_ageHours": 5,
+          "_inWindow": true,
+          "_score": 47.9128125,
+          "_corrob": 1,
+          "_cluster": [
+            {
+              "source": "pib.gov.in",
+              "title": "India Moving from ‘Pharmacy of World’ to ‘Global Pharma Powerhouse’ ; Pharmaceutical Industry Must Partner in Next-Generation Healthcare Innovations: Dr. Jitendra Singh",
+              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYcnRSVmN6MlFMcURuOEhVYjl5YkxpVFpwRzB1SktReWdBT3hKakRtdklJcWJGWk5HQWVsbHlxSk92ZjZNWHFnazBfNXFseUJrcFBxM1JPTklXMm5PeDQ0Ul83OUtPUmlnX2hBVlRzVXFFVjBZcE1IbDV1Yw?oc=5"
             }
           ]
         },
@@ -1050,9 +1104,9 @@
           "_via": "news.google.com",
           "source": "simplywall.st",
           "_hash": "0a1bfe0cce50ad81",
-          "_ageHours": 5,
+          "_ageHours": 8,
           "_inWindow": true,
-          "_score": 47.631971388888886,
+          "_score": 45.024479166666666,
           "_corrob": 1,
           "_cluster": [
             {
@@ -1071,9 +1125,9 @@
           "_via": "nature.com",
           "source": "nature.com",
           "_hash": "ea8b3a82f5edb6bd",
-          "_ageHours": 4,
+          "_ageHours": 6,
           "_inWindow": true,
-          "_score": 44.48836111111111,
+          "_score": 41.88086888888889,
           "_corrob": 0,
           "_cluster": []
         },
@@ -1086,94 +1140,11 @@
           "_via": "nature.com",
           "source": "nature.com",
           "_hash": "12e1317e761447d8",
-          "_ageHours": 4,
+          "_ageHours": 6,
           "_inWindow": true,
-          "_score": 44.48836111111111,
+          "_score": 41.88086888888889,
           "_corrob": 0,
           "_cluster": []
-        },
-        {
-          "title": "Deportivo La Coruña: Aubameyang reveals the secret to his longevity - Foot-Africa.com",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbUFnQ0tNLTRjTlJsa25hYU92OGRJWnpnMExjTlo0OFhvdDNzZzFsSThENkFHMldhN201SjNOWTRMa1ZaSmpMN0FOX3FzT2JPbkVta1lDOWplcC1ON1JaZktfYVk5X0ZPa0EzYllvc3ZYaWRZTGxOcW85a3FjYXRMVG5XMGN1VEo4V3BHNW9vQW1BM3hUaDU1MkZtaDZkVEtvdVdzTnY4OU44Zw?oc=5",
-          "date": "Sun, 20 Dec 2026 15:30:00 GMT",
-          "summary": "Deportivo La Coruña: Aubameyang reveals the secret to his longevity Foot-Africa.com",
-          "publisher": "foot-africa.com",
-          "_via": "news.google.com",
-          "source": "foot-africa.com",
-          "_hash": "05474e4069de0c41",
-          "_ageHours": 12,
-          "_inWindow": true,
-          "_score": 40.98836,
-          "_corrob": 1,
-          "_cluster": [
-            {
-              "source": "marca.com",
-              "title": "87-year-old Ian McKellen reveals the secret to his longevity: “Like all good recipes, it’s a family one”",
-              "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbU9JSlVRdG8zaDhZR0JhdlhtQ1oxTGQ1UkxGTjNBT3JsMkRQYktCc2xYT3FsLWprLUgtbzQya2NTN1ZPcGNRSElvaDBlTkdGSkNPWVJERlFJYjVjMnVMSm1wcjlZMmN4bjBIWFgtSU9nRkNZV0RhYzBGQ3dHOE50TGNGbzhTeG9oaUFBUGJuNXNiMENZZU1jNlhFVDdQOHdtNlJOWjRjQmhuem4zekRmdnNJVXdqVndsVnpXX1Z1OF9IWC1kMEZkWjI4T2NKN1lhMXZPcXcyc1FFYlZ1OGRnT01YQTZwRmM4SGV2bjlUSE8zZmk5Q2fSAfYBQVVfeXFMUG5Zck9RbUk2UlNUS0ZFYlJzY3plQ18wU0MxRVhVQUVwMF9MTkhFa0VwREJrTWdaRldPNWNyUFdra1E3ZVRDNmEwRGFyTEloWXpPcmt5ZmRhTlNUaWdNd3cxMV92c3ludW5taE4tNVJ3SklFcWVtajlBQ2FBUFQ3cXloSXNxejcycTNMY2VrWElWVHp5QWoyekp3SW55aHlSRHN6cll6cTRFSlRpMzRMMGpEU1ZGVTRfT3V3eU1FZ2RSc0JZU1ptSFpEa29Gd0NCNVM4cGhGamVvYlYyYUZudXhHOEZzZHEzY2dweFZrZmJXSXNsaE9B?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
-          "link": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
-          "date": "Sun, 20 Dec 2026 19:56:40 +0000",
-          "summary": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning.",
-          "publisher": "",
-          "_via": "statnews.com",
-          "source": "statnews.com",
-          "_hash": "2b012821aebd1261",
-          "_ageHours": 8,
-          "_inWindow": true,
-          "_score": 40.432805555555554,
-          "_corrob": 0,
-          "_cluster": []
-        },
-        {
-          "title": "Longevity doctor names 1 food that lowers blood pressure ‘within hours’ of eating it",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRFBfd05JeUlQRU9IZ1lKczV5UjZaY2JnWXhoZ0dETU43UmNVcWhPZXdCY3hNRFpvYmdjMUJ0dHhHOEJwRlJpM2NkanZUU3c1V1djTHB2S0FLSmw4S2E1Z05pQVJSTjlzQ3lURUZsUHdQcGVNR0thb01WcUtfeDA5MdIBhgFBVV95cUxOVXM3NF9XUzc0T2VGRXl0cTBHaVFMN3o1Q1RoMm5PSnRUWnV1WjVhREpFUmw4TG9lM0lMSlIwYjhZRkdXczNOQ3FjSWJ6T2xReUJEdVZReVJIV0NvSWFoMTFpTXNTYXppYkVhNi0zX1pQR3JMbXRsMGwxUVByU3B0UUZHaTBLZw?oc=5",
-          "date": "Sun, 20 Dec 2026 07:34:00 GMT",
-          "summary": "Longevity doctor names 1 food that lowers blood pressure ‘within hours’ of eating it The Mirror",
-          "publisher": "mirror.co.uk",
-          "_via": "news.google.com",
-          "source": "mirror.co.uk",
-          "_hash": "2841a080ef0a2008",
-          "_ageHours": 20,
-          "_inWindow": true,
-          "_score": 38.05502666666666,
-          "_corrob": 2,
-          "_cluster": [
-            {
-              "source": "irishmirror.ie",
-              "title": "Longevity doctor names everyday food that lowers blood pressure ‘within hours’ of eating",
-              "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNDVnSm9NaktHNXlHYjI2UDl4b21ubTdkSExmV0R6MHNTXzZmTkJrX25OTHd4eWFvc1Q0QVpMc254NVZSUkt6VDRNMUFXbGZMRUxJSi1BOEo5dkZJYW82OXY0dTJqbUJLc0lCWnp3c1Nwdm1VYUJGV1FNS0I4dWxOd1dKWWlVV0Ftcnl5LThQeEFyTkgwTVNaVHk1REFGZVYt0gGmAUFVX3lxTE1WcDNUYXRZWnl4aGpiWkF5Q0xVS2tEbks1ZkM4V014bnlBQXMwMDRXbHFwUVRSZDAyWlhOaU9IZTI3eVVqYUpXc0t4djZCUWE2YWxpRjByLTlkRlhrU0RNYkk1bDY5YVd6VXV6d3N2SHRVMEN6R1NFLVZWYkhzZnNlZ2JBMVF4cEZseE9RTUFlcC1PZWVOcmkxOXJpMUtKdl95N2ZZR0E?oc=5"
-            },
-            {
-              "source": "express.co.uk",
-              "title": "Lower your blood pressure ‘within hours’ of eating 1 everyday food longevity doctor names",
-              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOGVaRkx1WXQ2NmpMN0dlVVZvVGF0Z05UTFQybGx5alFUNkkwdUxuOHgxVWR1eXBmRmpNQlJGQWpaYkFVVkZ2OUlHOE1vUV81bnBydXJKVlRzRGhRb0NKazhTQWFLcVp2Z1VjZEp5bDZqT3d5ZkVyU3JlRlEyX2k5NUg4dHRQS191eS1ENWtWdDN4SHlYbUdJbnZ30gGfAUFVX3lxTE80QzZic1l2cUJ1Sm4wRVNPZ0V0RC1VUjZwQS1mdkJBNTZIT2NqWjBONEdXcFJpNGpXbEFRai00a2FpczNNUVZhazNmQWYzUFRDZVNnZmtYT2R1RmpnZXViMFlWZWVvZVJiOUVEY0Y2dkhEVDF1SDJVOWtibVF1blQ0VXV1UHhRX3JIcXpOSEMzeTR3NWtyYmxGRm4wVVFMbw?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Paul McCartney’s Vegetarian Lifestyle Has Spanned Decades, Raising Questions About Diet, Longevity and Weight Management",
-          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOSGxXcHFSdlY4eG1YQW5FYlZsbVNUd0VtUVAxSWR5RE9TQ1QzNi1lWnV5LWZJbHppUmY4QUNSNzFnbm85QVl3MnVBYUtCdkwxbmhQZW1YeS1HMWZMRXZBN0NXc01NcmdTZHd2elR4LTNiZy1McEsxSEtnMG5MZUh3c3VPLVlkWm9EdEd0ekdJcG9WOFlnS2pLZVVPei1ra0kzSFk1LW1mYlBOTkd4WU1CVGdDQzNsTm8tXzJaS25JU1VlTm9wUV9UWU44bzUxUk9yUDRkU1V0VS1ycno4Y3M0NzFlbWJvaWkzamdYbE5ydVJGa1ZaWHVRcm1XRUluelpnZjBHVGFSTFRLQ1dVbV9UV1NmRFdlS2g4eE1HTUtHZW5mSmd6Wk9mTGZTbDVJXzhpdXVyWFpheG1rbE0?oc=5",
-          "date": "Sun, 20 Dec 2026 10:43:25 GMT",
-          "summary": "Paul McCartney’s Vegetarian Lifestyle Has Spanned Decades, Raising Questions About Diet, Longevity and Weight Management NTNU",
-          "publisher": "ntnu.no",
-          "_via": "news.google.com",
-          "source": "ntnu.no",
-          "_hash": "79e83c14d9d34e3c",
-          "_ageHours": 17,
-          "_inWindow": true,
-          "_score": 21.21197111111111,
-          "_corrob": 1,
-          "_cluster": [
-            {
-              "source": "mtv.com.lb",
-              "title": "ALIVE 2026 The Japanese System: Secrets of Diet and Longevity",
-              "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBob3JCaENsNE56WXZkWXBzU2ViV0dTaU44VzhXWDAzeld2THQ1X01uUGhPSjlhMEp5MHh4NlFCVmNQQ29ucDhSS0htMDBJc0swZk85ZFlPTGlXRElMZnQzNw?oc=5"
-            }
-          ]
         }
       ]
     },
@@ -1189,9 +1160,9 @@
           "_via": "cleantechnica.com",
           "source": "cleantechnica.com",
           "_hash": "0564c28542432360",
-          "_ageHours": 13,
+          "_ageHours": 16,
           "_inWindow": true,
-          "_score": 53.018985,
+          "_score": 50.411472777777774,
           "_corrob": 0,
           "_cluster": []
         },
@@ -1204,9 +1175,9 @@
           "_via": "cleantechnica.com",
           "source": "cleantechnica.com",
           "_hash": "abea230f505035c5",
-          "_ageHours": 4,
+          "_ageHours": 6,
           "_inWindow": true,
-          "_score": 50.44009611111111,
+          "_score": 47.83258388888889,
           "_corrob": 0,
           "_cluster": []
         },
@@ -1219,9 +1190,9 @@
           "_via": "cleantechnica.com",
           "source": "cleantechnica.com",
           "_hash": "99b54782e153680a",
-          "_ageHours": 13,
+          "_ageHours": 15,
           "_inWindow": true,
-          "_score": 47.42287388888889,
+          "_score": 44.81536166666667,
           "_corrob": 0,
           "_cluster": []
         },
@@ -1234,36 +1205,15 @@
           "_via": "news.google.com",
           "source": "magzter.com",
           "_hash": "71949a9689436238",
-          "_ageHours": 15,
+          "_ageHours": 18,
           "_inWindow": true,
-          "_score": 43.6317625,
+          "_score": 41.02425027777778,
           "_corrob": 1,
           "_cluster": [
             {
               "source": "enr.com",
               "title": "Trump Media and US Fusion Energy Firm TAE Close 'Merger' Deal - Engineering News-Record",
               "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEYxekxoRW1JRnZPblRSc3lIbjJ1cWNLYURvRXFpQ3k0Y202ZEljel9xM3JuamtobHhGX2ZaNi1vcmxkWFVqZEVncERlbDZSS0t6MmpjblNCS3FMbEd0aWlodnpsbFBZSlRUeUFBX0lxM0tvcGZmczNoR2wyQ1RlMGVlV0VValkxQ3BSdTZxb1VDOVRYM3kzU01R?oc=5"
-            }
-          ]
-        },
-        {
-          "title": "Dubai surpasses 2030 clean energy target four years ahead of schedule",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbkRDQndPNU8zaXliWDh0aF8yTkhycC1QSGtOd0RUQW5MTmlwZW1SV21GQ2tTV3R1cGx2MmtaMUlRMU1fUEtxS2hJSGFyM0Q0ZGl0dGdPM3JORjdZZW53d0pKOE4tMEZ1dEZlNW9iV3hhdUh3OXJoeHRPcU1LRDU2cFlCbzJMWmVWblg3UTAwc3pkeHRSYWc5MU1fa0t5VkNMRHIwVzR30gGmAUFVX3lxTE5vOGdtQnpGLUxTVlhnNHZIbWJZQkdLeEVtYmE4Sk1qdU10bFlKai1jaWxrYXRXNlJwVmNTdHBoRVo0VHRHQTE1dktLUjExY0VVWWZZLUxQc01DNlhXUHRYTUxpT09VYjFBMEZpVTJhNWZ6VTVRcXNXcW9wNFRtZGNFc1E4TTFyVWVUYmR1bVhSbUpGcTdwVTREVTNab2NVejlfNE53NHc?oc=5",
-          "date": "Sun, 20 Dec 2026 15:30:31 GMT",
-          "summary": "Dubai surpasses 2030 clean energy target four years ahead of schedule Qazinform",
-          "publisher": "qazinform.com",
-          "_via": "news.google.com",
-          "source": "qazinform.com",
-          "_hash": "9442fd9891eb8ce9",
-          "_ageHours": 12,
-          "_inWindow": true,
-          "_score": 40.99676222222222,
-          "_corrob": 1,
-          "_cluster": [
-            {
-              "source": "newscord.org",
-              "title": "Dubai reaches 2030 clean energy target four years early",
-              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CTW00cGdvYm1ZOElTdmExNklvd1BVRHBZSUxVOUNOZW5kWmtTYnJrNlNoTGE1YnZHa1k5cHMtQnlXZHFhZzBrUWo5OUphd1M2S0l2WFU5cXZHSkdQUXBmWE1FVUg2U0JoWjhxQnNPN0lSQ1dxX1pEWnRRMjg1MWs?oc=5"
             }
           ]
         },
@@ -1276,9 +1226,9 @@
           "_via": "news.google.com",
           "source": "ibtimes.co.uk",
           "_hash": "fd136bb7e0aa612b",
-          "_ageHours": 15,
+          "_ageHours": 18,
           "_inWindow": true,
-          "_score": 38.097317777777775,
+          "_score": 35.489805555555556,
           "_corrob": 1,
           "_cluster": [
             {
@@ -1297,9 +1247,9 @@
           "_via": "cleantechnica.com",
           "source": "cleantechnica.com",
           "_hash": "dc164064b3d42b31",
-          "_ageHours": 26,
+          "_ageHours": 29,
           "_inWindow": true,
-          "_score": 33.87037388888889,
+          "_score": 31.262861666666666,
           "_corrob": 0,
           "_cluster": []
         },
@@ -1312,9 +1262,9 @@
           "_via": "cleantechnica.com",
           "source": "cleantechnica.com",
           "_hash": "0a2a1282c5934981",
-          "_ageHours": 34,
+          "_ageHours": 37,
           "_inWindow": true,
-          "_score": 31.531485000000004,
+          "_score": 28.923972777777777,
           "_corrob": 0,
           "_cluster": []
         },
@@ -1327,9 +1277,9 @@
           "_via": "cleantechnica.com",
           "source": "cleantechnica.com",
           "_hash": "4780a91f28dbb5ac",
-          "_ageHours": 24,
+          "_ageHours": 26,
           "_inWindow": true,
-          "_score": 30.175929444444446,
+          "_score": 27.568417222222223,
           "_corrob": 0,
           "_cluster": []
         },
@@ -1342,9 +1292,9 @@
           "_via": "cleantechnica.com",
           "source": "cleantechnica.com",
           "_hash": "47953274bafb68bc",
-          "_ageHours": 37,
+          "_ageHours": 39,
           "_inWindow": true,
-          "_score": 29.247040555555557,
+          "_score": 26.63952833333333,
           "_corrob": 0,
           "_cluster": []
         },
@@ -1357,9 +1307,9 @@
           "_via": "cleantechnica.com",
           "source": "cleantechnica.com",
           "_hash": "c7d98e7bb8fbf7f3",
-          "_ageHours": 25,
+          "_ageHours": 27,
           "_inWindow": true,
-          "_score": 29.177040555555557,
+          "_score": 26.569528333333334,
           "_corrob": 0,
           "_cluster": []
         },
@@ -1372,9 +1322,24 @@
           "_via": "cleantechnica.com",
           "source": "cleantechnica.com",
           "_hash": "333281011abf78c2",
-          "_ageHours": 34,
+          "_ageHours": 37,
           "_inWindow": true,
-          "_score": 20.04065166666667,
+          "_score": 17.433139444444443,
+          "_corrob": 0,
+          "_cluster": []
+        },
+        {
+          "title": "Diptyque Is Just The Tip Of The Wind Power Iceberg",
+          "link": "https://cleantechnica.com/2026/12/19/wind-power-diptyque-cargo-shipping-emissions-vela-norsepower-neoline-gtwings/",
+          "date": "Sat, 19 Dec 2026 15:48:29 +0000",
+          "summary": "Next-generation sailing technology leverages wind power to cut carbon emissions from cargo ships. The post Diptyque Is Just The Tip Of The Wind Power Iceberg appeared first on CleanTechnica .",
+          "publisher": "",
+          "_via": "cleantechnica.com",
+          "source": "cleantechnica.com",
+          "_hash": "d9c6cc4fb0b44dec",
+          "_ageHours": 38,
+          "_inWindow": true,
+          "_score": 15.688695000000003,
           "_corrob": 0,
           "_cluster": []
         }
